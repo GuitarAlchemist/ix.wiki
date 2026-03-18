@@ -62,8 +62,8 @@ Real-world pipelines combining multiple ix crates:
 
 | Use Case | Algorithms | Domain |
 |----------|-----------|--------|
-| [[Use Case: GuitarAlchemist Music ML]] | K-Means, KNN, TF-IDF, Naive Bayes, HMM/Viterbi | Music theory + ML |
-| [[Use Case: PSAP 911 Dispatch]] | Kalman, A*, DBSCAN, Gradient Boosting, Time Series | Public safety |
-| [[Use Case: Code Quality ML]] | ix-code metrics, Random Forest, Rolling Stats, Lag Features | Developer tools |
-| [[Use Case: Fraud Detection Pipeline]] | SMOTE, Gradient Boosting, Random Forest, ROC/AUC | Financial |
-| [[Use Case: Governance Policy Optimization]] | Karnaugh Maps, Poincaré Hierarchy, Tetravalent Logic | AI governance |
+| [[Use Case--GuitarAlchemist Music ML]] | K-Means, KNN, TF-IDF, Naive Bayes, HMM/Viterbi | Music theory + ML |
+| [[Use Case--PSAP 911 Dispatch]] | Kalman, A*, DBSCAN, Gradient Boosting, Time Series | Public safety |
+| [[Use Case--Code Quality ML]] | ix-code metrics, Random Forest, Rolling Stats, Lag Features | Developer tools |
+| [[Use Case--Fraud Detection Pipeline]] | SMOTE, Gradient Boosting, Random Forest, ROC/AUC | Financial |
+| [[Use Case--Governance Policy Optimization]] | Karnaugh Maps, Poincaré Hierarchy, Tetravalent Logic | AI governance |
