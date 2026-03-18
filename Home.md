@@ -55,3 +55,15 @@ Demerzel governs all three implementation repos through her constitutional hiera
 ## Documentation
 
 ix includes 60+ tutorials organized by topic at [`docs/INDEX.md`](https://github.com/GuitarAlchemist/ix/blob/main/docs/INDEX.md), with French translations available at [`docs/fr/INDEX.md`](https://github.com/GuitarAlchemist/ix/blob/main/docs/fr/INDEX.md).
+
+## ML Pipeline Use Cases
+
+Real-world pipelines combining multiple ix crates:
+
+| Use Case | Algorithms | Domain |
+|----------|-----------|--------|
+| [[Use Case: GuitarAlchemist Music ML]] | K-Means, KNN, TF-IDF, Naive Bayes, HMM/Viterbi | Music theory + ML |
+| [[Use Case: PSAP 911 Dispatch]] | Kalman, A*, DBSCAN, Gradient Boosting, Time Series | Public safety |
+| [[Use Case: Code Quality ML]] | ix-code metrics, Random Forest, Rolling Stats, Lag Features | Developer tools |
+| [[Use Case: Fraud Detection Pipeline]] | SMOTE, Gradient Boosting, Random Forest, ROC/AUC | Financial |
+| [[Use Case: Governance Policy Optimization]] | Karnaugh Maps, Poincaré Hierarchy, Tetravalent Logic | AI governance |
