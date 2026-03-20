@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-03-20 08:50:03 -0400 | Stephane Pareilleux | chore: Bump Demerzel submodule to latest (autonomous driver, memristive-markov) |
+| 2026-03-20 08:39:10 -0400 | Stephane Pareilleux | feat: memristive-markov crate — non-linear Markov chains with biological memory |
 | 2026-03-19 22:45:28 -0400 | Stephane Pareilleux | feat: Add ML-driven weight evolution for research grammar training |
 | 2026-03-19 22:45:08 -0400 | Stephane Pareilleux | feat: Add research anomaly clustering for Streeling paradigm detection |
 | 2026-03-18 01:06:27 -0400 | Stephane Pareilleux | docs: compound solution doc for Karnaugh tetravalent logic |
@@ -24,8 +26,6 @@
 | 2026-03-16 23:56:32 -0400 | Stephane Pareilleux | fix(ci): checkout submodules so governance tests find YAML files |
 | 2026-03-16 23:46:58 -0400 | Stephane Pareilleux | fix: add missing Path import in ix-io pipe.rs (fixes Linux CI) |
 | 2026-03-16 23:35:08 -0400 | Stephane Pareilleux | docs: compound solution doc for ML toolkit expansion |
-| 2026-03-16 22:18:59 -0400 | Stephane Pareilleux | docs: add French docs visibility — links in README and INDEX.md |
-| 2026-03-16 22:06:04 -0400 | Stephane Pareilleux | Merge pull request #16 from GuitarAlchemist/feat/transformer-polish |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-20 12:27 UTC.*
+*Auto-generated from git history. Last synced: 2026-03-20 12:55 UTC.*
