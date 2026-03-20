@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-03-19 22:45:28 -0400 | Stephane Pareilleux | feat: Add ML-driven weight evolution for research grammar training |
+| 2026-03-19 22:45:08 -0400 | Stephane Pareilleux | feat: Add research anomaly clustering for Streeling paradigm detection |
 | 2026-03-18 01:06:27 -0400 | Stephane Pareilleux | docs: compound solution doc for Karnaugh tetravalent logic |
 | 2026-03-18 01:05:32 -0400 | Stephane Pareilleux | chore: Update Demerzel submodule — conscience phase 2, Streeling University, governance experimentation |
 | 2026-03-18 01:03:30 -0400 | Stephane Pareilleux | Merge pull request #19 from GuitarAlchemist/feat/karnaugh-tetravalent |
@@ -24,8 +26,6 @@
 | 2026-03-16 23:35:08 -0400 | Stephane Pareilleux | docs: compound solution doc for ML toolkit expansion |
 | 2026-03-16 22:18:59 -0400 | Stephane Pareilleux | docs: add French docs visibility — links in README and INDEX.md |
 | 2026-03-16 22:06:04 -0400 | Stephane Pareilleux | Merge pull request #16 from GuitarAlchemist/feat/transformer-polish |
-| 2026-03-16 22:01:09 -0400 | Stephane Pareilleux | refactor: remove misleading max_depth from GradientBoostedClassifier |
-| 2026-03-16 21:57:45 -0400 | Stephane Pareilleux | perf: address review — hoist total_sum, inline softmax, fix TF-IDF double-transform, SMOTE optimizations |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-20 02:41 UTC.*
+*Auto-generated from git history. Last synced: 2026-03-20 02:57 UTC.*
