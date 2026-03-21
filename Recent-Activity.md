@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-03-21 02:40:21 -0400 | Stephane Pareilleux | fix: Resolve Clippy lint warnings + bump Demerzel submodule |
 | 2026-03-20 08:50:03 -0400 | Stephane Pareilleux | chore: Bump Demerzel submodule to latest (autonomous driver, memristive-markov) |
 | 2026-03-20 08:39:10 -0400 | Stephane Pareilleux | feat: memristive-markov crate — non-linear Markov chains with biological memory |
 | 2026-03-19 22:45:28 -0400 | Stephane Pareilleux | feat: Add ML-driven weight evolution for research grammar training |
@@ -25,7 +26,6 @@
 | 2026-03-17 20:08:06 -0400 | Stephane Pareilleux | feat: Adopt Demerzel governance integration (#12) |
 | 2026-03-16 23:56:32 -0400 | Stephane Pareilleux | fix(ci): checkout submodules so governance tests find YAML files |
 | 2026-03-16 23:46:58 -0400 | Stephane Pareilleux | fix: add missing Path import in ix-io pipe.rs (fixes Linux CI) |
-| 2026-03-16 23:35:08 -0400 | Stephane Pareilleux | docs: compound solution doc for ML toolkit expansion |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-20 13:04 UTC.*
+*Auto-generated from git history. Last synced: 2026-03-21 06:44 UTC.*
