@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-03-22 23:54:39 -0400 | Stephane Pareilleux | feat: Governance module — 4-state memristive Markov for Demerzel (#173) |
+| 2026-03-22 23:40:18 -0400 | Stephane Pareilleux | chore: Update Demerzel submodule to latest |
 | 2026-03-21 02:40:21 -0400 | Stephane Pareilleux | fix: Resolve Clippy lint warnings + bump Demerzel submodule |
 | 2026-03-20 08:50:03 -0400 | Stephane Pareilleux | chore: Bump Demerzel submodule to latest (autonomous driver, memristive-markov) |
 | 2026-03-20 08:39:10 -0400 | Stephane Pareilleux | feat: memristive-markov crate — non-linear Markov chains with biological memory |
@@ -24,8 +26,6 @@
 | 2026-03-17 20:28:20 -0400 | Stephane Pareilleux | Merge pull request #17 from GuitarAlchemist/feat/timeseries-transformer-docs |
 | 2026-03-17 20:15:27 -0400 | Stephane Pareilleux | feat: time series module + transformer & time series tutorials (EN+FR) |
 | 2026-03-17 20:08:06 -0400 | Stephane Pareilleux | feat: Adopt Demerzel governance integration (#12) |
-| 2026-03-16 23:56:32 -0400 | Stephane Pareilleux | fix(ci): checkout submodules so governance tests find YAML files |
-| 2026-03-16 23:46:58 -0400 | Stephane Pareilleux | fix: add missing Path import in ix-io pipe.rs (fixes Linux CI) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-22 20:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-03-27 02:55 UTC.*
