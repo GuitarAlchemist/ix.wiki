@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-03-27 18:49:17 -0400 | Stephane Pareilleux | fix: change schedule to every 6 hours for always-on availability |
+| 2026-03-27 18:25:06 -0400 | Stephane Pareilleux | feat: auto-update Demerzel submodule with smart threshold |
+| 2026-03-27 18:22:34 -0400 | Stephane Pareilleux | chore: update Demerzel submodule to latest master (70 commits) |
 | 2026-03-22 23:54:39 -0400 | Stephane Pareilleux | feat: Governance module — 4-state memristive Markov for Demerzel (#173) |
 | 2026-03-22 23:40:18 -0400 | Stephane Pareilleux | chore: Update Demerzel submodule to latest |
 | 2026-03-21 02:40:21 -0400 | Stephane Pareilleux | fix: Resolve Clippy lint warnings + bump Demerzel submodule |
@@ -23,9 +26,6 @@
 | 2026-03-17 21:05:24 -0400 | Stephane Pareilleux | docs: compound solution doc for time series + Poincaré hierarchy session |
 | 2026-03-17 20:45:56 -0400 | Stephane Pareilleux | Merge pull request #18 from GuitarAlchemist/feat/poincare-hierarchy-2 |
 | 2026-03-17 20:43:00 -0400 | Stephane Pareilleux | feat: Poincaré hierarchy extraction — learn tree structure from edge lists |
-| 2026-03-17 20:28:20 -0400 | Stephane Pareilleux | Merge pull request #17 from GuitarAlchemist/feat/timeseries-transformer-docs |
-| 2026-03-17 20:15:27 -0400 | Stephane Pareilleux | feat: time series module + transformer & time series tutorials (EN+FR) |
-| 2026-03-17 20:08:06 -0400 | Stephane Pareilleux | feat: Adopt Demerzel governance integration (#12) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-27 02:55 UTC.*
+*Auto-generated from git history. Last synced: 2026-03-28 02:13 UTC.*
