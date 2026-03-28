@@ -28,4 +28,4 @@
 | 2026-03-17 20:43:00 -0400 | Stephane Pareilleux | feat: Poincaré hierarchy extraction — learn tree structure from edge lists |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-28 02:13 UTC.*
+*Auto-generated from git history. Last synced: 2026-03-28 06:22 UTC.*
