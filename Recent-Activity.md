@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-04-14 23:47:17 -0400 | Stephane Pareilleux | docs(readme): refresh counts — 56 crates / 61 tools, add ix-catalog-core + ix-net |
+| 2026-04-14 23:24:17 -0400 | Stephane Pareilleux | fix(wiki): skip push step when PAT_TOKEN is absent (instead of hard-failing) |
+| 2026-04-14 23:21:33 -0400 | Stephane Pareilleux | fix(wiki): grant contents:write so the push step can update the wiki |
 | 2026-04-14 23:16:55 -0400 | Stephane Pareilleux | fix(wiki): replace head -N with awk NR<=N to avoid SIGPIPE under pipefail |
 | 2026-04-14 22:45:13 -0400 | Stephane Pareilleux | ci(wiki): local wiki-sync workflow independent of Demerzel cross-repo |
 | 2026-04-14 22:29:06 -0400 | Stephane Pareilleux | docs(plans): R4 meta-MCP gateway design (demerzel-gateway) |
@@ -23,9 +26,6 @@
 | 2026-04-14 16:43:39 -0400 | Stephane Pareilleux | docs: grammar + RFC catalog guides, MANUAL/README bumped to 61 tools |
 | 2026-04-14 16:39:16 -0400 | Stephane Pareilleux | feat(ix-agent): ix_grammar_catalog + ix_rfc_catalog + ix_catalog_list MCP tools |
 | 2026-04-14 16:35:04 -0400 | Stephane Pareilleux | feat(ix-net): RFC catalog with ~70 curated entries + obsolescence graph |
-| 2026-04-14 16:28:51 -0400 | Stephane Pareilleux | feat(ix-grammar): catalog of 30 real-world grammars + EBNF/ABNF parsers |
-| 2026-04-14 16:21:17 -0400 | Stephane Pareilleux | refactor(ix-code): implement Catalog trait for existing catalog |
-| 2026-04-14 16:18:47 -0400 | Stephane Pareilleux | feat(ix-catalog-core): shared Catalog trait + helpers |
 
 ---
-*Auto-generated from git history. Last synced: 2026-04-15 03:18 UTC (ix @ 2a964e6).*
+*Auto-generated from git history. Last synced: 2026-04-15 03:52 UTC (ix @ 9cf453f).*
