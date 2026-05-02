@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-02 15:16:09 -0400 | Stephane Pareilleux | feat(ix-voicings): lazy-fetch full voicing metadata on demand — phase 5 |
+| 2026-05-02 13:35:14 -0400 | Stephane Pareilleux | test(ix-agent): voicings.payload.v1 contract test — phase 4 closure |
+| 2026-05-02 13:29:13 -0400 | Stephane Pareilleux | test(ix-agent): bump parity allowlist for ix_voicings_payload |
+| 2026-05-02 13:13:04 -0400 | Stephane Pareilleux | chore(governance): bump submodule with voicings.payload.v1 schema + plan status |
+| 2026-05-02 12:43:44 -0400 | Stephane Pareilleux | chore(ci): clippy unnecessary_sort_by in ix-agent triage |
+| 2026-05-02 12:18:43 -0400 | Stephane Pareilleux | chore(ci): clear two pre-existing clippy errors blocking workspace lint |
+| 2026-05-02 12:18:16 -0400 | Stephane Pareilleux | feat(ix-agent, ix-voicings): Phase 1 of voicings → Prime Radiant integration |
+| 2026-05-02 12:11:55 -0400 | Stephane Pareilleux | docs(plans): voicings → Prime Radiant integration plan + metadata-gap finding |
+| 2026-05-02 12:07:32 -0400 | Stephane Pareilleux | feat(ix-voicings): 3D voicing-cloud viewer (Three.js + binary buffer) |
+| 2026-05-02 11:46:55 -0400 | Stephane Pareilleux | feat(ix-voicings): color points by cluster or chord family |
+| 2026-05-02 11:41:32 -0400 | Stephane Pareilleux | test(ix-fuzzy): hex-merge conformance corpus + Hari-side cross-repo proof |
+| 2026-05-02 10:59:08 -0400 | Stephane Pareilleux | feat(ix-voicings/web): click a region to list its voicings + fair minority render |
+| 2026-05-02 00:47:58 -0400 | Stephane Pareilleux | fix(ix-voicings/web): make bass visible — weight minorities heavier |
+| 2026-05-01 23:44:54 -0400 | Stephane Pareilleux | feat(ix-voicings): browser viewer for the t-SNE voicing embedding |
+| 2026-05-01 23:35:50 -0400 | Stephane Pareilleux | fix(ga-chatbot): land missing algebra module + ignore viz outputs |
 | 2026-04-30 00:46:44 -0400 | Stephane Pareilleux | feat(ix-manifold, ix-voicings): Barnes-Hut t-SNE via bhtsne 0.5.3 |
 | 2026-04-29 22:47:00 -0400 | Stephane Pareilleux | feat(ix-agent, ix-voicings): expose t-SNE as MCP tool + OPTIC-K consumer |
 | 2026-04-29 22:10:40 -0400 | Stephane Pareilleux | feat(ix-manifold): pure-Rust t-SNE for embedding visualization |
 | 2026-04-29 21:46:26 -0400 | Stephane Pareilleux | feat(sentrux): add architectural rules + lock current quality as regression gate |
 | 2026-04-29 21:06:47 -0400 | Stephane Pareilleux | feat(mcp): add sentrux as 5th federation peer (realtime structural sensor) |
-| 2026-04-29 20:54:28 -0400 | Stephane Pareilleux | feat(diagnostics, autoresearch): --balanced-full uses ALL minority-class data |
-| 2026-04-29 20:41:55 -0400 | Stephane Pareilleux | feat(ix-autoresearch): production-weights baseline + class_samples 500→4000 |
-| 2026-04-29 19:23:13 -0400 | Stephane Pareilleux | docs(autoresearch): Phase 7 results — weak signal, not conclusive |
-| 2026-04-29 19:11:11 -0400 | Stephane Pareilleux | feat(ix-autoresearch): Phase 7 — live RebuildMode::CIReduced + validation harness |
-| 2026-04-29 18:27:57 -0400 | Stephane Pareilleux | feat(ix-autoresearch): add Phase 6 end-to-end demo example |
-| 2026-04-27 00:36:38 -0400 | Stephane Pareilleux | feat(ix-autoresearch): Phase 4 + Phase 5 — Target B (chatbot) + Target A (optick mocked) |
-| 2026-04-27 00:25:32 -0400 | Stephane Pareilleux | feat(ix-autoresearch, ix-agent): Phase 3 — clap CLI + ix_autoresearch_run MCP tool |
-| 2026-04-26 22:44:56 -0400 | Stephane Pareilleux | feat(ix-autoresearch): Phase 2 — Target C grammar adapter end-to-end |
-| 2026-04-26 22:35:29 -0400 | Stephane Pareilleux | feat(ix-autoresearch): Phase 1 — kernel foundation, JSONL log, strategies, milestones |
-| 2026-04-26 15:56:20 -0400 | Stephane Pareilleux | docs(plans): ix-autoresearch second-pass review — security + governance + spec-flow |
-| 2026-04-26 15:42:57 -0400 | Stephane Pareilleux | docs(plans): ix-autoresearch deepen-plan pass — 7 parallel research agents folded |
-| 2026-04-26 15:17:25 -0400 | Stephane Pareilleux | docs(brainstorms): ix-autoresearch — Karpathy-style edit-eval-iterate framework |
-| 2026-04-26 12:54:07 -0400 | Stephane Pareilleux | feat(ga-chatbot): adversarial-QA algebra category — fixtures grounded in ix-bracelet |
-| 2026-04-26 12:49:31 -0400 | Stephane Pareilleux | feat(ix-bracelet, ix-optick-invariants): Z-pair enumeration + Phase 3 invariant #36 |
-| 2026-04-26 11:14:43 -0400 | Stephane Pareilleux | feat(ix-agent): expose ix_grothendieck_{delta,nearby,path} MCP tools |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-02 04:34 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-02 20:15 UTC.*
