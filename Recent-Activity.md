@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-02 17:59:29 -0400 | Stephane Pareilleux | docs(maturity): promote ix-cache, ix-probabilistic, ix-game, ix-rl to Stable |
+| 2026-05-02 17:23:20 -0400 | Stephane Pareilleux | chore(ci): clippy io_other_error reintroduced in voicings phase 5 |
+| 2026-05-02 16:47:32 -0400 | Stephane Pareilleux | test(ix-fuzzy): switch hex-merge conformance to canonical Demerzel fixtures |
 | 2026-05-02 15:16:09 -0400 | Stephane Pareilleux | feat(ix-voicings): lazy-fetch full voicing metadata on demand — phase 5 |
 | 2026-05-02 13:35:14 -0400 | Stephane Pareilleux | test(ix-agent): voicings.payload.v1 contract test — phase 4 closure |
 | 2026-05-02 13:29:13 -0400 | Stephane Pareilleux | test(ix-agent): bump parity allowlist for ix_voicings_payload |
@@ -23,9 +26,6 @@
 | 2026-05-01 23:35:50 -0400 | Stephane Pareilleux | fix(ga-chatbot): land missing algebra module + ignore viz outputs |
 | 2026-04-30 00:46:44 -0400 | Stephane Pareilleux | feat(ix-manifold, ix-voicings): Barnes-Hut t-SNE via bhtsne 0.5.3 |
 | 2026-04-29 22:47:00 -0400 | Stephane Pareilleux | feat(ix-agent, ix-voicings): expose t-SNE as MCP tool + OPTIC-K consumer |
-| 2026-04-29 22:10:40 -0400 | Stephane Pareilleux | feat(ix-manifold): pure-Rust t-SNE for embedding visualization |
-| 2026-04-29 21:46:26 -0400 | Stephane Pareilleux | feat(sentrux): add architectural rules + lock current quality as regression gate |
-| 2026-04-29 21:06:47 -0400 | Stephane Pareilleux | feat(mcp): add sentrux as 5th federation peer (realtime structural sensor) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-02 20:15 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-02 22:22 UTC.*
