@@ -19,6 +19,7 @@ crates/ix-agent-core
 crates/ix-approval
 crates/ix-autograd
 crates/ix-autoresearch
+crates/ix-blast-radius
 crates/ix-bracelet
 crates/ix-cache
 crates/ix-catalog-core
@@ -42,7 +43,6 @@ crates/ix-graph
 crates/ix-harness-cargo
 crates/ix-harness-clippy
 crates/ix-harness-ga
-crates/ix-harness-github-actions
 ```
 
 ---

@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-05-02 17:59:29 -0400 | Stephane Pareilleux | docs(maturity): promote ix-cache, ix-probabilistic, ix-game, ix-rl to Stable |
-| 2026-05-02 17:23:20 -0400 | Stephane Pareilleux | chore(ci): clippy io_other_error reintroduced in voicings phase 5 |
-| 2026-05-02 16:47:32 -0400 | Stephane Pareilleux | test(ix-fuzzy): switch hex-merge conformance to canonical Demerzel fixtures |
-| 2026-05-02 15:16:09 -0400 | Stephane Pareilleux | feat(ix-voicings): lazy-fetch full voicing metadata on demand — phase 5 |
-| 2026-05-02 13:35:14 -0400 | Stephane Pareilleux | test(ix-agent): voicings.payload.v1 contract test — phase 4 closure |
-| 2026-05-02 13:29:13 -0400 | Stephane Pareilleux | test(ix-agent): bump parity allowlist for ix_voicings_payload |
-| 2026-05-02 13:13:04 -0400 | Stephane Pareilleux | chore(governance): bump submodule with voicings.payload.v1 schema + plan status |
-| 2026-05-02 12:43:44 -0400 | Stephane Pareilleux | chore(ci): clippy unnecessary_sort_by in ix-agent triage |
-| 2026-05-02 12:18:43 -0400 | Stephane Pareilleux | chore(ci): clear two pre-existing clippy errors blocking workspace lint |
-| 2026-05-02 12:18:16 -0400 | Stephane Pareilleux | feat(ix-agent, ix-voicings): Phase 1 of voicings → Prime Radiant integration |
-| 2026-05-02 12:11:55 -0400 | Stephane Pareilleux | docs(plans): voicings → Prime Radiant integration plan + metadata-gap finding |
-| 2026-05-02 12:07:32 -0400 | Stephane Pareilleux | feat(ix-voicings): 3D voicing-cloud viewer (Three.js + binary buffer) |
-| 2026-05-02 11:46:55 -0400 | Stephane Pareilleux | feat(ix-voicings): color points by cluster or chord family |
-| 2026-05-02 11:41:32 -0400 | Stephane Pareilleux | test(ix-fuzzy): hex-merge conformance corpus + Hari-side cross-repo proof |
-| 2026-05-02 10:59:08 -0400 | Stephane Pareilleux | feat(ix-voicings/web): click a region to list its voicings + fair minority render |
-| 2026-05-02 00:47:58 -0400 | Stephane Pareilleux | fix(ix-voicings/web): make bass visible — weight minorities heavier |
-| 2026-05-01 23:44:54 -0400 | Stephane Pareilleux | feat(ix-voicings): browser viewer for the t-SNE voicing embedding |
-| 2026-05-01 23:35:50 -0400 | Stephane Pareilleux | fix(ga-chatbot): land missing algebra module + ignore viz outputs |
-| 2026-04-30 00:46:44 -0400 | Stephane Pareilleux | feat(ix-manifold, ix-voicings): Barnes-Hut t-SNE via bhtsne 0.5.3 |
-| 2026-04-29 22:47:00 -0400 | Stephane Pareilleux | feat(ix-agent, ix-voicings): expose t-SNE as MCP tool + OPTIC-K consumer |
+| 2026-05-15 20:13:47 -0400 | Stephane Pareilleux | feat(quality): schema-pin sidecar for state/quality/** + state/quality-snapshots/** (#37) |
+| 2026-05-15 20:13:44 -0400 | Stephane Pareilleux | feat: Karpathy/Cherny session-digest discipline (bash) + /correct skill + CI (#36) |
+| 2026-05-15 18:41:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-05-14 18:45:02 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-05-13 18:46:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-05-13 00:36:40 -0400 | Stephane Pareilleux | docs(triage): GA #42 + #43 perf wins — verify shipped vs half-shipped |
+| 2026-05-13 00:31:33 -0400 | Stephane Pareilleux | docs(triage): GA issue #204 — grounded analysis + chat-surfaces.md draft |
+| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | chore(federation): register hari MCP peer |
+| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | docs(triage): manual GA issue triage — work Seldon should have done |
+| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | docs(plans): reality-check the Demerzel Cherny-compliance claim |
+| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | docs(plans): add Cherny ↔ Demerzel mapping to self-improvement-loops plan |
+| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | chore: gitignore Claude Code runtime state + add scholar-review skill |
+| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | docs(plans): self-improvement loops — TARS audit corrections + issue templates |
+| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | docs(plans): self-improvement loops — audit + gap matrix across ecosystem |
+| 2026-05-12 18:45:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-05-11 19:09:30 -0400 | Stephane Pareilleux | chore(voicings): regenerate guitar Phase B artifacts on full 667k corpus |
+| 2026-05-11 19:09:18 -0400 | Stephane Pareilleux | perf(ix-voicings): subsample silhouette score for n > 10k |
+| 2026-05-11 18:30:56 -0400 | Stephane Pareilleux | chore(voicings): regenerate chord-voicings book for bass+ukulele full corpora |
+| 2026-05-11 17:28:23 -0400 | Stephane Pareilleux | chore(voicings): regenerate bass+ukulele Phase B artifacts on full corpora |
+| 2026-05-11 17:23:04 -0400 | Stephane Pareilleux | fix(ix-voicings): predict cluster from centroids for corpus rows beyond sample (#34) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-02 22:22 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-16 00:14 UTC.*
