@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-16 00:14:13 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-15 20:13:47 -0400 | Stephane Pareilleux | feat(quality): schema-pin sidecar for state/quality/** + state/quality-snapshots/** (#37) |
 | 2026-05-15 20:13:44 -0400 | Stephane Pareilleux | feat: Karpathy/Cherny session-digest discipline (bash) + /correct skill + CI (#36) |
 | 2026-05-15 18:41:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-05-11 19:09:18 -0400 | Stephane Pareilleux | perf(ix-voicings): subsample silhouette score for n > 10k |
 | 2026-05-11 18:30:56 -0400 | Stephane Pareilleux | chore(voicings): regenerate chord-voicings book for bass+ukulele full corpora |
 | 2026-05-11 17:28:23 -0400 | Stephane Pareilleux | chore(voicings): regenerate bass+ukulele Phase B artifacts on full corpora |
-| 2026-05-11 17:23:04 -0400 | Stephane Pareilleux | fix(ix-voicings): predict cluster from centroids for corpus rows beyond sample (#34) |
 
 ---
 *Auto-generated from git history. Last synced: 2026-05-16 00:14 UTC.*
