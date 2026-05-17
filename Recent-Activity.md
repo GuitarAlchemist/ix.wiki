@@ -6,6 +6,19 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-17 02:03:42 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-05-16 18:21:58 +0000 | demerzel-bot | chore: update Demerzel submodule (5 commits) |
+| 2026-05-16 10:59:59 -0400 | Stephane Pareilleux | Merge pull request #42 from GuitarAlchemist/pin-agent-blackbox-beta |
+| 2026-05-16 10:45:11 -0400 | Stephane Pareilleux | ci: pin agent blackbox beta release |
+| 2026-05-16 02:32:55 -0400 | Stephane Pareilleux | ci: add blackbox trace and blast-radius evidence (#41) |
+| 2026-05-16 06:29:43 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-05-16 01:48:22 -0400 | Stephane Pareilleux | ci: add agent blackbox risk report (#40) |
+| 2026-05-15 21:29:42 -0400 | Stephane Pareilleux | chore: lower auto-compact threshold to 40% (#39) |
+| 2026-05-16 01:29:40 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-05-16 00:58:12 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-05-15 20:57:49 -0400 | Stephane Pareilleux | feat(ci): qa-verdict-dispatch.yml — sender to Demerzel tribunal (#38) |
+| 2026-05-16 00:25:20 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-05-16 00:15:09 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-16 00:14:13 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-15 20:13:47 -0400 | Stephane Pareilleux | feat(quality): schema-pin sidecar for state/quality/** + state/quality-snapshots/** (#37) |
 | 2026-05-15 20:13:44 -0400 | Stephane Pareilleux | feat: Karpathy/Cherny session-digest discipline (bash) + /correct skill + CI (#36) |
@@ -13,19 +26,6 @@
 | 2026-05-14 18:45:02 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-05-13 18:46:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-05-13 00:36:40 -0400 | Stephane Pareilleux | docs(triage): GA #42 + #43 perf wins — verify shipped vs half-shipped |
-| 2026-05-13 00:31:33 -0400 | Stephane Pareilleux | docs(triage): GA issue #204 — grounded analysis + chat-surfaces.md draft |
-| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | chore(federation): register hari MCP peer |
-| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | docs(triage): manual GA issue triage — work Seldon should have done |
-| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | docs(plans): reality-check the Demerzel Cherny-compliance claim |
-| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | docs(plans): add Cherny ↔ Demerzel mapping to self-improvement-loops plan |
-| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | chore: gitignore Claude Code runtime state + add scholar-review skill |
-| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | docs(plans): self-improvement loops — TARS audit corrections + issue templates |
-| 2026-05-13 00:25:03 -0400 | Stephane Pareilleux | docs(plans): self-improvement loops — audit + gap matrix across ecosystem |
-| 2026-05-12 18:45:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-11 19:09:30 -0400 | Stephane Pareilleux | chore(voicings): regenerate guitar Phase B artifacts on full 667k corpus |
-| 2026-05-11 19:09:18 -0400 | Stephane Pareilleux | perf(ix-voicings): subsample silhouette score for n > 10k |
-| 2026-05-11 18:30:56 -0400 | Stephane Pareilleux | chore(voicings): regenerate chord-voicings book for bass+ukulele full corpora |
-| 2026-05-11 17:28:23 -0400 | Stephane Pareilleux | chore(voicings): regenerate bass+ukulele Phase B artifacts on full corpora |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-16 00:14 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-17 21:36 UTC.*
