@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-17 22:56:01 -0400 | Stephane Pareilleux | chore(federation): register hari MCP peer (#35) |
+| 2026-05-17 22:22:37 -0400 | Stephane Pareilleux | docs: add CONTEXT.md (2) and CONTRACTS.md (12) for stable-tier crates (#49) |
+| 2026-05-17 21:30:17 -0400 | Stephane Pareilleux | chore: cargo fmt --all (close chronic risk-report fmt drift from PR #43) (#48) |
 | 2026-05-17 21:04:24 -0400 | Stephane Pareilleux | feat(stable-surface): enforce Stable-tier API contract in CI (#46) |
 | 2026-05-17 21:03:30 -0400 | Stephane Pareilleux | fix(ix-quality-trend): no more silent skips in snapshot loader (#45) |
 | 2026-05-17 20:48:56 -0400 | Stephane Pareilleux | docs(ix-autoresearch): pin JSONL boundary contract for Hari consumption (#44) |
@@ -23,9 +26,6 @@
 | 2026-05-16 01:29:40 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-16 00:58:12 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-15 20:57:49 -0400 | Stephane Pareilleux | feat(ci): qa-verdict-dispatch.yml — sender to Demerzel tribunal (#38) |
-| 2026-05-16 00:25:20 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-05-16 00:15:09 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-05-16 00:14:13 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-18 01:04 UTC (ix @ 370576e).*
+*Auto-generated from git history. Last synced: 2026-05-18 07:44 UTC (ix @ 0f3a2c3).*
