@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-17 21:04:24 -0400 | Stephane Pareilleux | feat(stable-surface): enforce Stable-tier API contract in CI (#46) |
 | 2026-05-17 21:03:30 -0400 | Stephane Pareilleux | fix(ix-quality-trend): no more silent skips in snapshot loader (#45) |
 | 2026-05-17 20:48:56 -0400 | Stephane Pareilleux | docs(ix-autoresearch): pin JSONL boundary contract for Hari consumption (#44) |
 | 2026-05-17 20:48:14 -0400 | Stephane Pareilleux | feat(ix-agent): per-consumer MCP tool scopes (POC: agent-blackbox) (#47) |
@@ -25,7 +26,6 @@
 | 2026-05-16 00:25:20 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-16 00:15:09 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-16 00:14:13 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-05-15 20:13:47 -0400 | Stephane Pareilleux | feat(quality): schema-pin sidecar for state/quality/** + state/quality-snapshots/** (#37) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-18 01:03 UTC (ix @ 0d58060).*
+*Auto-generated from git history. Last synced: 2026-05-18 01:04 UTC (ix @ 370576e).*
