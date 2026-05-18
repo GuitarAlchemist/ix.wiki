@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-17 21:03:30 -0400 | Stephane Pareilleux | fix(ix-quality-trend): no more silent skips in snapshot loader (#45) |
+| 2026-05-17 20:48:56 -0400 | Stephane Pareilleux | docs(ix-autoresearch): pin JSONL boundary contract for Hari consumption (#44) |
+| 2026-05-17 20:48:14 -0400 | Stephane Pareilleux | feat(ix-agent): per-consumer MCP tool scopes (POC: agent-blackbox) (#47) |
 | 2026-05-17 17:37:15 -0400 | Stephane Pareilleux | feat(install-audit): close ix's 7 deductions (71 -> 110) (#43) |
 | 2026-05-17 21:36:31 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-17 02:03:42 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
@@ -23,9 +26,6 @@
 | 2026-05-16 00:15:09 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-16 00:14:13 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-15 20:13:47 -0400 | Stephane Pareilleux | feat(quality): schema-pin sidecar for state/quality/** + state/quality-snapshots/** (#37) |
-| 2026-05-15 20:13:44 -0400 | Stephane Pareilleux | feat: Karpathy/Cherny session-digest discipline (bash) + /correct skill + CI (#36) |
-| 2026-05-15 18:41:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-14 18:45:02 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-17 21:37 UTC (ix @ 97b5600).*
+*Auto-generated from git history. Last synced: 2026-05-18 01:03 UTC (ix @ 0d58060).*
