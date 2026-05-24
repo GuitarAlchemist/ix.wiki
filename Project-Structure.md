@@ -128,6 +128,7 @@ crates/ix-sanitize
 crates/ix-search
 crates/ix-sedenion
 crates/ix-sentinel
+crates/ix-sentrux-annotations
 crates/ix-session
 crates/ix-signal
 crates/ix-skill
