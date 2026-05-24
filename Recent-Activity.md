@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-24 12:58:55 -0400 | Stephane Pareilleux | docs(claude): /correct rule -- attach @ai: annotations for in-code claims (#56) |
 | 2026-05-24 12:58:52 -0400 | Stephane Pareilleux | feat(ai-annotations): schema contract + extractor crate (phase 0) (#54) |
 | 2026-05-24 11:14:53 -0400 | Stephane Pareilleux | feat(hooks): periodic mid-session digest + auto /correct + PR rationale capture (#51) |
 | 2026-05-23 15:05:09 -0400 | Stephane Pareilleux | test(stub-responses): canned answers for 12 chatbot showcase prompts |
@@ -25,7 +26,6 @@
 | 2026-05-16 10:59:59 -0400 | Stephane Pareilleux | Merge pull request #42 from GuitarAlchemist/pin-agent-blackbox-beta |
 | 2026-05-16 10:45:11 -0400 | Stephane Pareilleux | ci: pin agent blackbox beta release |
 | 2026-05-16 02:32:55 -0400 | Stephane Pareilleux | ci: add blackbox trace and blast-radius evidence (#41) |
-| 2026-05-16 06:29:43 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-24 16:59 UTC (ix @ b6f066f).*
+*Auto-generated from git history. Last synced: 2026-05-24 16:59 UTC (ix @ 2d5c5bf).*
