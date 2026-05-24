@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-24 12:59:58 -0400 | Stephane Pareilleux | docs(claude): /correct rule — scan Codex bot comments before merge (#53) |
+| 2026-05-24 12:58:58 -0400 | Stephane Pareilleux | feat(traceability-tree): schema contract + validation plan (phase 0 of 6) (#57) |
 | 2026-05-24 12:58:55 -0400 | Stephane Pareilleux | docs(claude): /correct rule -- attach @ai: annotations for in-code claims (#56) |
 | 2026-05-24 12:58:52 -0400 | Stephane Pareilleux | feat(ai-annotations): schema contract + extractor crate (phase 0) (#54) |
 | 2026-05-24 11:14:53 -0400 | Stephane Pareilleux | feat(hooks): periodic mid-session digest + auto /correct + PR rationale capture (#51) |
@@ -24,8 +26,6 @@
 | 2026-05-17 02:03:42 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-16 18:21:58 +0000 | demerzel-bot | chore: update Demerzel submodule (5 commits) |
 | 2026-05-16 10:59:59 -0400 | Stephane Pareilleux | Merge pull request #42 from GuitarAlchemist/pin-agent-blackbox-beta |
-| 2026-05-16 10:45:11 -0400 | Stephane Pareilleux | ci: pin agent blackbox beta release |
-| 2026-05-16 02:32:55 -0400 | Stephane Pareilleux | ci: add blackbox trace and blast-radius evidence (#41) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-24 16:59 UTC (ix @ 2d5c5bf).*
+*Auto-generated from git history. Last synced: 2026-05-24 17:00 UTC (ix @ 0ce2137).*
