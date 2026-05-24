@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-24 16:00:14 -0400 | Stephane Pareilleux | feat(ai-annotations): @ai:business-value + @ai:hot-path kinds (schema v2) (#59) |
 | 2026-05-24 12:59:58 -0400 | Stephane Pareilleux | docs(claude): /correct rule — scan Codex bot comments before merge (#53) |
 | 2026-05-24 12:58:58 -0400 | Stephane Pareilleux | feat(traceability-tree): schema contract + validation plan (phase 0 of 6) (#57) |
 | 2026-05-24 12:58:55 -0400 | Stephane Pareilleux | docs(claude): /correct rule -- attach @ai: annotations for in-code claims (#56) |
@@ -25,7 +26,6 @@
 | 2026-05-17 21:36:31 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-17 02:03:42 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-16 18:21:58 +0000 | demerzel-bot | chore: update Demerzel submodule (5 commits) |
-| 2026-05-16 10:59:59 -0400 | Stephane Pareilleux | Merge pull request #42 from GuitarAlchemist/pin-agent-blackbox-beta |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-24 17:00 UTC (ix @ 0ce2137).*
+*Auto-generated from git history. Last synced: 2026-05-24 20:00 UTC (ix @ ed57f96).*
