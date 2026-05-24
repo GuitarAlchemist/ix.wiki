@@ -6,6 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-24 12:58:52 -0400 | Stephane Pareilleux | feat(ai-annotations): schema contract + extractor crate (phase 0) (#54) |
+| 2026-05-24 11:14:53 -0400 | Stephane Pareilleux | feat(hooks): periodic mid-session digest + auto /correct + PR rationale capture (#51) |
+| 2026-05-23 15:05:09 -0400 | Stephane Pareilleux | test(stub-responses): canned answers for 12 chatbot showcase prompts |
+| 2026-05-23 12:43:53 -0400 | Stephane Pareilleux | chore(coordination): add live ecosystem manifest sync and SessionStart hook injection |
+| 2026-05-23 12:38:55 -0400 | Stephane Pareilleux | feat(chatbot): add Semantic Quality Index (SQI) and fix Clippy mapping |
 | 2026-05-17 22:56:01 -0400 | Stephane Pareilleux | chore(federation): register hari MCP peer (#35) |
 | 2026-05-17 22:22:37 -0400 | Stephane Pareilleux | docs: add CONTEXT.md (2) and CONTRACTS.md (12) for stable-tier crates (#49) |
 | 2026-05-17 21:30:17 -0400 | Stephane Pareilleux | chore: cargo fmt --all (close chronic risk-report fmt drift from PR #43) (#48) |
@@ -21,11 +26,6 @@
 | 2026-05-16 10:45:11 -0400 | Stephane Pareilleux | ci: pin agent blackbox beta release |
 | 2026-05-16 02:32:55 -0400 | Stephane Pareilleux | ci: add blackbox trace and blast-radius evidence (#41) |
 | 2026-05-16 06:29:43 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-05-16 01:48:22 -0400 | Stephane Pareilleux | ci: add agent blackbox risk report (#40) |
-| 2026-05-15 21:29:42 -0400 | Stephane Pareilleux | chore: lower auto-compact threshold to 40% (#39) |
-| 2026-05-16 01:29:40 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-05-16 00:58:12 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-05-15 20:57:49 -0400 | Stephane Pareilleux | feat(ci): qa-verdict-dispatch.yml — sender to Demerzel tribunal (#38) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-18 07:44 UTC (ix @ 0f3a2c3).*
+*Auto-generated from git history. Last synced: 2026-05-24 16:59 UTC (ix @ b6f066f).*

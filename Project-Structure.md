@@ -4,6 +4,7 @@
 
 ```
 .
+.antigravitycli
 .claude
 .claude/.claude-plugin
 .claude/agents
@@ -16,6 +17,7 @@ crates/ga-chatbot
 crates/ix-adversarial
 crates/ix-agent
 crates/ix-agent-core
+crates/ix-ai-annotations
 crates/ix-approval
 crates/ix-autograd
 crates/ix-autoresearch
@@ -61,8 +63,6 @@ crates/ix-optick-invariants
 crates/ix-optick-sae
 crates/ix-optimize
 crates/ix-pipeline
-crates/ix-probabilistic
-crates/ix-quality-trend
 ```
 
 ## Crates
@@ -72,6 +72,7 @@ crates/ga-chatbot
 crates/ix-adversarial
 crates/ix-agent
 crates/ix-agent-core
+crates/ix-ai-annotations
 crates/ix-approval
 crates/ix-autograd
 crates/ix-autoresearch
