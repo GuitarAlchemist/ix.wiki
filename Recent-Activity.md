@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-31 16:52:40 -0400 | Stephane Pareilleux | feat(ix-assumption-graph): temporal assumption graph — hexavalent belief graph over time (#74) |
+| 2026-05-29 22:00:45 -0400 | Stephane Pareilleux | feat(adversarial-qa): semantic judge-panel workflow for the LLM-deferred tier (#69) |
 | 2026-05-24 16:12:17 -0400 | Stephane Pareilleux | feat(ix-sentrux-annotations): --emit-untested mode for high-value uncovered files (#62) |
 | 2026-05-24 16:01:15 -0400 | Stephane Pareilleux | feat(ix-sentrux-annotations): bridge sentrux findings → AI annotation pipeline (#61) |
 | 2026-05-24 16:00:14 -0400 | Stephane Pareilleux | feat(ai-annotations): @ai:business-value + @ai:hot-path kinds (schema v2) (#59) |
@@ -24,8 +26,6 @@
 | 2026-05-17 21:03:30 -0400 | Stephane Pareilleux | fix(ix-quality-trend): no more silent skips in snapshot loader (#45) |
 | 2026-05-17 20:48:56 -0400 | Stephane Pareilleux | docs(ix-autoresearch): pin JSONL boundary contract for Hari consumption (#44) |
 | 2026-05-17 20:48:14 -0400 | Stephane Pareilleux | feat(ix-agent): per-consumer MCP tool scopes (POC: agent-blackbox) (#47) |
-| 2026-05-17 17:37:15 -0400 | Stephane Pareilleux | feat(install-audit): close ix's 7 deductions (71 -> 110) (#43) |
-| 2026-05-17 21:36:31 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-25 07:54 UTC (ix @ 6e3c679).*
+*Auto-generated from git history. Last synced: 2026-05-31 20:52 UTC (ix @ 478c232).*

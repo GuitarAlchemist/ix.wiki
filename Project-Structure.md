@@ -10,6 +10,7 @@
 .claude/agents
 .claude/hooks
 .claude/skills
+.claude/workflows
 .sentrux
 .zed
 crates
@@ -19,6 +20,7 @@ crates/ix-agent
 crates/ix-agent-core
 crates/ix-ai-annotations
 crates/ix-approval
+crates/ix-assumption-graph
 crates/ix-autograd
 crates/ix-autoresearch
 crates/ix-blast-radius
@@ -61,8 +63,6 @@ crates/ix-number-theory
 crates/ix-optick
 crates/ix-optick-invariants
 crates/ix-optick-sae
-crates/ix-optimize
-crates/ix-pipeline
 ```
 
 ## Crates
@@ -74,6 +74,7 @@ crates/ix-agent
 crates/ix-agent-core
 crates/ix-ai-annotations
 crates/ix-approval
+crates/ix-assumption-graph
 crates/ix-autograd
 crates/ix-autoresearch
 crates/ix-blast-radius
