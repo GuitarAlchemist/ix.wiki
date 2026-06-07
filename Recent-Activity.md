@@ -6,6 +6,10 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-07 15:38:58 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): run-time data binding via `{param}` — closes the dominant refusal (#89) |
+| 2026-06-07 14:55:54 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `eigen` skill — catalog-breadth fix #3 (#88) |
+| 2026-06-07 14:33:11 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `dbscan` skill — catalog-breadth fix #2 (#87) |
+| 2026-06-07 13:50:52 -0400 | Stephane Pareilleux | fix(ci): quote step name so the assumption-drift gate actually parses (#86) |
 | 2026-06-07 13:16:33 -0400 | Stephane Pareilleux | feat(ix-pipeline): chain-of-evidence v1 — per-run provenance record (ix-lock/v2) (#85) |
 | 2026-06-07 12:39:59 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): skill output schemas — multi-stage compositions now EXECUTE (#84) |
 | 2026-06-07 11:40:01 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `pca` skill — first dogfood catalog-breadth fix (#83) |
@@ -22,10 +26,6 @@
 | 2026-05-24 16:01:15 -0400 | Stephane Pareilleux | feat(ix-sentrux-annotations): bridge sentrux findings → AI annotation pipeline (#61) |
 | 2026-05-24 16:00:14 -0400 | Stephane Pareilleux | feat(ai-annotations): @ai:business-value + @ai:hot-path kinds (schema v2) (#59) |
 | 2026-05-24 12:59:58 -0400 | Stephane Pareilleux | docs(claude): /correct rule — scan Codex bot comments before merge (#53) |
-| 2026-05-24 12:58:58 -0400 | Stephane Pareilleux | feat(traceability-tree): schema contract + validation plan (phase 0 of 6) (#57) |
-| 2026-05-24 12:58:55 -0400 | Stephane Pareilleux | docs(claude): /correct rule -- attach @ai: annotations for in-code claims (#56) |
-| 2026-05-24 12:58:52 -0400 | Stephane Pareilleux | feat(ai-annotations): schema contract + extractor crate (phase 0) (#54) |
-| 2026-05-24 11:14:53 -0400 | Stephane Pareilleux | feat(hooks): periodic mid-session digest + auto /correct + PR rationale capture (#51) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-07 17:16 UTC (ix @ c945c1d).*
+*Auto-generated from git history. Last synced: 2026-06-07 19:39 UTC (ix @ 4011bf4).*
