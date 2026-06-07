@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-07 00:19:06 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): embedding coverage gate — bge-base-en-v1.5 in-process, TF-IDF fallback (#81) |
 | 2026-06-06 23:32:41 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): translation-yield instrument (metric+guardrail pair) + tamper-evident constitution pin (#80) |
 | 2026-06-06 22:53:00 -0400 | Stephane Pareilleux | feat(ix-skill): coverage-gate probe corpus + TF-IDF baseline (embeddings front) (#79) |
 | 2026-06-06 20:55:32 -0400 | Stephane Pareilleux | feat(ix-pipeline): execution-time governance gate over RESOLVED stage args (#78) |
@@ -25,7 +26,6 @@
 | 2026-05-23 12:43:53 -0400 | Stephane Pareilleux | chore(coordination): add live ecosystem manifest sync and SessionStart hook injection |
 | 2026-05-23 12:38:55 -0400 | Stephane Pareilleux | feat(chatbot): add Semantic Quality Index (SQI) and fix Clippy mapping |
 | 2026-05-17 22:56:01 -0400 | Stephane Pareilleux | chore(federation): register hari MCP peer (#35) |
-| 2026-05-17 22:22:37 -0400 | Stephane Pareilleux | docs: add CONTEXT.md (2) and CONTRACTS.md (12) for stable-tier crates (#49) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-07 03:32 UTC (ix @ 75c2288).*
+*Auto-generated from git history. Last synced: 2026-06-07 04:19 UTC (ix @ 7d283a3).*
