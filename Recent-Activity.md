@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-06 22:53:00 -0400 | Stephane Pareilleux | feat(ix-skill): coverage-gate probe corpus + TF-IDF baseline (embeddings front) (#79) |
 | 2026-06-06 20:55:32 -0400 | Stephane Pareilleux | feat(ix-pipeline): execution-time governance gate over RESOLVED stage args (#78) |
 | 2026-06-06 20:18:48 -0400 | Stephane Pareilleux | feat(ix-skill): NL→pipeline "thinking machine" walking skeleton (#77) |
 | 2026-06-01 00:48:10 -0400 | Stephane Pareilleux | feat(ix-assumption-graph): real @ai: corpus, rollup viewer, dogfood fixes + drift gate (#76) |
@@ -25,7 +26,6 @@
 | 2026-05-17 22:56:01 -0400 | Stephane Pareilleux | chore(federation): register hari MCP peer (#35) |
 | 2026-05-17 22:22:37 -0400 | Stephane Pareilleux | docs: add CONTEXT.md (2) and CONTRACTS.md (12) for stable-tier crates (#49) |
 | 2026-05-17 21:30:17 -0400 | Stephane Pareilleux | chore: cargo fmt --all (close chronic risk-report fmt drift from PR #43) (#48) |
-| 2026-05-17 21:04:24 -0400 | Stephane Pareilleux | feat(stable-surface): enforce Stable-tier API contract in CI (#46) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-07 00:55 UTC (ix @ 6203fa0).*
+*Auto-generated from git history. Last synced: 2026-06-07 02:53 UTC (ix @ 3f84c9f).*
