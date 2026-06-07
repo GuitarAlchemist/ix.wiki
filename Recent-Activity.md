@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-06 23:32:41 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): translation-yield instrument (metric+guardrail pair) + tamper-evident constitution pin (#80) |
 | 2026-06-06 22:53:00 -0400 | Stephane Pareilleux | feat(ix-skill): coverage-gate probe corpus + TF-IDF baseline (embeddings front) (#79) |
 | 2026-06-06 20:55:32 -0400 | Stephane Pareilleux | feat(ix-pipeline): execution-time governance gate over RESOLVED stage args (#78) |
 | 2026-06-06 20:18:48 -0400 | Stephane Pareilleux | feat(ix-skill): NL→pipeline "thinking machine" walking skeleton (#77) |
@@ -25,7 +26,6 @@
 | 2026-05-23 12:38:55 -0400 | Stephane Pareilleux | feat(chatbot): add Semantic Quality Index (SQI) and fix Clippy mapping |
 | 2026-05-17 22:56:01 -0400 | Stephane Pareilleux | chore(federation): register hari MCP peer (#35) |
 | 2026-05-17 22:22:37 -0400 | Stephane Pareilleux | docs: add CONTEXT.md (2) and CONTRACTS.md (12) for stable-tier crates (#49) |
-| 2026-05-17 21:30:17 -0400 | Stephane Pareilleux | chore: cargo fmt --all (close chronic risk-report fmt drift from PR #43) (#48) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-07 02:53 UTC (ix @ 3f84c9f).*
+*Auto-generated from git history. Last synced: 2026-06-07 03:32 UTC (ix @ 75c2288).*
