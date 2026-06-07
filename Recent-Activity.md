@@ -6,6 +6,10 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-07 13:16:33 -0400 | Stephane Pareilleux | feat(ix-pipeline): chain-of-evidence v1 — per-run provenance record (ix-lock/v2) (#85) |
+| 2026-06-07 12:39:59 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): skill output schemas — multi-stage compositions now EXECUTE (#84) |
+| 2026-06-07 11:40:01 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `pca` skill — first dogfood catalog-breadth fix (#83) |
+| 2026-06-07 00:59:40 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): OOD scoring-method sweep — raw cosine wins, wire no calibration (#82) |
 | 2026-06-07 00:19:06 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): embedding coverage gate — bge-base-en-v1.5 in-process, TF-IDF fallback (#81) |
 | 2026-06-06 23:32:41 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): translation-yield instrument (metric+guardrail pair) + tamper-evident constitution pin (#80) |
 | 2026-06-06 22:53:00 -0400 | Stephane Pareilleux | feat(ix-skill): coverage-gate probe corpus + TF-IDF baseline (embeddings front) (#79) |
@@ -22,10 +26,6 @@
 | 2026-05-24 12:58:55 -0400 | Stephane Pareilleux | docs(claude): /correct rule -- attach @ai: annotations for in-code claims (#56) |
 | 2026-05-24 12:58:52 -0400 | Stephane Pareilleux | feat(ai-annotations): schema contract + extractor crate (phase 0) (#54) |
 | 2026-05-24 11:14:53 -0400 | Stephane Pareilleux | feat(hooks): periodic mid-session digest + auto /correct + PR rationale capture (#51) |
-| 2026-05-23 15:05:09 -0400 | Stephane Pareilleux | test(stub-responses): canned answers for 12 chatbot showcase prompts |
-| 2026-05-23 12:43:53 -0400 | Stephane Pareilleux | chore(coordination): add live ecosystem manifest sync and SessionStart hook injection |
-| 2026-05-23 12:38:55 -0400 | Stephane Pareilleux | feat(chatbot): add Semantic Quality Index (SQI) and fix Clippy mapping |
-| 2026-05-17 22:56:01 -0400 | Stephane Pareilleux | chore(federation): register hari MCP peer (#35) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-07 04:19 UTC (ix @ 7d283a3).*
+*Auto-generated from git history. Last synced: 2026-06-07 17:16 UTC (ix @ c945c1d).*
