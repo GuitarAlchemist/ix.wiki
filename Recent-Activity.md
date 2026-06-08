@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-07 15:55:28 -0400 | Stephane Pareilleux | chore(thinking-machine): record dogfood findings #1-#4 closed + open backlog (#90) |
 | 2026-06-07 15:38:58 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): run-time data binding via `{param}` — closes the dominant refusal (#89) |
 | 2026-06-07 14:55:54 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `eigen` skill — catalog-breadth fix #3 (#88) |
 | 2026-06-07 14:33:11 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `dbscan` skill — catalog-breadth fix #2 (#87) |
@@ -25,7 +26,6 @@
 | 2026-05-24 16:12:17 -0400 | Stephane Pareilleux | feat(ix-sentrux-annotations): --emit-untested mode for high-value uncovered files (#62) |
 | 2026-05-24 16:01:15 -0400 | Stephane Pareilleux | feat(ix-sentrux-annotations): bridge sentrux findings → AI annotation pipeline (#61) |
 | 2026-05-24 16:00:14 -0400 | Stephane Pareilleux | feat(ai-annotations): @ai:business-value + @ai:hot-path kinds (schema v2) (#59) |
-| 2026-05-24 12:59:58 -0400 | Stephane Pareilleux | docs(claude): /correct rule — scan Codex bot comments before merge (#53) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-07 19:39 UTC (ix @ 4011bf4).*
+*Auto-generated from git history. Last synced: 2026-06-08 08:05 UTC (ix @ 99da17c).*
