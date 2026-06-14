@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-14 12:53:56 -0400 | Stephane Pareilleux | feat(ix-voicings): Gaussian-splat PLY exporter for volumetric voicing cloud (#68) |
 | 2026-06-14 12:49:29 -0400 | Stephane Pareilleux | feat(ix-invariant-coverage): emit canonical dashboard envelope additively (#65) |
 | 2026-06-14 12:48:25 -0400 | Stephane Pareilleux | chore(workflows): audit for green-but-dead anti-pattern (#63) |
 | 2026-06-14 12:46:11 -0400 | Stephane Pareilleux | feat(sentrux): rules.toml — bump max_fn_lines to current state (#58) |
@@ -25,7 +26,6 @@
 | 2026-06-07 00:59:40 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): OOD scoring-method sweep — raw cosine wins, wire no calibration (#82) |
 | 2026-06-07 00:19:06 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): embedding coverage gate — bge-base-en-v1.5 in-process, TF-IDF fallback (#81) |
 | 2026-06-06 23:32:41 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): translation-yield instrument (metric+guardrail pair) + tamper-evident constitution pin (#80) |
-| 2026-06-06 22:53:00 -0400 | Stephane Pareilleux | feat(ix-skill): coverage-gate probe corpus + TF-IDF baseline (embeddings front) (#79) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-14 16:49 UTC (ix @ 46d33e4).*
+*Auto-generated from git history. Last synced: 2026-06-14 16:54 UTC (ix @ fb9e50f).*
