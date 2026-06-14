@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-14 12:48:25 -0400 | Stephane Pareilleux | chore(workflows): audit for green-but-dead anti-pattern (#63) |
+| 2026-06-14 12:46:11 -0400 | Stephane Pareilleux | feat(sentrux): rules.toml — bump max_fn_lines to current state (#58) |
 | 2026-06-14 12:45:32 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): close last 2 dogfood gaps + catalog-gap-audit batch (registry 57→63) (#92) |
 | 2026-06-14 11:50:30 -0400 | Stephane Pareilleux | chore(agent-blackbox): bump AGENT_BLACKBOX_REF to 90ed651 (case-insensitive harness-audit) (#96) |
 | 2026-06-14 11:48:53 -0400 | Stephane Pareilleux | chore(aihero): tracer-bullet discipline + /teach skill (#94) |
@@ -24,8 +26,6 @@
 | 2026-06-06 23:32:41 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): translation-yield instrument (metric+guardrail pair) + tamper-evident constitution pin (#80) |
 | 2026-06-06 22:53:00 -0400 | Stephane Pareilleux | feat(ix-skill): coverage-gate probe corpus + TF-IDF baseline (embeddings front) (#79) |
 | 2026-06-06 20:55:32 -0400 | Stephane Pareilleux | feat(ix-pipeline): execution-time governance gate over RESOLVED stage args (#78) |
-| 2026-06-06 20:18:48 -0400 | Stephane Pareilleux | feat(ix-skill): NL→pipeline "thinking machine" walking skeleton (#77) |
-| 2026-06-01 00:48:10 -0400 | Stephane Pareilleux | feat(ix-assumption-graph): real @ai: corpus, rollup viewer, dogfood fixes + drift gate (#76) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-14 16:45 UTC (ix @ 6f3dcee).*
+*Auto-generated from git history. Last synced: 2026-06-14 16:48 UTC (ix @ 4e41f28).*
