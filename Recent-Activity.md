@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-14 16:31:17 -0400 | Stephane Pareilleux | feat(quality): DuckDB analytics layer over ix quality/eval artifacts (#101) |
 | 2026-06-14 15:25:03 -0400 | Stephane Pareilleux | chore(skills): install aihero methodology skills (project-scoped) (#100) |
 | 2026-06-14 14:43:22 -0400 | Stephane Pareilleux | feat(ix-streeling): Streeling University v1 — federated learnings hub (Campus + Registrar) (#99) |
 | 2026-06-14 14:22:07 -0400 | Stephane Pareilleux | docs: add LEARNING.md — the Learn→Ship→Steer contributor loop (#98) |
@@ -25,7 +26,6 @@
 | 2026-06-14 11:48:53 -0400 | Stephane Pareilleux | chore(aihero): tracer-bullet discipline + /teach skill (#94) |
 | 2026-06-14 11:48:51 -0400 | Stephane Pareilleux | feat(ix-router-spike): Hermes Spike-A — learned router head (standalone) (#93) |
 | 2026-06-14 11:24:58 -0400 | Stephane Pareilleux | fix(ix-agent): ix_git_log commits == sum(series) by construction (unbreak risk-report gate) (#95) |
-| 2026-06-07 15:55:28 -0400 | Stephane Pareilleux | chore(thinking-machine): record dogfood findings #1-#4 closed + open backlog (#90) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-14 19:25 UTC (ix @ 2d3c9ed).*
+*Auto-generated from git history. Last synced: 2026-06-14 20:31 UTC (ix @ d0c5948).*
