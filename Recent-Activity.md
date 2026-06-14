@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-14 13:12:10 -0400 | Stephane Pareilleux | feat(ix-acoustic-tune): synth sound-matching brain — CMA-ES, layered perceptual loss, GA↔IX contract, analysis skills (#91) |
 | 2026-06-14 13:06:48 -0400 | Stephane Pareilleux | feat(quality-validate): JSON-schema for dashboard envelope + CI-ready validator (#67) |
 | 2026-06-14 13:02:44 -0400 | Stephane Pareilleux | fix(quality-trend): honor degraded snapshots via last-known-good carry-forward (#66) |
 | 2026-06-14 12:53:56 -0400 | Stephane Pareilleux | feat(ix-voicings): Gaussian-splat PLY exporter for volumetric voicing cloud (#68) |
@@ -25,7 +26,6 @@
 | 2026-06-07 13:16:33 -0400 | Stephane Pareilleux | feat(ix-pipeline): chain-of-evidence v1 — per-run provenance record (ix-lock/v2) (#85) |
 | 2026-06-07 12:39:59 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): skill output schemas — multi-stage compositions now EXECUTE (#84) |
 | 2026-06-07 11:40:01 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `pca` skill — first dogfood catalog-breadth fix (#83) |
-| 2026-06-07 00:59:40 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): OOD scoring-method sweep — raw cosine wins, wire no calibration (#82) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-14 17:07 UTC (ix @ e9c1839).*
+*Auto-generated from git history. Last synced: 2026-06-14 17:12 UTC (ix @ bb787ff).*

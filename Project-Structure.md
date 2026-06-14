@@ -15,6 +15,7 @@
 .zed
 crates
 crates/ga-chatbot
+crates/ix-acoustic-tune
 crates/ix-adversarial
 crates/ix-agent
 crates/ix-agent-core
@@ -62,13 +63,13 @@ crates/ix-nn
 crates/ix-number-theory
 crates/ix-optick
 crates/ix-optick-invariants
-crates/ix-optick-sae
 ```
 
 ## Crates
 
 ```
 crates/ga-chatbot
+crates/ix-acoustic-tune
 crates/ix-adversarial
 crates/ix-agent
 crates/ix-agent-core
