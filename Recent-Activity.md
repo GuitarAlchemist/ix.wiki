@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-14 13:18:58 -0400 | Stephane Pareilleux | feat(ai-annotations): reconciler + ix_annotations_scan MCP tool (phase 1) (#55) |
 | 2026-06-14 13:17:25 -0400 | Stephane Pareilleux | feat(quality-gate-ledger): v1 schema + ix writer + MCP tool (#60) |
 | 2026-06-14 13:15:53 -0400 | Stephane Pareilleux | feat(ix-agent): source adapter ix_git_churn + rewire refactor-oracle pipeline (#64) |
 | 2026-06-14 13:12:10 -0400 | Stephane Pareilleux | feat(ix-acoustic-tune): synth sound-matching brain — CMA-ES, layered perceptual loss, GA↔IX contract, analysis skills (#91) |
@@ -25,7 +26,6 @@
 | 2026-06-07 14:55:54 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `eigen` skill — catalog-breadth fix #3 (#88) |
 | 2026-06-07 14:33:11 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `dbscan` skill — catalog-breadth fix #2 (#87) |
 | 2026-06-07 13:50:52 -0400 | Stephane Pareilleux | fix(ci): quote step name so the assumption-drift gate actually parses (#86) |
-| 2026-06-07 13:16:33 -0400 | Stephane Pareilleux | feat(ix-pipeline): chain-of-evidence v1 — per-run provenance record (ix-lock/v2) (#85) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-14 17:17 UTC (ix @ cbb2b13).*
+*Auto-generated from git history. Last synced: 2026-06-14 17:19 UTC (ix @ 3531a8e).*
