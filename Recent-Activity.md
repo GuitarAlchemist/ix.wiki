@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-14 14:21:54 -0400 | Stephane Pareilleux | feat(ix-duck): in-process DuckDB analyst bench + IX scalar UDFs (Tier 1, Phases 1-3) (#97) |
 | 2026-06-14 13:18:58 -0400 | Stephane Pareilleux | feat(ai-annotations): reconciler + ix_annotations_scan MCP tool (phase 1) (#55) |
 | 2026-06-14 13:17:25 -0400 | Stephane Pareilleux | feat(quality-gate-ledger): v1 schema + ix writer + MCP tool (#60) |
 | 2026-06-14 13:15:53 -0400 | Stephane Pareilleux | feat(ix-agent): source adapter ix_git_churn + rewire refactor-oracle pipeline (#64) |
@@ -25,7 +26,6 @@
 | 2026-06-07 15:38:58 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): run-time data binding via `{param}` — closes the dominant refusal (#89) |
 | 2026-06-07 14:55:54 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `eigen` skill — catalog-breadth fix #3 (#88) |
 | 2026-06-07 14:33:11 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `dbscan` skill — catalog-breadth fix #2 (#87) |
-| 2026-06-07 13:50:52 -0400 | Stephane Pareilleux | fix(ci): quote step name so the assumption-drift gate actually parses (#86) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-14 17:19 UTC (ix @ 3531a8e).*
+*Auto-generated from git history. Last synced: 2026-06-14 18:22 UTC (ix @ 8d6fda0).*

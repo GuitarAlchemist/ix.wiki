@@ -34,6 +34,7 @@ crates/ix-code
 crates/ix-context
 crates/ix-dashboard
 crates/ix-demo
+crates/ix-duck
 crates/ix-dynamics
 crates/ix-embedding-diagnostics
 crates/ix-ensemble
@@ -62,7 +63,6 @@ crates/ix-net
 crates/ix-nn
 crates/ix-number-theory
 crates/ix-optick
-crates/ix-optick-invariants
 ```
 
 ## Crates
@@ -88,6 +88,7 @@ crates/ix-code
 crates/ix-context
 crates/ix-dashboard
 crates/ix-demo
+crates/ix-duck
 crates/ix-dynamics
 crates/ix-embedding-diagnostics
 crates/ix-ensemble
