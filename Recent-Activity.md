@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-14 13:17:25 -0400 | Stephane Pareilleux | feat(quality-gate-ledger): v1 schema + ix writer + MCP tool (#60) |
+| 2026-06-14 13:15:53 -0400 | Stephane Pareilleux | feat(ix-agent): source adapter ix_git_churn + rewire refactor-oracle pipeline (#64) |
 | 2026-06-14 13:12:10 -0400 | Stephane Pareilleux | feat(ix-acoustic-tune): synth sound-matching brain — CMA-ES, layered perceptual loss, GA↔IX contract, analysis skills (#91) |
 | 2026-06-14 13:06:48 -0400 | Stephane Pareilleux | feat(quality-validate): JSON-schema for dashboard envelope + CI-ready validator (#67) |
 | 2026-06-14 13:02:44 -0400 | Stephane Pareilleux | fix(quality-trend): honor degraded snapshots via last-known-good carry-forward (#66) |
@@ -24,8 +26,6 @@
 | 2026-06-07 14:33:11 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `dbscan` skill — catalog-breadth fix #2 (#87) |
 | 2026-06-07 13:50:52 -0400 | Stephane Pareilleux | fix(ci): quote step name so the assumption-drift gate actually parses (#86) |
 | 2026-06-07 13:16:33 -0400 | Stephane Pareilleux | feat(ix-pipeline): chain-of-evidence v1 — per-run provenance record (ix-lock/v2) (#85) |
-| 2026-06-07 12:39:59 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): skill output schemas — multi-stage compositions now EXECUTE (#84) |
-| 2026-06-07 11:40:01 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `pca` skill — first dogfood catalog-breadth fix (#83) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-14 17:12 UTC (ix @ bb787ff).*
+*Auto-generated from git history. Last synced: 2026-06-14 17:17 UTC (ix @ cbb2b13).*
