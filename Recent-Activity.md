@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-14 11:48:51 -0400 | Stephane Pareilleux | feat(ix-router-spike): Hermes Spike-A — learned router head (standalone) (#93) |
+| 2026-06-14 11:24:58 -0400 | Stephane Pareilleux | fix(ix-agent): ix_git_log commits == sum(series) by construction (unbreak risk-report gate) (#95) |
 | 2026-06-07 15:55:28 -0400 | Stephane Pareilleux | chore(thinking-machine): record dogfood findings #1-#4 closed + open backlog (#90) |
 | 2026-06-07 15:38:58 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): run-time data binding via `{param}` — closes the dominant refusal (#89) |
 | 2026-06-07 14:55:54 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): standalone `eigen` skill — catalog-breadth fix #3 (#88) |
@@ -24,8 +26,6 @@
 | 2026-05-31 16:52:40 -0400 | Stephane Pareilleux | feat(ix-assumption-graph): temporal assumption graph — hexavalent belief graph over time (#74) |
 | 2026-05-29 22:00:45 -0400 | Stephane Pareilleux | feat(adversarial-qa): semantic judge-panel workflow for the LLM-deferred tier (#69) |
 | 2026-05-24 16:12:17 -0400 | Stephane Pareilleux | feat(ix-sentrux-annotations): --emit-untested mode for high-value uncovered files (#62) |
-| 2026-05-24 16:01:15 -0400 | Stephane Pareilleux | feat(ix-sentrux-annotations): bridge sentrux findings → AI annotation pipeline (#61) |
-| 2026-05-24 16:00:14 -0400 | Stephane Pareilleux | feat(ai-annotations): @ai:business-value + @ai:hot-path kinds (schema v2) (#59) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-08 08:05 UTC (ix @ 99da17c).*
+*Auto-generated from git history. Last synced: 2026-06-14 15:49 UTC (ix @ 4ad037c).*

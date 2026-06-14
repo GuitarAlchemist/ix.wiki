@@ -125,6 +125,7 @@ crates/ix-registry
 crates/ix-registry-check
 crates/ix-rl
 crates/ix-rotation
+crates/ix-router-spike
 crates/ix-sanitize
 crates/ix-search
 crates/ix-sedenion
