@@ -138,6 +138,7 @@ crates/ix-session
 crates/ix-signal
 crates/ix-skill
 crates/ix-skill-macros
+crates/ix-streeling
 crates/ix-supervised
 crates/ix-topo
 crates/ix-types
