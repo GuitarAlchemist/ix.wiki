@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-14 20:47:00 -0400 | Stephane Pareilleux | docs(streeling): IX & DuckDB course (committed Streeling material) (#102) |
 | 2026-06-14 16:31:17 -0400 | Stephane Pareilleux | feat(quality): DuckDB analytics layer over ix quality/eval artifacts (#101) |
 | 2026-06-14 15:25:03 -0400 | Stephane Pareilleux | chore(skills): install aihero methodology skills (project-scoped) (#100) |
 | 2026-06-14 14:43:22 -0400 | Stephane Pareilleux | feat(ix-streeling): Streeling University v1 — federated learnings hub (Campus + Registrar) (#99) |
@@ -25,7 +26,6 @@
 | 2026-06-14 11:50:30 -0400 | Stephane Pareilleux | chore(agent-blackbox): bump AGENT_BLACKBOX_REF to 90ed651 (case-insensitive harness-audit) (#96) |
 | 2026-06-14 11:48:53 -0400 | Stephane Pareilleux | chore(aihero): tracer-bullet discipline + /teach skill (#94) |
 | 2026-06-14 11:48:51 -0400 | Stephane Pareilleux | feat(ix-router-spike): Hermes Spike-A — learned router head (standalone) (#93) |
-| 2026-06-14 11:24:58 -0400 | Stephane Pareilleux | fix(ix-agent): ix_git_log commits == sum(series) by construction (unbreak risk-report gate) (#95) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-14 20:31 UTC (ix @ d0c5948).*
+*Auto-generated from git history. Last synced: 2026-06-15 00:47 UTC (ix @ dab40c8).*
