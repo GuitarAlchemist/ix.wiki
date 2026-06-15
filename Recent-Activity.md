@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-15 12:53:32 -0400 | Stephane Pareilleux | feat(ix-value): business-value scorecard — RICE stars federation (ix side) (#104) |
 | 2026-06-15 11:55:40 -0400 | Stephane Pareilleux | feat(ix-duck): chatbot DuckDB flight recorder — golden-trace warehouse + agent_id regression gate (#103) |
 | 2026-06-14 20:47:00 -0400 | Stephane Pareilleux | docs(streeling): IX & DuckDB course (committed Streeling material) (#102) |
 | 2026-06-14 16:31:17 -0400 | Stephane Pareilleux | feat(quality): DuckDB analytics layer over ix quality/eval artifacts (#101) |
@@ -25,7 +26,6 @@
 | 2026-06-14 12:46:11 -0400 | Stephane Pareilleux | feat(sentrux): rules.toml — bump max_fn_lines to current state (#58) |
 | 2026-06-14 12:45:32 -0400 | Stephane Pareilleux | feat(ix-thinking-machine): close last 2 dogfood gaps + catalog-gap-audit batch (registry 57→63) (#92) |
 | 2026-06-14 11:50:30 -0400 | Stephane Pareilleux | chore(agent-blackbox): bump AGENT_BLACKBOX_REF to 90ed651 (case-insensitive harness-audit) (#96) |
-| 2026-06-14 11:48:53 -0400 | Stephane Pareilleux | chore(aihero): tracer-bullet discipline + /teach skill (#94) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-15 15:55 UTC (ix @ 15fb263).*
+*Auto-generated from git history. Last synced: 2026-06-15 16:53 UTC (ix @ 368a799).*
