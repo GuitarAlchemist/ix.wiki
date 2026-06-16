@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-15 23:57:59 -0400 | Stephane Pareilleux | spike(ix-gpu): FlashAssign kernel fusion — measured, loses at IX scale (#108) |
 | 2026-06-15 23:51:29 -0400 | Stephane Pareilleux | feat(ix-duck): ix_kdist table function — kNN-distance / OOD signal (#107) |
 | 2026-06-15 22:27:35 -0400 | Stephane Pareilleux | docs(duckdb): park duckle (visual ETL studio) — skip for analyst-bench/CI paths (#105) |
 | 2026-06-15 14:24:22 -0400 | Stephane Pareilleux | feat(ix-duck): loadable DuckDB extension (ix.duckdb_extension) for IX UDFs (#106) |
@@ -25,7 +26,6 @@
 | 2026-06-14 13:02:44 -0400 | Stephane Pareilleux | fix(quality-trend): honor degraded snapshots via last-known-good carry-forward (#66) |
 | 2026-06-14 12:53:56 -0400 | Stephane Pareilleux | feat(ix-voicings): Gaussian-splat PLY exporter for volumetric voicing cloud (#68) |
 | 2026-06-14 12:49:29 -0400 | Stephane Pareilleux | feat(ix-invariant-coverage): emit canonical dashboard envelope additively (#65) |
-| 2026-06-14 12:48:25 -0400 | Stephane Pareilleux | chore(workflows): audit for green-but-dead anti-pattern (#63) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-16 03:51 UTC (ix @ 1f974aa).*
+*Auto-generated from git history. Last synced: 2026-06-16 03:58 UTC (ix @ eda8427).*
