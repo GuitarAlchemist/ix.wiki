@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-16 03:01:11 -0400 | Stephane Pareilleux | feat(ix-duck): music-theory + graph + signal UDFs (8 new) (#113) |
 | 2026-06-16 02:19:15 -0400 | Stephane Pareilleux | feat(ix-duck): ix_kmeans + ix_gmm table functions (centroid/mixture labels) (#112) |
 | 2026-06-16 01:54:20 -0400 | Stephane Pareilleux | feat(ix-duck): Tier-2 voicing lens + contract; Tier-3 ix_optick_scan (built) (#111) |
 | 2026-06-16 00:17:37 -0400 | Stephane Pareilleux | fix(ix-gpu): address FlashAssign spike Codex P2s — CI-tested oracle + hard-fail (#110) |
@@ -25,7 +26,6 @@
 | 2026-06-14 13:18:58 -0400 | Stephane Pareilleux | feat(ai-annotations): reconciler + ix_annotations_scan MCP tool (phase 1) (#55) |
 | 2026-06-14 13:17:25 -0400 | Stephane Pareilleux | feat(quality-gate-ledger): v1 schema + ix writer + MCP tool (#60) |
 | 2026-06-14 13:15:53 -0400 | Stephane Pareilleux | feat(ix-agent): source adapter ix_git_churn + rewire refactor-oracle pipeline (#64) |
-| 2026-06-14 13:12:10 -0400 | Stephane Pareilleux | feat(ix-acoustic-tune): synth sound-matching brain — CMA-ES, layered perceptual loss, GA↔IX contract, analysis skills (#91) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-16 06:19 UTC (ix @ 49b736a).*
+*Auto-generated from git history. Last synced: 2026-06-16 07:01 UTC (ix @ ead4d07).*
