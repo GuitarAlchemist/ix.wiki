@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-16 01:54:20 -0400 | Stephane Pareilleux | feat(ix-duck): Tier-2 voicing lens + contract; Tier-3 ix_optick_scan (built) (#111) |
+| 2026-06-16 00:17:37 -0400 | Stephane Pareilleux | fix(ix-gpu): address FlashAssign spike Codex P2s — CI-tested oracle + hard-fail (#110) |
 | 2026-06-16 00:17:34 -0400 | Stephane Pareilleux | feat(ix-duck): ix_dbscan table function — density clustering labels (#109) |
 | 2026-06-15 23:57:59 -0400 | Stephane Pareilleux | spike(ix-gpu): FlashAssign kernel fusion — measured, loses at IX scale (#108) |
 | 2026-06-15 23:51:29 -0400 | Stephane Pareilleux | feat(ix-duck): ix_kdist table function — kNN-distance / OOD signal (#107) |
@@ -24,8 +26,6 @@
 | 2026-06-14 13:15:53 -0400 | Stephane Pareilleux | feat(ix-agent): source adapter ix_git_churn + rewire refactor-oracle pipeline (#64) |
 | 2026-06-14 13:12:10 -0400 | Stephane Pareilleux | feat(ix-acoustic-tune): synth sound-matching brain — CMA-ES, layered perceptual loss, GA↔IX contract, analysis skills (#91) |
 | 2026-06-14 13:06:48 -0400 | Stephane Pareilleux | feat(quality-validate): JSON-schema for dashboard envelope + CI-ready validator (#67) |
-| 2026-06-14 13:02:44 -0400 | Stephane Pareilleux | fix(quality-trend): honor degraded snapshots via last-known-good carry-forward (#66) |
-| 2026-06-14 12:53:56 -0400 | Stephane Pareilleux | feat(ix-voicings): Gaussian-splat PLY exporter for volumetric voicing cloud (#68) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-16 04:17 UTC (ix @ e9d5349).*
+*Auto-generated from git history. Last synced: 2026-06-16 05:54 UTC (ix @ 81cd100).*
