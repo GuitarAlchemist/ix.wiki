@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-16 21:56:59 -0400 | Stephane Pareilleux | feat(ix-duck): code-analysis UDFs — complexity/smells + tree-sitter AST queries (#116) |
 | 2026-06-16 20:50:54 -0400 | Stephane Pareilleux | feat(ix-duck): probabilistic-sketch UDFs (Bloom / HyperLogLog / Count-Min / Cuckoo) (#115) |
 | 2026-06-16 11:12:43 -0400 | Stephane Pareilleux | feat(ix-duck): ML-evaluation UDFs (ranking + classification + leakage) for GA's ML gaps (#114) |
 | 2026-06-16 03:01:11 -0400 | Stephane Pareilleux | feat(ix-duck): music-theory + graph + signal UDFs (8 new) (#113) |
@@ -25,7 +26,6 @@
 | 2026-06-14 14:43:22 -0400 | Stephane Pareilleux | feat(ix-streeling): Streeling University v1 — federated learnings hub (Campus + Registrar) (#99) |
 | 2026-06-14 14:22:07 -0400 | Stephane Pareilleux | docs: add LEARNING.md — the Learn→Ship→Steer contributor loop (#98) |
 | 2026-06-14 14:21:54 -0400 | Stephane Pareilleux | feat(ix-duck): in-process DuckDB analyst bench + IX scalar UDFs (Tier 1, Phases 1-3) (#97) |
-| 2026-06-14 13:18:58 -0400 | Stephane Pareilleux | feat(ai-annotations): reconciler + ix_annotations_scan MCP tool (phase 1) (#55) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-17 00:51 UTC (ix @ 69d41f6).*
+*Auto-generated from git history. Last synced: 2026-06-17 01:57 UTC (ix @ 8c97be7).*
