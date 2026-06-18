@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-18 00:49:52 -0400 | Stephane Pareilleux | feat(ix-duck): maintain lenses (loops + ood) + maintain-gate Phase 0 RSI oracle (#119) |
+| 2026-06-16 23:35:45 -0400 | Stephane Pareilleux | feat(ix-duck): grounding-quality lens — coverage + IX correctness for chatbot facts (#117) |
 | 2026-06-16 23:01:41 -0400 | Stephane Pareilleux | feat(ix-duck): routing-quality trend lens over GA routing-eval-*.json (#118) |
 | 2026-06-16 21:56:59 -0400 | Stephane Pareilleux | feat(ix-duck): code-analysis UDFs — complexity/smells + tree-sitter AST queries (#116) |
 | 2026-06-16 20:50:54 -0400 | Stephane Pareilleux | feat(ix-duck): probabilistic-sketch UDFs (Bloom / HyperLogLog / Count-Min / Cuckoo) (#115) |
@@ -24,8 +26,6 @@
 | 2026-06-14 20:47:00 -0400 | Stephane Pareilleux | docs(streeling): IX & DuckDB course (committed Streeling material) (#102) |
 | 2026-06-14 16:31:17 -0400 | Stephane Pareilleux | feat(quality): DuckDB analytics layer over ix quality/eval artifacts (#101) |
 | 2026-06-14 15:25:03 -0400 | Stephane Pareilleux | chore(skills): install aihero methodology skills (project-scoped) (#100) |
-| 2026-06-14 14:43:22 -0400 | Stephane Pareilleux | feat(ix-streeling): Streeling University v1 — federated learnings hub (Campus + Registrar) (#99) |
-| 2026-06-14 14:22:07 -0400 | Stephane Pareilleux | docs: add LEARNING.md — the Learn→Ship→Steer contributor loop (#98) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-17 03:01 UTC (ix @ 435ab15).*
+*Auto-generated from git history. Last synced: 2026-06-18 04:50 UTC (ix @ 6f009d0).*
