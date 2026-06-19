@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-19 17:30:36 -0400 | Stephane Pareilleux | fix(ix-duck): APoSD follow-up — multi-agent-safe provenance + extract provenance_failure (#123) |
 | 2026-06-19 16:35:36 -0400 | Stephane Pareilleux | feat(ix-duck): maintain-gate Phase 3a — iteration correlation + verified provenance (#122) |
 | 2026-06-19 14:17:36 -0400 | Stephane Pareilleux | feat(ix-duck): maintain-gate Phase 2 — verdict contract + JSON schema (#121) |
 | 2026-06-19 13:51:21 -0400 | Stephane Pareilleux | feat(ix-duck): maintain-gate Phase 1 — convergence + drift lenses (D/P reachable) (#120) |
@@ -25,7 +26,6 @@
 | 2026-06-15 22:27:35 -0400 | Stephane Pareilleux | docs(duckdb): park duckle (visual ETL studio) — skip for analyst-bench/CI paths (#105) |
 | 2026-06-15 14:24:22 -0400 | Stephane Pareilleux | feat(ix-duck): loadable DuckDB extension (ix.duckdb_extension) for IX UDFs (#106) |
 | 2026-06-15 12:53:32 -0400 | Stephane Pareilleux | feat(ix-value): business-value scorecard — RICE stars federation (ix side) (#104) |
-| 2026-06-15 11:55:40 -0400 | Stephane Pareilleux | feat(ix-duck): chatbot DuckDB flight recorder — golden-trace warehouse + agent_id regression gate (#103) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-19 20:35 UTC (ix @ c436e16).*
+*Auto-generated from git history. Last synced: 2026-06-19 21:30 UTC (ix @ 9834146).*
