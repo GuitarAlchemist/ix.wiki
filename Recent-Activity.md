@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-19 14:17:36 -0400 | Stephane Pareilleux | feat(ix-duck): maintain-gate Phase 2 — verdict contract + JSON schema (#121) |
 | 2026-06-19 13:51:21 -0400 | Stephane Pareilleux | feat(ix-duck): maintain-gate Phase 1 — convergence + drift lenses (D/P reachable) (#120) |
 | 2026-06-18 00:49:52 -0400 | Stephane Pareilleux | feat(ix-duck): maintain lenses (loops + ood) + maintain-gate Phase 0 RSI oracle (#119) |
 | 2026-06-16 23:35:45 -0400 | Stephane Pareilleux | feat(ix-duck): grounding-quality lens — coverage + IX correctness for chatbot facts (#117) |
@@ -25,7 +26,6 @@
 | 2026-06-15 12:53:32 -0400 | Stephane Pareilleux | feat(ix-value): business-value scorecard — RICE stars federation (ix side) (#104) |
 | 2026-06-15 11:55:40 -0400 | Stephane Pareilleux | feat(ix-duck): chatbot DuckDB flight recorder — golden-trace warehouse + agent_id regression gate (#103) |
 | 2026-06-14 20:47:00 -0400 | Stephane Pareilleux | docs(streeling): IX & DuckDB course (committed Streeling material) (#102) |
-| 2026-06-14 16:31:17 -0400 | Stephane Pareilleux | feat(quality): DuckDB analytics layer over ix quality/eval artifacts (#101) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-19 17:51 UTC (ix @ 83d1419).*
+*Auto-generated from git history. Last synced: 2026-06-19 18:17 UTC (ix @ df58e92).*
