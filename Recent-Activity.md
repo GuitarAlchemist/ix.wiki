@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-19 18:35:09 -0400 | Stephane Pareilleux | fix(ix-duck): ood lens — dedup by embedding before scoring (restores signal + ~49× faster) (#125) |
+| 2026-06-19 17:58:18 -0400 | Stephane Pareilleux | fix(ix-duck): ix_cosine/ix_euclidean honor SQL NULL (adoption seed #1 from the DuckDB⨯IX course) (#124) |
 | 2026-06-19 17:30:36 -0400 | Stephane Pareilleux | fix(ix-duck): APoSD follow-up — multi-agent-safe provenance + extract provenance_failure (#123) |
 | 2026-06-19 16:35:36 -0400 | Stephane Pareilleux | feat(ix-duck): maintain-gate Phase 3a — iteration correlation + verified provenance (#122) |
 | 2026-06-19 14:17:36 -0400 | Stephane Pareilleux | feat(ix-duck): maintain-gate Phase 2 — verdict contract + JSON schema (#121) |
@@ -24,8 +26,6 @@
 | 2026-06-15 23:57:59 -0400 | Stephane Pareilleux | spike(ix-gpu): FlashAssign kernel fusion — measured, loses at IX scale (#108) |
 | 2026-06-15 23:51:29 -0400 | Stephane Pareilleux | feat(ix-duck): ix_kdist table function — kNN-distance / OOD signal (#107) |
 | 2026-06-15 22:27:35 -0400 | Stephane Pareilleux | docs(duckdb): park duckle (visual ETL studio) — skip for analyst-bench/CI paths (#105) |
-| 2026-06-15 14:24:22 -0400 | Stephane Pareilleux | feat(ix-duck): loadable DuckDB extension (ix.duckdb_extension) for IX UDFs (#106) |
-| 2026-06-15 12:53:32 -0400 | Stephane Pareilleux | feat(ix-value): business-value scorecard — RICE stars federation (ix side) (#104) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-19 21:30 UTC (ix @ 9834146).*
+*Auto-generated from git history. Last synced: 2026-06-19 22:35 UTC (ix @ 3d7dae0).*
