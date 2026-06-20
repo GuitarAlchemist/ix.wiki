@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-20 17:17:06 -0400 | Stephane Pareilleux | docs(methodology): mirror agentic-engineering.md (the harness is the work) (#139) |
 | 2026-06-20 17:16:18 -0400 | Stephane Pareilleux | feat(ix-agent): ix_maintain_gate MCP tool (governance verdict), feature-gated (#137) |
 | 2026-06-20 17:16:16 -0400 | Stephane Pareilleux | feat(ix-duck): Grothendieck operations as DuckDB UDFs (ICV group + graph K-theory) (#128) |
 | 2026-06-20 17:15:24 -0400 | Stephane Pareilleux | feat(ix-duck): twelve-tone serialism DuckDB UDFs (exposes #131 in SQL) (#133) |
@@ -25,7 +26,6 @@
 | 2026-06-16 21:56:59 -0400 | Stephane Pareilleux | feat(ix-duck): code-analysis UDFs — complexity/smells + tree-sitter AST queries (#116) |
 | 2026-06-16 20:50:54 -0400 | Stephane Pareilleux | feat(ix-duck): probabilistic-sketch UDFs (Bloom / HyperLogLog / Count-Min / Cuckoo) (#115) |
 | 2026-06-16 11:12:43 -0400 | Stephane Pareilleux | feat(ix-duck): ML-evaluation UDFs (ranking + classification + leakage) for GA's ML gaps (#114) |
-| 2026-06-16 03:01:11 -0400 | Stephane Pareilleux | feat(ix-duck): music-theory + graph + signal UDFs (8 new) (#113) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-20 21:16 UTC (ix @ 0d75616).*
+*Auto-generated from git history. Last synced: 2026-06-20 21:17 UTC (ix @ 2c7b44c).*
