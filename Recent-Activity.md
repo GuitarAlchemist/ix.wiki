@@ -6,6 +6,10 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-20 17:26:34 -0400 | Stephane Pareilleux | feat(ix-duck): maintain_trend — the convergence read side of the verdict trend table (#136) |
+| 2026-06-20 17:26:28 -0400 | Stephane Pareilleux | fix(ix-duck): OOD drift lens degrades on mixed-dimension embeddings instead of erroring (#135) |
+| 2026-06-20 17:22:12 -0400 | Stephane Pareilleux | refactor(ix-duck): migrate loops + ood lenses onto the artifact-source seam (#130) |
+| 2026-06-20 17:20:42 -0400 | Stephane Pareilleux | refactor(ix-duck): artifact-source seam — kill the absence-as-zero defect class structurally (#129) |
 | 2026-06-20 17:20:24 -0400 | Stephane Pareilleux | docs(adr) + feat(ix-duck): IXQL↔DuckDB integration seam — ADR-0001 + maintain-gate --json (#134) |
 | 2026-06-20 17:20:21 -0400 | Stephane Pareilleux | refactor(ix-agent): JSON-Schema builder DSL + convert batch1 to it (#141) |
 | 2026-06-20 17:17:09 -0400 | Stephane Pareilleux | chore(context-budget): trim the always-loaded context surface (#140) |
@@ -22,10 +26,6 @@
 | 2026-06-19 17:30:36 -0400 | Stephane Pareilleux | fix(ix-duck): APoSD follow-up — multi-agent-safe provenance + extract provenance_failure (#123) |
 | 2026-06-19 16:35:36 -0400 | Stephane Pareilleux | feat(ix-duck): maintain-gate Phase 3a — iteration correlation + verified provenance (#122) |
 | 2026-06-19 14:17:36 -0400 | Stephane Pareilleux | feat(ix-duck): maintain-gate Phase 2 — verdict contract + JSON schema (#121) |
-| 2026-06-19 13:51:21 -0400 | Stephane Pareilleux | feat(ix-duck): maintain-gate Phase 1 — convergence + drift lenses (D/P reachable) (#120) |
-| 2026-06-18 00:49:52 -0400 | Stephane Pareilleux | feat(ix-duck): maintain lenses (loops + ood) + maintain-gate Phase 0 RSI oracle (#119) |
-| 2026-06-16 23:35:45 -0400 | Stephane Pareilleux | feat(ix-duck): grounding-quality lens — coverage + IX correctness for chatbot facts (#117) |
-| 2026-06-16 23:01:41 -0400 | Stephane Pareilleux | feat(ix-duck): routing-quality trend lens over GA routing-eval-*.json (#118) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-20 21:20 UTC (ix @ 3dd7e62).*
+*Auto-generated from git history. Last synced: 2026-06-20 21:26 UTC (ix @ 7721287).*
