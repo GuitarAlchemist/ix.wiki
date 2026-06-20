@@ -6,6 +6,12 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-20 17:16:16 -0400 | Stephane Pareilleux | feat(ix-duck): Grothendieck operations as DuckDB UDFs (ICV group + graph K-theory) (#128) |
+| 2026-06-20 17:15:24 -0400 | Stephane Pareilleux | feat(ix-duck): twelve-tone serialism DuckDB UDFs (exposes #131 in SQL) (#133) |
+| 2026-06-20 17:14:31 -0400 | Stephane Pareilleux | feat(ix-bracelet): twelve-tone serialism — ordered rows, the 48 forms, matrix, combinatoriality (#131) |
+| 2026-06-20 17:14:14 -0400 | Stephane Pareilleux | feat(ix-acoustic-tune): pitch-aware transforms — Hilbert envelope + constant-Q + chroma (#132) |
+| 2026-06-19 19:12:32 -0400 | Stephane Pareilleux | fix(ix-duck): sweep — crash-proof chatbot guardrail + loops net_delta absence≠0 (#127) |
+| 2026-06-19 19:00:30 -0400 | Stephane Pareilleux | fix(ix-duck): routing lens — absent metrics read as NULL, not 0.0 (+ robust to old-only corpus) (#126) |
 | 2026-06-19 18:35:09 -0400 | Stephane Pareilleux | fix(ix-duck): ood lens — dedup by embedding before scoring (restores signal + ~49× faster) (#125) |
 | 2026-06-19 17:58:18 -0400 | Stephane Pareilleux | fix(ix-duck): ix_cosine/ix_euclidean honor SQL NULL (adoption seed #1 from the DuckDB⨯IX course) (#124) |
 | 2026-06-19 17:30:36 -0400 | Stephane Pareilleux | fix(ix-duck): APoSD follow-up — multi-agent-safe provenance + extract provenance_failure (#123) |
@@ -20,12 +26,6 @@
 | 2026-06-16 11:12:43 -0400 | Stephane Pareilleux | feat(ix-duck): ML-evaluation UDFs (ranking + classification + leakage) for GA's ML gaps (#114) |
 | 2026-06-16 03:01:11 -0400 | Stephane Pareilleux | feat(ix-duck): music-theory + graph + signal UDFs (8 new) (#113) |
 | 2026-06-16 02:19:15 -0400 | Stephane Pareilleux | feat(ix-duck): ix_kmeans + ix_gmm table functions (centroid/mixture labels) (#112) |
-| 2026-06-16 01:54:20 -0400 | Stephane Pareilleux | feat(ix-duck): Tier-2 voicing lens + contract; Tier-3 ix_optick_scan (built) (#111) |
-| 2026-06-16 00:17:37 -0400 | Stephane Pareilleux | fix(ix-gpu): address FlashAssign spike Codex P2s — CI-tested oracle + hard-fail (#110) |
-| 2026-06-16 00:17:34 -0400 | Stephane Pareilleux | feat(ix-duck): ix_dbscan table function — density clustering labels (#109) |
-| 2026-06-15 23:57:59 -0400 | Stephane Pareilleux | spike(ix-gpu): FlashAssign kernel fusion — measured, loses at IX scale (#108) |
-| 2026-06-15 23:51:29 -0400 | Stephane Pareilleux | feat(ix-duck): ix_kdist table function — kNN-distance / OOD signal (#107) |
-| 2026-06-15 22:27:35 -0400 | Stephane Pareilleux | docs(duckdb): park duckle (visual ETL studio) — skip for analyst-bench/CI paths (#105) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-19 22:35 UTC (ix @ 3d7dae0).*
+*Auto-generated from git history. Last synced: 2026-06-20 21:16 UTC (ix @ 29b8544).*
