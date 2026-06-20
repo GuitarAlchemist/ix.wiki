@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-20 17:46:54 -0400 | Stephane Pareilleux | docs: refresh stale crate/tool counts (77 crates, 93 tools) + add missing crates (#142) |
 | 2026-06-20 17:26:34 -0400 | Stephane Pareilleux | feat(ix-duck): maintain_trend — the convergence read side of the verdict trend table (#136) |
 | 2026-06-20 17:26:28 -0400 | Stephane Pareilleux | fix(ix-duck): OOD drift lens degrades on mixed-dimension embeddings instead of erroring (#135) |
 | 2026-06-20 17:22:12 -0400 | Stephane Pareilleux | refactor(ix-duck): migrate loops + ood lenses onto the artifact-source seam (#130) |
@@ -25,7 +26,6 @@
 | 2026-06-19 17:58:18 -0400 | Stephane Pareilleux | fix(ix-duck): ix_cosine/ix_euclidean honor SQL NULL (adoption seed #1 from the DuckDB⨯IX course) (#124) |
 | 2026-06-19 17:30:36 -0400 | Stephane Pareilleux | fix(ix-duck): APoSD follow-up — multi-agent-safe provenance + extract provenance_failure (#123) |
 | 2026-06-19 16:35:36 -0400 | Stephane Pareilleux | feat(ix-duck): maintain-gate Phase 3a — iteration correlation + verified provenance (#122) |
-| 2026-06-19 14:17:36 -0400 | Stephane Pareilleux | feat(ix-duck): maintain-gate Phase 2 — verdict contract + JSON schema (#121) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-20 21:26 UTC (ix @ 7721287).*
+*Auto-generated from git history. Last synced: 2026-06-20 21:47 UTC (ix @ 54b2d50).*
