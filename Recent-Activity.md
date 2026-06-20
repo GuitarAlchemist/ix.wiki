@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-20 17:20:24 -0400 | Stephane Pareilleux | docs(adr) + feat(ix-duck): IXQL↔DuckDB integration seam — ADR-0001 + maintain-gate --json (#134) |
+| 2026-06-20 17:20:21 -0400 | Stephane Pareilleux | refactor(ix-agent): JSON-Schema builder DSL + convert batch1 to it (#141) |
 | 2026-06-20 17:17:09 -0400 | Stephane Pareilleux | chore(context-budget): trim the always-loaded context surface (#140) |
 | 2026-06-20 17:17:06 -0400 | Stephane Pareilleux | docs(methodology): mirror agentic-engineering.md (the harness is the work) (#139) |
 | 2026-06-20 17:16:18 -0400 | Stephane Pareilleux | feat(ix-agent): ix_maintain_gate MCP tool (governance verdict), feature-gated (#137) |
@@ -24,8 +26,6 @@
 | 2026-06-18 00:49:52 -0400 | Stephane Pareilleux | feat(ix-duck): maintain lenses (loops + ood) + maintain-gate Phase 0 RSI oracle (#119) |
 | 2026-06-16 23:35:45 -0400 | Stephane Pareilleux | feat(ix-duck): grounding-quality lens — coverage + IX correctness for chatbot facts (#117) |
 | 2026-06-16 23:01:41 -0400 | Stephane Pareilleux | feat(ix-duck): routing-quality trend lens over GA routing-eval-*.json (#118) |
-| 2026-06-16 21:56:59 -0400 | Stephane Pareilleux | feat(ix-duck): code-analysis UDFs — complexity/smells + tree-sitter AST queries (#116) |
-| 2026-06-16 20:50:54 -0400 | Stephane Pareilleux | feat(ix-duck): probabilistic-sketch UDFs (Bloom / HyperLogLog / Count-Min / Cuckoo) (#115) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-20 21:17 UTC (ix @ c691d50).*
+*Auto-generated from git history. Last synced: 2026-06-20 21:20 UTC (ix @ 3dd7e62).*
