@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-20 19:06:59 -0400 | Stephane Pareilleux | feat(ix-duck): scheduled maintain producer + verdict snapshot (Phase A, #145) (#147) |
+| 2026-06-20 17:47:37 -0400 | Stephane Pareilleux | fix(ci): submodule-auto-update — force-push the bot branch + idempotent PR create (#143) |
 | 2026-06-20 17:46:54 -0400 | Stephane Pareilleux | docs: refresh stale crate/tool counts (77 crates, 93 tools) + add missing crates (#142) |
 | 2026-06-20 17:26:34 -0400 | Stephane Pareilleux | feat(ix-duck): maintain_trend — the convergence read side of the verdict trend table (#136) |
 | 2026-06-20 17:26:28 -0400 | Stephane Pareilleux | fix(ix-duck): OOD drift lens degrades on mixed-dimension embeddings instead of erroring (#135) |
@@ -24,8 +26,6 @@
 | 2026-06-19 19:00:30 -0400 | Stephane Pareilleux | fix(ix-duck): routing lens — absent metrics read as NULL, not 0.0 (+ robust to old-only corpus) (#126) |
 | 2026-06-19 18:35:09 -0400 | Stephane Pareilleux | fix(ix-duck): ood lens — dedup by embedding before scoring (restores signal + ~49× faster) (#125) |
 | 2026-06-19 17:58:18 -0400 | Stephane Pareilleux | fix(ix-duck): ix_cosine/ix_euclidean honor SQL NULL (adoption seed #1 from the DuckDB⨯IX course) (#124) |
-| 2026-06-19 17:30:36 -0400 | Stephane Pareilleux | fix(ix-duck): APoSD follow-up — multi-agent-safe provenance + extract provenance_failure (#123) |
-| 2026-06-19 16:35:36 -0400 | Stephane Pareilleux | feat(ix-duck): maintain-gate Phase 3a — iteration correlation + verified provenance (#122) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-20 21:47 UTC (ix @ 54b2d50).*
+*Auto-generated from git history. Last synced: 2026-06-20 23:07 UTC (ix @ d0cce03).*
