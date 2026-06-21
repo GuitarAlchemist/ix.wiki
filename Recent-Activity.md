@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-21 15:26:37 -0400 | Stephane Pareilleux | feat(ix-graph,ix-duck): components + centrality + Viterbi UDFs (#161) (#165) |
 | 2026-06-21 15:24:31 -0400 | Stephane Pareilleux | docs: reference Matt Pocock's AI-coding dictionary in CLAUDE.md (#169) |
 | 2026-06-21 00:09:15 -0400 | Stephane Pareilleux | refactor(ix-duck): decompose the maintain gate into deep modules (provenance/git/verdict_fusion/evidence/ledger) (#154) |
 | 2026-06-21 00:04:21 -0400 | Stephane Pareilleux | refactor(ix-duck): finish the source seam — migrate chatbot, lift ArtifactLens (#153) |
@@ -25,7 +26,6 @@
 | 2026-06-20 17:20:24 -0400 | Stephane Pareilleux | docs(adr) + feat(ix-duck): IXQL↔DuckDB integration seam — ADR-0001 + maintain-gate --json (#134) |
 | 2026-06-20 17:20:21 -0400 | Stephane Pareilleux | refactor(ix-agent): JSON-Schema builder DSL + convert batch1 to it (#141) |
 | 2026-06-20 17:17:09 -0400 | Stephane Pareilleux | chore(context-budget): trim the always-loaded context surface (#140) |
-| 2026-06-20 17:17:06 -0400 | Stephane Pareilleux | docs(methodology): mirror agentic-engineering.md (the harness is the work) (#139) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-21 19:24 UTC (ix @ ded5788).*
+*Auto-generated from git history. Last synced: 2026-06-21 19:26 UTC (ix @ 75b27a9).*
