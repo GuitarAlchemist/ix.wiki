@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-21 15:58:26 -0400 | Stephane Pareilleux | feat(ix-duck): ML-surface UDFs — distances, t-SNE/MDS, signal, supervised (#157/#158/#159/#162) (#164) |
 | 2026-06-21 15:26:37 -0400 | Stephane Pareilleux | feat(ix-graph,ix-duck): components + centrality + Viterbi UDFs (#161) (#165) |
 | 2026-06-21 15:24:31 -0400 | Stephane Pareilleux | docs: reference Matt Pocock's AI-coding dictionary in CLAUDE.md (#169) |
 | 2026-06-21 00:09:15 -0400 | Stephane Pareilleux | refactor(ix-duck): decompose the maintain gate into deep modules (provenance/git/verdict_fusion/evidence/ledger) (#154) |
@@ -25,7 +26,6 @@
 | 2026-06-20 17:20:42 -0400 | Stephane Pareilleux | refactor(ix-duck): artifact-source seam — kill the absence-as-zero defect class structurally (#129) |
 | 2026-06-20 17:20:24 -0400 | Stephane Pareilleux | docs(adr) + feat(ix-duck): IXQL↔DuckDB integration seam — ADR-0001 + maintain-gate --json (#134) |
 | 2026-06-20 17:20:21 -0400 | Stephane Pareilleux | refactor(ix-agent): JSON-Schema builder DSL + convert batch1 to it (#141) |
-| 2026-06-20 17:17:09 -0400 | Stephane Pareilleux | chore(context-budget): trim the always-loaded context surface (#140) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-21 19:26 UTC (ix @ 75b27a9).*
+*Auto-generated from git history. Last synced: 2026-06-21 19:58 UTC (ix @ 1aaab0e).*
