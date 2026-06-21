@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-20 21:44:30 -0400 | Stephane Pareilleux | docs(solutions): compound the ix→ga snapshot federation mechanism (+ CI gotchas) (#149) |
 | 2026-06-20 19:31:16 -0400 | Stephane Pareilleux | docs(plan): GA maintain-verdict tile — ADR-0002 + PRD (#144) |
 | 2026-06-20 19:16:26 -0400 | Stephane Pareilleux | refactor(ix-agent): roll the schema DSL across batch2 + batch3 (40 schemas) (#148) |
 | 2026-06-20 19:06:59 -0400 | Stephane Pareilleux | feat(ix-duck): scheduled maintain producer + verdict snapshot (Phase A, #145) (#147) |
@@ -25,7 +26,6 @@
 | 2026-06-20 17:14:31 -0400 | Stephane Pareilleux | feat(ix-bracelet): twelve-tone serialism — ordered rows, the 48 forms, matrix, combinatoriality (#131) |
 | 2026-06-20 17:14:14 -0400 | Stephane Pareilleux | feat(ix-acoustic-tune): pitch-aware transforms — Hilbert envelope + constant-Q + chroma (#132) |
 | 2026-06-19 19:12:32 -0400 | Stephane Pareilleux | fix(ix-duck): sweep — crash-proof chatbot guardrail + loops net_delta absence≠0 (#127) |
-| 2026-06-19 19:00:30 -0400 | Stephane Pareilleux | fix(ix-duck): routing lens — absent metrics read as NULL, not 0.0 (+ robust to old-only corpus) (#126) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-20 23:31 UTC (ix @ fdfbd17).*
+*Auto-generated from git history. Last synced: 2026-06-21 01:44 UTC (ix @ f4000a5).*
