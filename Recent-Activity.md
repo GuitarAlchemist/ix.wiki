@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-21 16:36:23 -0400 | Stephane Pareilleux | feat(ix-duck): ADR-0004 pipeline-mesh substrate + ix_pearson (#170) |
 | 2026-06-21 16:12:45 -0400 | Stephane Pareilleux | feat(ix-math,ix-duck): statistical-inference layer — two-sample tests, divergences, moments (#160) (#166) |
 | 2026-06-21 15:59:35 -0400 | Stephane Pareilleux | feat(scripts): ML-feedback producers (confidence_calibrator + staleness_predictor) (#168) |
 | 2026-06-21 15:58:26 -0400 | Stephane Pareilleux | feat(ix-duck): ML-surface UDFs — distances, t-SNE/MDS, signal, supervised (#157/#158/#159/#162) (#164) |
@@ -25,7 +26,6 @@
 | 2026-06-20 17:26:34 -0400 | Stephane Pareilleux | feat(ix-duck): maintain_trend — the convergence read side of the verdict trend table (#136) |
 | 2026-06-20 17:26:28 -0400 | Stephane Pareilleux | fix(ix-duck): OOD drift lens degrades on mixed-dimension embeddings instead of erroring (#135) |
 | 2026-06-20 17:22:12 -0400 | Stephane Pareilleux | refactor(ix-duck): migrate loops + ood lenses onto the artifact-source seam (#130) |
-| 2026-06-20 17:20:42 -0400 | Stephane Pareilleux | refactor(ix-duck): artifact-source seam — kill the absence-as-zero defect class structurally (#129) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-21 20:12 UTC (ix @ 95c4c2f).*
+*Auto-generated from git history. Last synced: 2026-06-21 20:36 UTC (ix @ 1ac5a10).*
