@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-21 00:09:15 -0400 | Stephane Pareilleux | refactor(ix-duck): decompose the maintain gate into deep modules (provenance/git/verdict_fusion/evidence/ledger) (#154) |
+| 2026-06-21 00:04:21 -0400 | Stephane Pareilleux | refactor(ix-duck): finish the source seam — migrate chatbot, lift ArtifactLens (#153) |
 | 2026-06-20 22:59:19 -0400 | Stephane Pareilleux | refactor(ix-agent): route inline arg-parses through the parse-helper family (Candidate 2, partial) (#152) |
 | 2026-06-20 22:50:19 -0400 | Stephane Pareilleux | fix(ci): make rustfmt advisory in verify.ps1 (unblock the Agent-Blackbox gate) (#151) |
 | 2026-06-20 22:15:15 -0400 | Stephane Pareilleux | refactor(ix-agent): roll schema DSL across tools.rs (byte-faithful) (#150) |
@@ -24,8 +26,6 @@
 | 2026-06-20 17:17:09 -0400 | Stephane Pareilleux | chore(context-budget): trim the always-loaded context surface (#140) |
 | 2026-06-20 17:17:06 -0400 | Stephane Pareilleux | docs(methodology): mirror agentic-engineering.md (the harness is the work) (#139) |
 | 2026-06-20 17:16:18 -0400 | Stephane Pareilleux | feat(ix-agent): ix_maintain_gate MCP tool (governance verdict), feature-gated (#137) |
-| 2026-06-20 17:16:16 -0400 | Stephane Pareilleux | feat(ix-duck): Grothendieck operations as DuckDB UDFs (ICV group + graph K-theory) (#128) |
-| 2026-06-20 17:15:24 -0400 | Stephane Pareilleux | feat(ix-duck): twelve-tone serialism DuckDB UDFs (exposes #131 in SQL) (#133) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-21 04:02 UTC.*
+*Auto-generated from git history. Last synced: 2026-06-21 17:25 UTC.*
