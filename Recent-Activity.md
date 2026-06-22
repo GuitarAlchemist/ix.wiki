@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-22 19:26:29 -0400 | Stephane Pareilleux | feat(ix-duck): ix_voicing_mesh — second axis (fretSpan) + τ-sweep with named regions (#172) |
 | 2026-06-22 18:50:13 -0400 | Stephane Pareilleux | feat(ix-duck): ix_voicing_mesh — 100+ node pipeline-mesh demo over the voicing corpus (#171) |
 | 2026-06-21 16:36:23 -0400 | Stephane Pareilleux | feat(ix-duck): ADR-0004 pipeline-mesh substrate + ix_pearson (#170) |
 | 2026-06-21 16:12:45 -0400 | Stephane Pareilleux | feat(ix-math,ix-duck): statistical-inference layer — two-sample tests, divergences, moments (#160) (#166) |
@@ -25,7 +26,6 @@
 | 2026-06-20 17:47:37 -0400 | Stephane Pareilleux | fix(ci): submodule-auto-update — force-push the bot branch + idempotent PR create (#143) |
 | 2026-06-20 17:46:54 -0400 | Stephane Pareilleux | docs: refresh stale crate/tool counts (77 crates, 93 tools) + add missing crates (#142) |
 | 2026-06-20 17:26:34 -0400 | Stephane Pareilleux | feat(ix-duck): maintain_trend — the convergence read side of the verdict trend table (#136) |
-| 2026-06-20 17:26:28 -0400 | Stephane Pareilleux | fix(ix-duck): OOD drift lens degrades on mixed-dimension embeddings instead of erroring (#135) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-22 22:50 UTC (ix @ 027edeb).*
+*Auto-generated from git history. Last synced: 2026-06-22 23:26 UTC (ix @ fd0223b).*
