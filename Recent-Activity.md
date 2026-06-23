@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-22 23:54:28 -0400 | Stephane Pareilleux | feat(ix-duck): ix_dev_rhythm — Markov/HMM model of IX's own dev rhythm (#176) |
 | 2026-06-22 23:33:04 -0400 | Stephane Pareilleux | feat(ix-duck): ix_code_health — code-health map of the workspace, by IX over IX (#175) |
 | 2026-06-22 22:34:04 -0400 | Stephane Pareilleux | feat(ix-duck): ix_voicing_similarity — harmonic kNN with a Z-relation oracle (#174) |
 | 2026-06-22 22:18:33 -0400 | Stephane Pareilleux | fix(ix-duck): null-model validation corrects the voicing-mesh hub claims (#173) |
@@ -25,7 +26,6 @@
 | 2026-06-20 21:44:30 -0400 | Stephane Pareilleux | docs(solutions): compound the ix→ga snapshot federation mechanism (+ CI gotchas) (#149) |
 | 2026-06-20 19:31:16 -0400 | Stephane Pareilleux | docs(plan): GA maintain-verdict tile — ADR-0002 + PRD (#144) |
 | 2026-06-20 19:16:26 -0400 | Stephane Pareilleux | refactor(ix-agent): roll the schema DSL across batch2 + batch3 (40 schemas) (#148) |
-| 2026-06-20 19:06:59 -0400 | Stephane Pareilleux | feat(ix-duck): scheduled maintain producer + verdict snapshot (Phase A, #145) (#147) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-23 03:33 UTC (ix @ b265050).*
+*Auto-generated from git history. Last synced: 2026-06-23 03:54 UTC (ix @ b7e5301).*
