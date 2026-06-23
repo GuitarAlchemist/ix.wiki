@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-22 22:34:04 -0400 | Stephane Pareilleux | feat(ix-duck): ix_voicing_similarity — harmonic kNN with a Z-relation oracle (#174) |
 | 2026-06-22 22:18:33 -0400 | Stephane Pareilleux | fix(ix-duck): null-model validation corrects the voicing-mesh hub claims (#173) |
 | 2026-06-22 19:26:29 -0400 | Stephane Pareilleux | feat(ix-duck): ix_voicing_mesh — second axis (fretSpan) + τ-sweep with named regions (#172) |
 | 2026-06-22 18:50:13 -0400 | Stephane Pareilleux | feat(ix-duck): ix_voicing_mesh — 100+ node pipeline-mesh demo over the voicing corpus (#171) |
@@ -25,7 +26,6 @@
 | 2026-06-20 19:16:26 -0400 | Stephane Pareilleux | refactor(ix-agent): roll the schema DSL across batch2 + batch3 (40 schemas) (#148) |
 | 2026-06-20 19:06:59 -0400 | Stephane Pareilleux | feat(ix-duck): scheduled maintain producer + verdict snapshot (Phase A, #145) (#147) |
 | 2026-06-20 17:47:37 -0400 | Stephane Pareilleux | fix(ci): submodule-auto-update — force-push the bot branch + idempotent PR create (#143) |
-| 2026-06-20 17:46:54 -0400 | Stephane Pareilleux | docs: refresh stale crate/tool counts (77 crates, 93 tools) + add missing crates (#142) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-23 02:18 UTC (ix @ 6daca2e).*
+*Auto-generated from git history. Last synced: 2026-06-23 02:34 UTC (ix @ b1b6d0b).*
