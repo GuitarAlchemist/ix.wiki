@@ -5,4 +5,4 @@
 - [Recent Activity](Recent-Activity)
 
 ---
-*Synced by [ix Wiki Sync](https://github.com/GuitarAlchemist/ix/blob/main/.github/workflows/wiki-sync.yml)*
+*Synced by [Demerzel](https://github.com/GuitarAlchemist/Demerzel)*
