@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-24 23:18:55 -0400 | Stephane Pareilleux | chore(assumption-graph): refresh @ai: drift baseline 47 -> 144 claims (#182) |
 | 2026-06-24 20:45:35 -0400 | Stephane Pareilleux | feat(ix-duck): Epistemic SQL — hexavalent-logic UDFs over ix-types::Hexavalent (#180) |
 | 2026-06-24 19:01:28 -0400 | Stephane Pareilleux | fix(ix-skill): bump skill-count oracle to 66 (mesh_correlate, #178) (#181) |
 | 2026-06-23 00:16:44 -0400 | Stephane Pareilleux | feat(ix-agent): mesh_correlate skill — in-pipeline correlation-mesh fan-in (#178) |
@@ -25,7 +26,6 @@
 | 2026-06-21 15:24:31 -0400 | Stephane Pareilleux | docs: reference Matt Pocock's AI-coding dictionary in CLAUDE.md (#169) |
 | 2026-06-21 00:09:15 -0400 | Stephane Pareilleux | refactor(ix-duck): decompose the maintain gate into deep modules (provenance/git/verdict_fusion/evidence/ledger) (#154) |
 | 2026-06-21 00:04:21 -0400 | Stephane Pareilleux | refactor(ix-duck): finish the source seam — migrate chatbot, lift ArtifactLens (#153) |
-| 2026-06-20 22:59:19 -0400 | Stephane Pareilleux | refactor(ix-agent): route inline arg-parses through the parse-helper family (Candidate 2, partial) (#152) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-25 01:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-06-28 16:03 UTC.*
