@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-02 00:40:31 -0400 | Stephane Pareilleux | refactor: three architecture deepenings — hexavalent / convergence / tool-schema dedup (#155) |
+| 2026-07-02 00:01:16 -0400 | Stephane Pareilleux | fix(governance): protect agent-blackbox.policy.json from self-modification (#220) |
 | 2026-07-01 23:47:38 -0400 | Stephane Pareilleux | docs + feat(ix-duck): carried-over learnings, doc-hygiene rule, ix_repl example (#156) |
 | 2026-07-01 16:53:37 -0400 | Stephane Pareilleux | docs: add methodology guard usefulness metrics draft |
 | 2026-06-24 23:18:55 -0400 | Stephane Pareilleux | chore(assumption-graph): refresh @ai: drift baseline 47 -> 144 claims (#182) |
@@ -24,8 +26,6 @@
 | 2026-06-21 16:12:45 -0400 | Stephane Pareilleux | feat(ix-math,ix-duck): statistical-inference layer — two-sample tests, divergences, moments (#160) (#166) |
 | 2026-06-21 15:59:35 -0400 | Stephane Pareilleux | feat(scripts): ML-feedback producers (confidence_calibrator + staleness_predictor) (#168) |
 | 2026-06-21 15:58:26 -0400 | Stephane Pareilleux | feat(ix-duck): ML-surface UDFs — distances, t-SNE/MDS, signal, supervised (#157/#158/#159/#162) (#164) |
-| 2026-06-21 15:26:37 -0400 | Stephane Pareilleux | feat(ix-graph,ix-duck): components + centrality + Viterbi UDFs (#161) (#165) |
-| 2026-06-21 15:24:31 -0400 | Stephane Pareilleux | docs: reference Matt Pocock's AI-coding dictionary in CLAUDE.md (#169) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-02 03:47 UTC (ix @ f90f366).*
+*Auto-generated from git history. Last synced: 2026-07-02 04:40 UTC (ix @ 431ce8e).*
