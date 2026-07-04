@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-04 11:03:16 -0400 | Stephane Pareilleux | feat: define minimal Tree-of-Thought data model and fixtures (#223) |
+| 2026-07-04 11:03:14 -0400 | Stephane Pareilleux | docs: create tars-v1-exploration-inventory.md (#222) |
+| 2026-07-03 22:00:37 -0400 | Stephane Pareilleux | fix(quality-trend): stale feeds warn instead of masquerading as regressions (#226) |
 | 2026-07-02 00:40:31 -0400 | Stephane Pareilleux | refactor: three architecture deepenings — hexavalent / convergence / tool-schema dedup (#155) |
 | 2026-07-02 00:01:16 -0400 | Stephane Pareilleux | fix(governance): protect agent-blackbox.policy.json from self-modification (#220) |
 | 2026-07-01 23:47:38 -0400 | Stephane Pareilleux | docs + feat(ix-duck): carried-over learnings, doc-hygiene rule, ix_repl example (#156) |
@@ -23,9 +26,6 @@
 | 2026-06-22 19:26:29 -0400 | Stephane Pareilleux | feat(ix-duck): ix_voicing_mesh — second axis (fretSpan) + τ-sweep with named regions (#172) |
 | 2026-06-22 18:50:13 -0400 | Stephane Pareilleux | feat(ix-duck): ix_voicing_mesh — 100+ node pipeline-mesh demo over the voicing corpus (#171) |
 | 2026-06-21 16:36:23 -0400 | Stephane Pareilleux | feat(ix-duck): ADR-0004 pipeline-mesh substrate + ix_pearson (#170) |
-| 2026-06-21 16:12:45 -0400 | Stephane Pareilleux | feat(ix-math,ix-duck): statistical-inference layer — two-sample tests, divergences, moments (#160) (#166) |
-| 2026-06-21 15:59:35 -0400 | Stephane Pareilleux | feat(scripts): ML-feedback producers (confidence_calibrator + staleness_predictor) (#168) |
-| 2026-06-21 15:58:26 -0400 | Stephane Pareilleux | feat(ix-duck): ML-surface UDFs — distances, t-SNE/MDS, signal, supervised (#157/#158/#159/#162) (#164) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-02 04:40 UTC (ix @ 431ce8e).*
+*Auto-generated from git history. Last synced: 2026-07-04 15:03 UTC (ix @ 5357dcb).*
