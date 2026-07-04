@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-04 11:03:18 -0400 | Stephane Pareilleux | docs: draft DuckDB schema sketch for IX analytics (#224) |
 | 2026-07-04 11:03:16 -0400 | Stephane Pareilleux | feat: define minimal Tree-of-Thought data model and fixtures (#223) |
 | 2026-07-04 11:03:14 -0400 | Stephane Pareilleux | docs: create tars-v1-exploration-inventory.md (#222) |
 | 2026-07-03 22:00:37 -0400 | Stephane Pareilleux | fix(quality-trend): stale feeds warn instead of masquerading as regressions (#226) |
@@ -25,7 +26,6 @@
 | 2026-06-22 22:18:33 -0400 | Stephane Pareilleux | fix(ix-duck): null-model validation corrects the voicing-mesh hub claims (#173) |
 | 2026-06-22 19:26:29 -0400 | Stephane Pareilleux | feat(ix-duck): ix_voicing_mesh — second axis (fretSpan) + τ-sweep with named regions (#172) |
 | 2026-06-22 18:50:13 -0400 | Stephane Pareilleux | feat(ix-duck): ix_voicing_mesh — 100+ node pipeline-mesh demo over the voicing corpus (#171) |
-| 2026-06-21 16:36:23 -0400 | Stephane Pareilleux | feat(ix-duck): ADR-0004 pipeline-mesh substrate + ix_pearson (#170) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-04 15:03 UTC (ix @ 5357dcb).*
+*Auto-generated from git history. Last synced: 2026-07-04 15:03 UTC (ix @ 9a85c0b).*
