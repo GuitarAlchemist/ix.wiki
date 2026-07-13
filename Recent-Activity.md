@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-12 20:42:41 -0400 | Stephane Pareilleux | fix(harness): dead governance hooks + no-op preflight oracle (#228 P0s) (#229) |
 | 2026-07-07 09:08:35 -0400 | Stephane Pareilleux | feat(streeling): compounding-KB Slice 1 (BM25 retrieval + recall@k) + J4 GBDT tracer + governance bump (#227) |
 | 2026-07-04 11:03:18 -0400 | Stephane Pareilleux | docs: draft DuckDB schema sketch for IX analytics (#224) |
 | 2026-07-04 11:03:16 -0400 | Stephane Pareilleux | feat: define minimal Tree-of-Thought data model and fixtures (#223) |
@@ -25,7 +26,6 @@
 | 2026-06-22 23:33:04 -0400 | Stephane Pareilleux | feat(ix-duck): ix_code_health — code-health map of the workspace, by IX over IX (#175) |
 | 2026-06-22 22:34:04 -0400 | Stephane Pareilleux | feat(ix-duck): ix_voicing_similarity — harmonic kNN with a Z-relation oracle (#174) |
 | 2026-06-22 22:18:33 -0400 | Stephane Pareilleux | fix(ix-duck): null-model validation corrects the voicing-mesh hub claims (#173) |
-| 2026-06-22 19:26:29 -0400 | Stephane Pareilleux | feat(ix-duck): ix_voicing_mesh — second axis (fretSpan) + τ-sweep with named regions (#172) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-07 13:08 UTC (ix @ 3ffada1).*
+*Auto-generated from git history. Last synced: 2026-07-13 09:45 UTC (ix @ 43a3add).*
