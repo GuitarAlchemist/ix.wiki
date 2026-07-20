@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-19 20:47:35 -0400 | Stephane Pareilleux | feat(optick-sae): emit real utilization metrics + top_voicings in manifest (#235) |
+| 2026-07-19 17:55:42 -0400 | Stephane Pareilleux | feat(optick-sae): emit optick_row id column in feature_activations.parquet (#234) |
 | 2026-07-18 18:27:18 -0400 | Stephane Pareilleux | feat(ix-optick-sae): add AuxK ghost grads, --supersedes flag, 5k synthetic corpus (#50) |
 | 2026-07-18 16:43:31 -0400 | Stephane Pareilleux | test: lock supervised-loop preflight verification semantics (#232) |
 | 2026-07-12 20:42:41 -0400 | Stephane Pareilleux | fix(harness): dead governance hooks + no-op preflight oracle (#228 P0s) (#229) |
@@ -24,8 +26,6 @@
 | 2026-06-23 00:16:44 -0400 | Stephane Pareilleux | feat(ix-agent): mesh_correlate skill — in-pipeline correlation-mesh fan-in (#178) |
 | 2026-06-23 00:16:41 -0400 | Stephane Pareilleux | fix(ix-duck): guard the dev-rhythm + code-health demos for degenerate environments (#179) |
 | 2026-06-22 23:54:32 -0400 | Stephane Pareilleux | feat(ix-agent): ix_pipeline_mesh — an EXECUTABLE 100+ node pipeline mesh (#177) |
-| 2026-06-22 23:54:28 -0400 | Stephane Pareilleux | feat(ix-duck): ix_dev_rhythm — Markov/HMM model of IX's own dev rhythm (#176) |
-| 2026-06-22 23:33:04 -0400 | Stephane Pareilleux | feat(ix-duck): ix_code_health — code-health map of the workspace, by IX over IX (#175) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-19 03:13 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-20 03:58 UTC.*
