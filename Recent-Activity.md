@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-20 21:08:30 -0400 | Stephane Pareilleux | docs(solutions): green CI + DEGRADED dashboard = a missing input (#239) |
+| 2026-07-20 21:08:27 -0400 | Stephane Pareilleux | fix(ix-duck): skip the maintain snapshot when metric evidence is absent (#238) |
 | 2026-07-20 00:29:54 -0400 | Stephane Pareilleux | fix(optick-sae): width-relative utilization thresholds + full training provenance (#236) |
 | 2026-07-20 00:29:28 -0400 | Stephane Pareilleux | docs(optick-sae): record why AuxK keeps the decoder bias (#237) |
 | 2026-07-19 20:47:35 -0400 | Stephane Pareilleux | feat(optick-sae): emit real utilization metrics + top_voicings in manifest (#235) |
@@ -24,8 +26,6 @@
 | 2026-07-01 16:53:37 -0400 | Stephane Pareilleux | docs: add methodology guard usefulness metrics draft |
 | 2026-06-24 23:18:55 -0400 | Stephane Pareilleux | chore(assumption-graph): refresh @ai: drift baseline 47 -> 144 claims (#182) |
 | 2026-06-24 20:45:35 -0400 | Stephane Pareilleux | feat(ix-duck): Epistemic SQL — hexavalent-logic UDFs over ix-types::Hexavalent (#180) |
-| 2026-06-24 19:01:28 -0400 | Stephane Pareilleux | fix(ix-skill): bump skill-count oracle to 66 (mesh_correlate, #178) (#181) |
-| 2026-06-23 00:16:44 -0400 | Stephane Pareilleux | feat(ix-agent): mesh_correlate skill — in-pipeline correlation-mesh fan-in (#178) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-20 09:31 UTC (ix @ 1a5c20c).*
+*Auto-generated from git history. Last synced: 2026-07-21 01:08 UTC (ix @ 4d7e381).*
