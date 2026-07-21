@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-20 21:08:42 -0400 | Stephane Pareilleux | docs(plans): ix-fractal Takagi/de Rham exposure plan (#203) (#242) |
 | 2026-07-20 21:08:38 -0400 | Stephane Pareilleux | docs: correct crate count to 78 and add missing ix-registrar (#228 P2-6) (#241) |
 | 2026-07-20 21:08:35 -0400 | Stephane Pareilleux | fix(harness): make verify.ps1 gate on clippy at CI's exact flags (#228 P1-3) (#240) |
 | 2026-07-20 21:08:30 -0400 | Stephane Pareilleux | docs(solutions): green CI + DEGRADED dashboard = a missing input (#239) |
@@ -25,7 +26,6 @@
 | 2026-07-02 00:40:31 -0400 | Stephane Pareilleux | refactor: three architecture deepenings — hexavalent / convergence / tool-schema dedup (#155) |
 | 2026-07-02 00:01:16 -0400 | Stephane Pareilleux | fix(governance): protect agent-blackbox.policy.json from self-modification (#220) |
 | 2026-07-01 23:47:38 -0400 | Stephane Pareilleux | docs + feat(ix-duck): carried-over learnings, doc-hygiene rule, ix_repl example (#156) |
-| 2026-07-01 16:53:37 -0400 | Stephane Pareilleux | docs: add methodology guard usefulness metrics draft |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-21 01:08 UTC (ix @ 1d03e4d).*
+*Auto-generated from git history. Last synced: 2026-07-21 01:08 UTC (ix @ 8052d13).*
