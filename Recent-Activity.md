@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-20 21:08:38 -0400 | Stephane Pareilleux | docs: correct crate count to 78 and add missing ix-registrar (#228 P2-6) (#241) |
+| 2026-07-20 21:08:35 -0400 | Stephane Pareilleux | fix(harness): make verify.ps1 gate on clippy at CI's exact flags (#228 P1-3) (#240) |
 | 2026-07-20 21:08:30 -0400 | Stephane Pareilleux | docs(solutions): green CI + DEGRADED dashboard = a missing input (#239) |
 | 2026-07-20 21:08:27 -0400 | Stephane Pareilleux | fix(ix-duck): skip the maintain snapshot when metric evidence is absent (#238) |
 | 2026-07-20 00:29:54 -0400 | Stephane Pareilleux | fix(optick-sae): width-relative utilization thresholds + full training provenance (#236) |
@@ -24,8 +26,6 @@
 | 2026-07-02 00:01:16 -0400 | Stephane Pareilleux | fix(governance): protect agent-blackbox.policy.json from self-modification (#220) |
 | 2026-07-01 23:47:38 -0400 | Stephane Pareilleux | docs + feat(ix-duck): carried-over learnings, doc-hygiene rule, ix_repl example (#156) |
 | 2026-07-01 16:53:37 -0400 | Stephane Pareilleux | docs: add methodology guard usefulness metrics draft |
-| 2026-06-24 23:18:55 -0400 | Stephane Pareilleux | chore(assumption-graph): refresh @ai: drift baseline 47 -> 144 claims (#182) |
-| 2026-06-24 20:45:35 -0400 | Stephane Pareilleux | feat(ix-duck): Epistemic SQL — hexavalent-logic UDFs over ix-types::Hexavalent (#180) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-21 01:08 UTC (ix @ 4d7e381).*
+*Auto-generated from git history. Last synced: 2026-07-21 01:08 UTC (ix @ 1d03e4d).*

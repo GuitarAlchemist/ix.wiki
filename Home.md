@@ -14,7 +14,7 @@
 
 A Rust workspace of composable ML/math algorithms and AI governance, designed to be exposed as **Claude Code skills** via an MCP server and CLI. Part of the [GuitarAlchemist](https://github.com/GuitarAlchemist) ecosystem (ix + [tars](https://github.com/GuitarAlchemist/tars) + [ga](https://github.com/GuitarAlchemist/ga) + [Demerzel](https://github.com/GuitarAlchemist/Demerzel)).
 
-77 crates. 93 MCP tools. 80+ Claude Code skills. Pure Rust. No external ML frameworks.
+78 crates. 93 MCP tools. 80+ Claude Code skills. Pure Rust. No external ML frameworks.
 
 ## Quick Start
 
@@ -37,9 +37,9 @@ cargo run -p ix-agent
 
 # ix — ML Algorithms + Governance for Claude Code Skills
 
-Rust workspace (77 crates) implementing foundational ML/math algorithms and AI governance as composable crates, exposed via MCP server (`ix-agent`) and CLI (`ix-skill`). Part of the GuitarAlchemist ecosystem (ix + tars + ga + Demerzel).
+Rust workspace (78 crates) implementing foundational ML/math algorithms and AI governance as composable crates, exposed via MCP server (`ix-agent`) and CLI (`ix-skill`). Part of the GuitarAlchemist ecosystem (ix + tars + ga + Demerzel).
 
-**Crate map**: see `README.md` for the full list of 77 crates grouped by domain.
+**Crate map**: see `README.md` for the full list of 78 crates grouped by domain.
 
 ## Build
 
