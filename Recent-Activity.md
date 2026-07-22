@@ -6,6 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-22 18:48:54 -0400 | Stephane Pareilleux | feat(bracelet): DFT / Fourier-space of pitch-class sets — separate the Z-related pairs ICV cannot (#252) |
+| 2026-07-22 18:47:29 -0400 | Stephane Pareilleux | fix(optick-sae): declare activations_coverage in the artifact (#248) (#250) |
+| 2026-07-22 18:41:26 -0400 | Stephane Pareilleux | feat(fleet): ix-owned coordination-ledger tool (validate/append/status) (#251) |
+| 2026-07-22 18:38:33 -0400 | Stephane Pareilleux | fix(harness): consolidate loop policy — close the fail-open scope gate (#228 P1-5) (#245) |
+| 2026-07-21 22:32:12 -0400 | Stephane Pareilleux | fix(harness): use supported auto-compaction key (#253) |
 | 2026-07-21 18:25:32 -0400 | Stephane Pareilleux | docs(research): K-theory×IX/DuckDB verdict + reconciliation-gate & DFT-phase specs (#249) |
 | 2026-07-20 21:56:15 -0400 | Stephane Pareilleux | fix(ix-skill): reconcile crate-maturity.toml against workspace members (#243) (#246) |
 | 2026-07-20 21:08:42 -0400 | Stephane Pareilleux | docs(plans): ix-fractal Takagi/de Rham exposure plan (#203) (#242) |
@@ -21,11 +26,6 @@
 | 2026-07-18 16:43:31 -0400 | Stephane Pareilleux | test: lock supervised-loop preflight verification semantics (#232) |
 | 2026-07-12 20:42:41 -0400 | Stephane Pareilleux | fix(harness): dead governance hooks + no-op preflight oracle (#228 P0s) (#229) |
 | 2026-07-07 09:08:35 -0400 | Stephane Pareilleux | feat(streeling): compounding-KB Slice 1 (BM25 retrieval + recall@k) + J4 GBDT tracer + governance bump (#227) |
-| 2026-07-04 11:03:18 -0400 | Stephane Pareilleux | docs: draft DuckDB schema sketch for IX analytics (#224) |
-| 2026-07-04 11:03:16 -0400 | Stephane Pareilleux | feat: define minimal Tree-of-Thought data model and fixtures (#223) |
-| 2026-07-04 11:03:14 -0400 | Stephane Pareilleux | docs: create tars-v1-exploration-inventory.md (#222) |
-| 2026-07-03 22:00:37 -0400 | Stephane Pareilleux | fix(quality-trend): stale feeds warn instead of masquerading as regressions (#226) |
-| 2026-07-02 00:40:31 -0400 | Stephane Pareilleux | refactor: three architecture deepenings — hexavalent / convergence / tool-schema dedup (#155) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-22 01:28 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-22 23:38 UTC.*
