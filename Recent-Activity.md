@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-22 20:11:02 -0400 | Stephane Pareilleux | fix(ci): avoid submodule updater SIGPIPE (#254) |
 | 2026-07-22 18:48:54 -0400 | Stephane Pareilleux | feat(bracelet): DFT / Fourier-space of pitch-class sets — separate the Z-related pairs ICV cannot (#252) |
 | 2026-07-22 18:47:29 -0400 | Stephane Pareilleux | fix(optick-sae): declare activations_coverage in the artifact (#248) (#250) |
 | 2026-07-22 18:41:26 -0400 | Stephane Pareilleux | feat(fleet): ix-owned coordination-ledger tool (validate/append/status) (#251) |
@@ -25,7 +26,6 @@
 | 2026-07-18 18:27:18 -0400 | Stephane Pareilleux | feat(ix-optick-sae): add AuxK ghost grads, --supersedes flag, 5k synthetic corpus (#50) |
 | 2026-07-18 16:43:31 -0400 | Stephane Pareilleux | test: lock supervised-loop preflight verification semantics (#232) |
 | 2026-07-12 20:42:41 -0400 | Stephane Pareilleux | fix(harness): dead governance hooks + no-op preflight oracle (#228 P0s) (#229) |
-| 2026-07-07 09:08:35 -0400 | Stephane Pareilleux | feat(streeling): compounding-KB Slice 1 (BM25 retrieval + recall@k) + J4 GBDT tracer + governance bump (#227) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-22 23:38 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-23 13:14 UTC.*
