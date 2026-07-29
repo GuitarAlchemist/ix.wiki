@@ -28,4 +28,4 @@
 | 2026-07-20 00:29:28 -0400 | Stephane Pareilleux | docs(optick-sae): record why AuxK keeps the decoder bias (#237) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-29 04:22 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-29 04:27 UTC.*
