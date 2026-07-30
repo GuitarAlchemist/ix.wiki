@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-30 12:55:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-07-30 12:54:44 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-07-29 23:51:56 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (35 commits) (#269) |
 | 2026-07-29 23:51:47 -0400 | Stephane Pareilleux | chore: check in pending session state — MCP config, plan research, assumption ledger (#270) |
 | 2026-07-29 23:51:40 -0400 | Stephane Pareilleux | docs(probabilistic): correct two false claims in CONTRACTS.md (#271) |
@@ -24,8 +26,6 @@
 | 2026-07-22 18:41:26 -0400 | Stephane Pareilleux | feat(fleet): ix-owned coordination-ledger tool (validate/append/status) (#251) |
 | 2026-07-22 18:38:33 -0400 | Stephane Pareilleux | fix(harness): consolidate loop policy — close the fail-open scope gate (#228 P1-5) (#245) |
 | 2026-07-21 22:32:12 -0400 | Stephane Pareilleux | fix(harness): use supported auto-compaction key (#253) |
-| 2026-07-21 18:25:32 -0400 | Stephane Pareilleux | docs(research): K-theory×IX/DuckDB verdict + reconciliation-gate & DFT-phase specs (#249) |
-| 2026-07-20 21:56:15 -0400 | Stephane Pareilleux | fix(ix-skill): reconcile crate-maturity.toml against workspace members (#243) (#246) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-30 12:54 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-30 13:01 UTC.*
