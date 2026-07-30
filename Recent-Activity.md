@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-30 23:56:24 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-07-30 19:45:26 -0400 | Stephane Pareilleux | Merge pull request #277 from GuitarAlchemist/feat/ix-bracelet-fourier |
 | 2026-07-30 19:39:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-07-30 14:12:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-07-29 23:05:20 -0400 | Stephane Pareilleux | fix(ci): bump the claude-review harness ref so the review job stops crashing (#272) |
 | 2026-07-29 19:04:40 -0400 | Stephane Pareilleux | fix(fuzzy): conform hex-merge to hari#27/#28 + Demerzel bump (supersedes #263) (#268) |
 | 2026-07-28 21:56:57 -0400 | Stephane Pareilleux | fix(ci): cap the Demerzel submodule bot at one open PR (#266) |
-| 2026-07-28 21:56:50 -0400 | Stephane Pareilleux | ci: adopt reusable Claude review diagnostics (#255) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-30 23:56 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-30 23:57 UTC.*
