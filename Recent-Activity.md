@@ -6,9 +6,17 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-30 19:45:26 -0400 | Stephane Pareilleux | Merge pull request #277 from GuitarAlchemist/feat/ix-bracelet-fourier |
+| 2026-07-30 19:39:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-07-30 14:12:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-07-30 13:09:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-07-30 09:07:03 -0400 | Stephane Pareilleux | fix(agent): stop committing the thinking-machine hit ledger (Codex P2) |
 | 2026-07-30 13:02:04 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-07-30 12:55:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-07-30 12:54:44 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-07-30 08:43:56 -0400 | Stephane Pareilleux | Merge origin/main into feat/ix-bracelet-fourier |
+| 2026-07-30 08:42:04 -0400 | Stephane Pareilleux | wip(ixql): preserve the interrupted IXQL prototype from ix-agent |
+| 2026-07-30 08:41:41 -0400 | Stephane Pareilleux | chore(state): check in session state carried on this branch |
 | 2026-07-29 23:51:56 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (35 commits) (#269) |
 | 2026-07-29 23:51:47 -0400 | Stephane Pareilleux | chore: check in pending session state — MCP config, plan research, assumption ledger (#270) |
 | 2026-07-29 23:51:40 -0400 | Stephane Pareilleux | docs(probabilistic): correct two false claims in CONTRACTS.md (#271) |
@@ -18,14 +26,6 @@
 | 2026-07-29 19:04:40 -0400 | Stephane Pareilleux | fix(fuzzy): conform hex-merge to hari#27/#28 + Demerzel bump (supersedes #263) (#268) |
 | 2026-07-28 21:56:57 -0400 | Stephane Pareilleux | fix(ci): cap the Demerzel submodule bot at one open PR (#266) |
 | 2026-07-28 21:56:50 -0400 | Stephane Pareilleux | ci: adopt reusable Claude review diagnostics (#255) |
-| 2026-07-28 21:18:49 -0400 | Stephane Pareilleux | fix(fleet): validate ts type and calendar validity in claims.py (#251 P1) (#265) |
-| 2026-07-28 21:18:42 -0400 | Stephane Pareilleux | fix(optick-sae): run the split-additivity guard before writing outputs (#248 P0) (#264) |
-| 2026-07-28 21:02:15 -0400 | Stephane Pareilleux | docs(solutions): two build/workflow traps from the Zig spike — duckdb MAX_PATH + streeling dropping ga records (#259) |
-| 2026-07-22 20:11:02 -0400 | Stephane Pareilleux | fix(ci): avoid submodule updater SIGPIPE (#254) |
-| 2026-07-22 18:48:54 -0400 | Stephane Pareilleux | feat(bracelet): DFT / Fourier-space of pitch-class sets — separate the Z-related pairs ICV cannot (#252) |
-| 2026-07-22 18:47:29 -0400 | Stephane Pareilleux | fix(optick-sae): declare activations_coverage in the artifact (#248) (#250) |
-| 2026-07-22 18:41:26 -0400 | Stephane Pareilleux | feat(fleet): ix-owned coordination-ledger tool (validate/append/status) (#251) |
-| 2026-07-22 18:38:33 -0400 | Stephane Pareilleux | fix(harness): consolidate loop policy — close the fail-open scope gate (#228 P1-5) (#245) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-30 13:09 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-30 23:56 UTC.*
