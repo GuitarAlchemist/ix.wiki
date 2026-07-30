@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-29 23:51:47 -0400 | Stephane Pareilleux | chore: check in pending session state — MCP config, plan research, assumption ledger (#270) |
+| 2026-07-29 23:51:40 -0400 | Stephane Pareilleux | docs(probabilistic): correct two false claims in CONTRACTS.md (#271) |
 | 2026-07-29 23:51:04 -0400 | Stephane Pareilleux | feat(baml): Claude Code CLI provider for IXQL's LLM steps (#275) |
 | 2026-07-29 23:34:33 -0400 | Stephane Pareilleux | feat(ixql): Rust parser + evaluator for Demerzel's governance pipelines (#274) |
 | 2026-07-29 23:05:20 -0400 | Stephane Pareilleux | fix(ci): bump the claude-review harness ref so the review job stops crashing (#272) |
@@ -24,8 +26,6 @@
 | 2026-07-21 18:25:32 -0400 | Stephane Pareilleux | docs(research): K-theory×IX/DuckDB verdict + reconciliation-gate & DFT-phase specs (#249) |
 | 2026-07-20 21:56:15 -0400 | Stephane Pareilleux | fix(ix-skill): reconcile crate-maturity.toml against workspace members (#243) (#246) |
 | 2026-07-20 21:08:42 -0400 | Stephane Pareilleux | docs(plans): ix-fractal Takagi/de Rham exposure plan (#203) (#242) |
-| 2026-07-20 21:08:38 -0400 | Stephane Pareilleux | docs: correct crate count to 78 and add missing ix-registrar (#228 P2-6) (#241) |
-| 2026-07-20 21:08:35 -0400 | Stephane Pareilleux | fix(harness): make verify.ps1 gate on clippy at CI's exact flags (#228 P1-3) (#240) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-30 03:51 UTC (ix @ b5ff39b).*
+*Auto-generated from git history. Last synced: 2026-07-30 03:51 UTC (ix @ 9213be2).*
