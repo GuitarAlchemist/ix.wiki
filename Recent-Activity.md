@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-29 23:51:04 -0400 | Stephane Pareilleux | feat(baml): Claude Code CLI provider for IXQL's LLM steps (#275) |
 | 2026-07-29 23:34:33 -0400 | Stephane Pareilleux | feat(ixql): Rust parser + evaluator for Demerzel's governance pipelines (#274) |
 | 2026-07-29 23:05:20 -0400 | Stephane Pareilleux | fix(ci): bump the claude-review harness ref so the review job stops crashing (#272) |
 | 2026-07-29 19:04:40 -0400 | Stephane Pareilleux | fix(fuzzy): conform hex-merge to hari#27/#28 + Demerzel bump (supersedes #263) (#268) |
@@ -25,7 +26,6 @@
 | 2026-07-20 21:08:42 -0400 | Stephane Pareilleux | docs(plans): ix-fractal Takagi/de Rham exposure plan (#203) (#242) |
 | 2026-07-20 21:08:38 -0400 | Stephane Pareilleux | docs: correct crate count to 78 and add missing ix-registrar (#228 P2-6) (#241) |
 | 2026-07-20 21:08:35 -0400 | Stephane Pareilleux | fix(harness): make verify.ps1 gate on clippy at CI's exact flags (#228 P1-3) (#240) |
-| 2026-07-20 21:08:30 -0400 | Stephane Pareilleux | docs(solutions): green CI + DEGRADED dashboard = a missing input (#239) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-30 03:34 UTC (ix @ 42197e1).*
+*Auto-generated from git history. Last synced: 2026-07-30 03:51 UTC (ix @ b5ff39b).*
