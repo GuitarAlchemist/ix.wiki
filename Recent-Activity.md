@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-30 13:02:04 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-07-30 12:55:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-07-30 12:54:44 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-07-29 23:51:56 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (35 commits) (#269) |
@@ -25,7 +26,6 @@
 | 2026-07-22 18:47:29 -0400 | Stephane Pareilleux | fix(optick-sae): declare activations_coverage in the artifact (#248) (#250) |
 | 2026-07-22 18:41:26 -0400 | Stephane Pareilleux | feat(fleet): ix-owned coordination-ledger tool (validate/append/status) (#251) |
 | 2026-07-22 18:38:33 -0400 | Stephane Pareilleux | fix(harness): consolidate loop policy — close the fail-open scope gate (#228 P1-5) (#245) |
-| 2026-07-21 22:32:12 -0400 | Stephane Pareilleux | fix(harness): use supported auto-compaction key (#253) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-30 13:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-30 13:09 UTC.*
