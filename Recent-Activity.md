@@ -6,6 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-08-03 05:00:14 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
+| 2026-08-03 04:58:45 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
+| 2026-08-03 04:56:08 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
+| 2026-08-03 04:49:00 +0000 | demerzel-bot | chore: update Demerzel submodule (5 commits) |
+| 2026-08-03 04:46:16 +0000 | demerzel-bot | chore: update Demerzel submodule (9 commits) |
 | 2026-08-02 13:37:45 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-01 19:16:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-01 13:37:15 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -21,11 +26,6 @@
 | 2026-07-30 19:39:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-07-30 14:12:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-07-30 13:09:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-07-30 09:07:03 -0400 | Stephane Pareilleux | fix(agent): stop committing the thinking-machine hit ledger (Codex P2) |
-| 2026-07-30 13:02:04 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-07-30 12:55:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-07-30 12:54:44 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-07-30 08:43:56 -0400 | Stephane Pareilleux | Merge origin/main into feat/ix-bracelet-fourier |
 
 ---
-*Auto-generated from git history. Last synced: 2026-08-03 04:45 UTC.*
+*Auto-generated from git history. Last synced: 2026-08-03 05:01 UTC.*
