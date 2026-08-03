@@ -6,6 +6,13 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-08-02 13:37:45 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-01 19:16:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-01 13:37:15 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-07-31 14:19:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-07-31 08:59:45 -0400 | Stephane Pareilleux | fix(ktheory): correct K1 cycle invariant (#267) |
+| 2026-07-31 08:57:28 -0400 | Stephane Pareilleux | feat(ixql): lambdas, arithmetic, and pipelines as arguments (#280) |
+| 2026-07-31 12:27:06 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
 | 2026-07-31 08:02:33 -0400 | Stephane Pareilleux | fix(baml): suppress every ambient metered route, not just the API key (#279) |
 | 2026-07-30 23:51:23 -0400 | Stephane Pareilleux | docs(plans): reconcile IX and GA phase-aligned similarity — one name, two semantics (#278) |
 | 2026-07-30 23:57:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -19,13 +26,6 @@
 | 2026-07-30 12:55:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-07-30 12:54:44 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-07-30 08:43:56 -0400 | Stephane Pareilleux | Merge origin/main into feat/ix-bracelet-fourier |
-| 2026-07-30 08:42:04 -0400 | Stephane Pareilleux | wip(ixql): preserve the interrupted IXQL prototype from ix-agent |
-| 2026-07-30 08:41:41 -0400 | Stephane Pareilleux | chore(state): check in session state carried on this branch |
-| 2026-07-29 23:51:56 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (35 commits) (#269) |
-| 2026-07-29 23:51:47 -0400 | Stephane Pareilleux | chore: check in pending session state — MCP config, plan research, assumption ledger (#270) |
-| 2026-07-29 23:51:40 -0400 | Stephane Pareilleux | docs(probabilistic): correct two false claims in CONTRACTS.md (#271) |
-| 2026-07-29 23:51:04 -0400 | Stephane Pareilleux | feat(baml): Claude Code CLI provider for IXQL's LLM steps (#275) |
-| 2026-07-29 23:34:33 -0400 | Stephane Pareilleux | feat(ixql): Rust parser + evaluator for Demerzel's governance pipelines (#274) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-31 12:26 UTC.*
+*Auto-generated from git history. Last synced: 2026-08-03 04:45 UTC.*
