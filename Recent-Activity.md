@@ -6,6 +6,17 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-08-09 12:59:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-08 18:43:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-08 12:56:25 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-07 19:02:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-07 13:13:21 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-07 00:05:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-06 14:22:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-05 14:19:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-04 14:25:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-03 16:28:20 +0000 | demerzel-bot | chore: update Demerzel submodule (7 commits) |
+| 2026-08-03 14:48:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-03 05:05:49 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
 | 2026-08-03 05:02:01 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 | 2026-08-03 05:00:14 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
@@ -15,17 +26,6 @@
 | 2026-08-03 04:46:16 +0000 | demerzel-bot | chore: update Demerzel submodule (9 commits) |
 | 2026-08-02 13:37:45 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-01 19:16:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-01 13:37:15 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-07-31 14:19:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-07-31 08:59:45 -0400 | Stephane Pareilleux | fix(ktheory): correct K1 cycle invariant (#267) |
-| 2026-07-31 08:57:28 -0400 | Stephane Pareilleux | feat(ixql): lambdas, arithmetic, and pipelines as arguments (#280) |
-| 2026-07-31 12:27:06 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
-| 2026-07-31 08:02:33 -0400 | Stephane Pareilleux | fix(baml): suppress every ambient metered route, not just the API key (#279) |
-| 2026-07-30 23:51:23 -0400 | Stephane Pareilleux | docs(plans): reconcile IX and GA phase-aligned similarity — one name, two semantics (#278) |
-| 2026-07-30 23:57:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-07-30 23:56:24 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-07-30 19:45:26 -0400 | Stephane Pareilleux | Merge pull request #277 from GuitarAlchemist/feat/ix-bracelet-fourier |
-| 2026-07-30 19:39:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-08-03 10:03 UTC (ix @ 3545f88).*
+*Auto-generated from git history. Last synced: 2026-08-10 08:02 UTC (ix @ 5603734).*
