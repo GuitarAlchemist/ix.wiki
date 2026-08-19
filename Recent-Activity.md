@@ -6,6 +6,13 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-08-19 17:50:57 -0400 | Stephane Pareilleux | Merge pull request #289 from GuitarAlchemist/codex/ix-engineering-truth-r1 |
+| 2026-08-19 17:47:11 -0400 | Stephane Pareilleux | feat: add truthful engineering Pareto tracer |
+| 2026-08-19 18:40:12 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-19 12:54:53 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-18 18:42:52 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-18 12:53:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-17 12:52:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-16 12:47:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-15 18:34:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-15 12:44:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -19,13 +26,6 @@
 | 2026-08-08 18:43:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-08 12:56:25 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-07 19:02:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-07 13:13:21 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-07 00:05:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-06 14:22:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-05 14:19:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-04 14:25:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-03 16:28:20 +0000 | demerzel-bot | chore: update Demerzel submodule (7 commits) |
-| 2026-08-03 14:48:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-08-17 07:14 UTC (ix @ f71937b).*
+*Auto-generated from git history. Last synced: 2026-08-19 21:51 UTC (ix @ 212fd12).*
