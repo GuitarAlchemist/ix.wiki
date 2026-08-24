@@ -6,6 +6,12 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-08-24 00:26:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-23 21:53:52 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-23 12:48:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-22 12:47:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-21 12:55:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-20 12:56:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-19 17:50:57 -0400 | Stephane Pareilleux | Merge pull request #289 from GuitarAlchemist/codex/ix-engineering-truth-r1 |
 | 2026-08-19 17:47:11 -0400 | Stephane Pareilleux | feat: add truthful engineering Pareto tracer |
 | 2026-08-19 18:40:12 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -20,12 +26,6 @@
 | 2026-08-13 13:21:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-12 13:19:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-11 19:06:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-11 13:15:01 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-10 13:18:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-09 12:59:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-08 18:43:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-08 12:56:25 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-07 19:02:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-08-19 21:51 UTC (ix @ 212fd12).*
+*Auto-generated from git history. Last synced: 2026-08-24 07:18 UTC (ix @ 193e665).*
