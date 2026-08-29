@@ -6,6 +6,12 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-08-29 01:53:58 -0400 | Stephane Pareilleux | feat(skill): add local embedding CLI (#290) |
+| 2026-08-28 21:59:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-27 22:02:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-26 12:59:47 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-25 12:54:15 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-24 12:57:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-24 00:26:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-23 21:53:52 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-23 12:48:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -20,12 +26,6 @@
 | 2026-08-18 12:53:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-17 12:52:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-16 12:47:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-15 18:34:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-15 12:44:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-14 13:15:42 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-13 13:21:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-12 13:19:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-11 19:06:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-08-24 07:18 UTC (ix @ 193e665).*
+*Auto-generated from git history. Last synced: 2026-08-29 05:54 UTC (ix @ f548eb2).*
