@@ -6,6 +6,10 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-08-29 10:47:56 -0400 | Stephane Pareilleux | Merge pull request #291 from GuitarAlchemist/codex/local-embedding-cache-integrity |
+| 2026-08-29 10:22:36 -0400 | Stephane Pareilleux | test(skill): verify private cache cleanup |
+| 2026-08-29 02:14:47 -0400 | Stephane Pareilleux | fix(skill): isolate verified embedding cache |
+| 2026-08-29 02:05:21 -0400 | Stephane Pareilleux | fix(skill): verify cached model artifacts |
 | 2026-08-29 01:53:58 -0400 | Stephane Pareilleux | feat(skill): add local embedding CLI (#290) |
 | 2026-08-28 21:59:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-27 22:02:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -22,10 +26,6 @@
 | 2026-08-19 17:47:11 -0400 | Stephane Pareilleux | feat: add truthful engineering Pareto tracer |
 | 2026-08-19 18:40:12 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-19 12:54:53 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-18 18:42:52 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-18 12:53:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-17 12:52:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-16 12:47:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-08-29 05:54 UTC (ix @ f548eb2).*
+*Auto-generated from git history. Last synced: 2026-08-29 14:48 UTC (ix @ 5ca6331).*
