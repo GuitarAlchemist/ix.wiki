@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-08-30 16:23:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-29 16:29:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-29 10:47:56 -0400 | Stephane Pareilleux | Merge pull request #291 from GuitarAlchemist/codex/local-embedding-cache-integrity |
 | 2026-08-29 10:22:36 -0400 | Stephane Pareilleux | test(skill): verify private cache cleanup |
 | 2026-08-29 02:14:47 -0400 | Stephane Pareilleux | fix(skill): isolate verified embedding cache |
@@ -24,8 +26,6 @@
 | 2026-08-20 12:56:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-19 17:50:57 -0400 | Stephane Pareilleux | Merge pull request #289 from GuitarAlchemist/codex/ix-engineering-truth-r1 |
 | 2026-08-19 17:47:11 -0400 | Stephane Pareilleux | feat: add truthful engineering Pareto tracer |
-| 2026-08-19 18:40:12 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-19 12:54:53 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-08-29 14:48 UTC (ix @ 5ca6331).*
+*Auto-generated from git history. Last synced: 2026-08-31 13:44 UTC (ix @ 41e1e9b).*
