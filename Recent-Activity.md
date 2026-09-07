@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-07 16:31:44 -0400 | Stephane Pareilleux | Merge pull request #295 from GuitarAlchemist/codex/ix-release-artifacts-r0 |
+| 2026-09-07 16:24:52 -0400 | Stephane Pareilleux | feat: license the workspace and ship a real release artifact |
 | 2026-09-06 15:13:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-05 14:53:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-04 16:03:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-08-28 21:59:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-27 22:02:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-26 12:59:47 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-25 12:54:15 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-24 12:57:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-07 12:27 UTC (ix @ 42239f8).*
+*Auto-generated from git history. Last synced: 2026-09-07 20:31 UTC (ix @ 4b53487).*
