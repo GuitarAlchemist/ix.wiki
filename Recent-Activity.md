@@ -6,7 +6,17 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-07 19:42:16 -0400 | Stephane Pareilleux | Merge pull request #286 from GuitarAlchemist/codex/ix-203-fractal-duckdb |
+| 2026-09-07 19:18:24 -0400 | Stephane Pareilleux | Merge pull request #298 from GuitarAlchemist/codex/ix-release-multiplatform |
+| 2026-09-07 17:50:03 -0400 | Stephane Pareilleux | feat: build the extension for Windows, Linux, WSL and macOS |
+| 2026-09-07 21:20:44 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-09-07 17:08:12 -0400 | Stephane Pareilleux | Merge branch 'main' into codex/ix-203-fractal-duckdb |
+| 2026-09-07 16:50:44 -0400 | Stephane Pareilleux | Merge pull request #296 from GuitarAlchemist/claude/fix-nightly-clippy-drift-r0 |
+| 2026-09-07 16:48:34 -0400 | Stephane Pareilleux | Merge pull request #297 from GuitarAlchemist/codex/ix-release-packaging-fix |
+| 2026-09-07 16:47:04 -0400 | Stephane Pareilleux | fix: publish an artifact that actually loads, and prove it |
 | 2026-09-07 16:31:44 -0400 | Stephane Pareilleux | Merge pull request #295 from GuitarAlchemist/codex/ix-release-artifacts-r0 |
+| 2026-09-07 16:30:04 -0400 | Stephane Pareilleux | ci: pin the nightly matrix leg to nightly-2026-08-23 |
+| 2026-09-07 16:29:06 -0400 | Stephane Pareilleux | fix(ix-math): iterate sedenion coefficients instead of indexing |
 | 2026-09-07 16:24:52 -0400 | Stephane Pareilleux | feat: license the workspace and ship a real release artifact |
 | 2026-09-06 15:13:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-05 14:53:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -16,16 +26,6 @@
 | 2026-09-02 16:18:02 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-01 16:20:01 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-31 22:40:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-30 16:23:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-29 16:29:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-29 10:47:56 -0400 | Stephane Pareilleux | Merge pull request #291 from GuitarAlchemist/codex/local-embedding-cache-integrity |
-| 2026-08-29 10:22:36 -0400 | Stephane Pareilleux | test(skill): verify private cache cleanup |
-| 2026-08-29 02:14:47 -0400 | Stephane Pareilleux | fix(skill): isolate verified embedding cache |
-| 2026-08-29 02:05:21 -0400 | Stephane Pareilleux | fix(skill): verify cached model artifacts |
-| 2026-08-29 01:53:58 -0400 | Stephane Pareilleux | feat(skill): add local embedding CLI (#290) |
-| 2026-08-28 21:59:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-27 22:02:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-26 12:59:47 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-07 20:31 UTC (ix @ 4b53487).*
+*Auto-generated from git history. Last synced: 2026-09-07 23:42 UTC (ix @ 0db61ee).*
