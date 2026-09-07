@@ -6,6 +6,14 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-06 15:13:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-05 14:53:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-04 16:03:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-03 20:46:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-03 16:08:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-02 16:18:02 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-01 16:20:01 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-08-31 22:40:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-30 16:23:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-29 16:29:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-29 10:47:56 -0400 | Stephane Pareilleux | Merge pull request #291 from GuitarAlchemist/codex/local-embedding-cache-integrity |
@@ -18,14 +26,6 @@
 | 2026-08-26 12:59:47 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-25 12:54:15 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-08-24 12:57:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-24 00:26:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-23 21:53:52 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-23 12:48:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-22 12:47:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-21 12:55:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-20 12:56:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-19 17:50:57 -0400 | Stephane Pareilleux | Merge pull request #289 from GuitarAlchemist/codex/ix-engineering-truth-r1 |
-| 2026-08-19 17:47:11 -0400 | Stephane Pareilleux | feat: add truthful engineering Pareto tracer |
 
 ---
-*Auto-generated from git history. Last synced: 2026-08-31 13:44 UTC (ix @ 41e1e9b).*
+*Auto-generated from git history. Last synced: 2026-09-07 12:27 UTC (ix @ 42239f8).*
