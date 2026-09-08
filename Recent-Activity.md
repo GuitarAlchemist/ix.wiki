@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-08 11:33:43 -0400 | Stephane Pareilleux | Merge pull request #312 from GuitarAlchemist/claude/ix-299-io-protocol |
+| 2026-09-08 10:11:00 -0400 | Stephane Pareilleux | feat(ix-io): make the DataSource/DataSink protocol true, and bound HTTP egress |
 | 2026-09-08 09:27:57 -0400 | Stephane Pareilleux | Merge pull request #307 from GuitarAlchemist/claude/ix-193-loop-metrics |
 | 2026-09-08 09:26:00 -0400 | Stephane Pareilleux | Merge pull request #308 from GuitarAlchemist/feat/ixql-pipeline-compile-duckdb |
 | 2026-09-08 09:22:43 -0400 | Stephane Pareilleux | fix(research): address two P2 findings from Codex review on PR #307 |
@@ -24,8 +26,6 @@
 | 2026-09-07 21:44:38 -0400 | Stephane Pareilleux | feat(evolution,duck): deterministic long-form Pareto frontier pipeline (#294) |
 | 2026-09-07 21:39:24 -0400 | Stephane Pareilleux | Merge pull request #292 from GuitarAlchemist/codex/plan-status-reconciliation-r1 |
 | 2026-09-07 21:23:46 -0400 | Stephane Pareilleux | docs(research): tighten two crate/type references in the gap matrix |
-| 2026-09-07 21:15:11 -0400 | Stephane Pareilleux | docs(research): TARS V1 advanced-math salvage gap matrix for IX (#202) |
-| 2026-09-07 21:09:07 -0400 | Stephane Pareilleux | docs(research): measured DuckDB+IX evaluation and agentic SDLC observability (#191, #206) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-08 13:28 UTC (ix @ a4800e7).*
+*Auto-generated from git history. Last synced: 2026-09-08 15:33 UTC (ix @ 7ddcd3f).*
