@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-07 21:39:24 -0400 | Stephane Pareilleux | Merge pull request #292 from GuitarAlchemist/codex/plan-status-reconciliation-r1 |
+| 2026-09-07 20:33:04 -0400 | Stephane Pareilleux | Merge branch 'main' into codex/plan-status-reconciliation-r1 |
 | 2026-09-07 20:31:40 -0400 | Stephane Pareilleux | Merge pull request #284 from GuitarAlchemist/codex/ix-192-tot-extraction |
 | 2026-09-07 20:31:33 -0400 | Stephane Pareilleux | docs(research): complete the TARS V1 Tree-of-Thought extraction packet (#192) |
 | 2026-09-07 20:31:31 -0400 | Stephane Pareilleux | Merge pull request #283 from GuitarAlchemist/codex/ix-190-tars-inventory |
@@ -24,8 +26,6 @@
 | 2026-09-07 16:24:52 -0400 | Stephane Pareilleux | feat: license the workspace and ship a real release artifact |
 | 2026-09-06 15:13:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-05 14:53:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-04 16:03:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-03 20:46:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-08 00:31 UTC (ix @ 4331cf7).*
+*Auto-generated from git history. Last synced: 2026-09-08 01:39 UTC (ix @ e335777).*
