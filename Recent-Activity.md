@@ -6,9 +6,12 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-07 22:44:21 -0400 | Stephane Pareilleux | Merge pull request #304 from GuitarAlchemist/fix/ix-248-optick-sae-coverage-contract |
 | 2026-09-07 22:42:35 -0400 | Stephane Pareilleux | Merge pull request #306 from GuitarAlchemist/feat/ix-185-doctor-registry-checks |
 | 2026-09-07 22:26:10 -0400 | Stephane Pareilleux | Merge pull request #303 from GuitarAlchemist/codex/ix-release-timeout-r0 |
+| 2026-09-07 22:08:37 -0400 | Stephane Pareilleux | fix(optick-sae): address Codex review — stale artifacts, exit codes, rounding, prefix heuristic |
 | 2026-09-07 21:57:06 -0400 | Stephane Pareilleux | feat(doctor): single pre-PR gate with generated registry checks (#185) |
+| 2026-09-07 21:47:56 -0400 | Stephane Pareilleux | fix(optick-sae): declare and enforce activation coverage (#248) |
 | 2026-09-07 21:47:25 -0400 | Stephane Pareilleux | fix: a hanging runner must not hold the release forever |
 | 2026-09-07 21:39:24 -0400 | Stephane Pareilleux | Merge pull request #292 from GuitarAlchemist/codex/plan-status-reconciliation-r1 |
 | 2026-09-07 20:33:04 -0400 | Stephane Pareilleux | Merge branch 'main' into codex/plan-status-reconciliation-r1 |
@@ -23,9 +26,6 @@
 | 2026-09-07 17:08:06 -0400 | Stephane Pareilleux | Merge branch 'main' into codex/ix-190-tars-inventory |
 | 2026-09-07 16:50:44 -0400 | Stephane Pareilleux | Merge pull request #296 from GuitarAlchemist/claude/fix-nightly-clippy-drift-r0 |
 | 2026-09-07 16:48:34 -0400 | Stephane Pareilleux | Merge pull request #297 from GuitarAlchemist/codex/ix-release-packaging-fix |
-| 2026-09-07 16:47:04 -0400 | Stephane Pareilleux | fix: publish an artifact that actually loads, and prove it |
-| 2026-09-07 16:31:44 -0400 | Stephane Pareilleux | Merge pull request #295 from GuitarAlchemist/codex/ix-release-artifacts-r0 |
-| 2026-09-07 16:30:04 -0400 | Stephane Pareilleux | ci: pin the nightly matrix leg to nightly-2026-08-23 |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-08 02:42 UTC (ix @ 78eb38e).*
+*Auto-generated from git history. Last synced: 2026-09-08 02:44 UTC (ix @ 421b6f9).*
