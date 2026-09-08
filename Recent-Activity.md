@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-08 09:26:00 -0400 | Stephane Pareilleux | Merge pull request #308 from GuitarAlchemist/feat/ixql-pipeline-compile-duckdb |
+| 2026-09-08 00:47:02 -0400 | Stephane Pareilleux | feat(ixql): compile IXQL programs to a stage DAG, invocable from DuckDB |
 | 2026-09-07 22:57:21 -0400 | Stephane Pareilleux | Merge pull request #302 from GuitarAlchemist/codex/ix-202-math-gap-matrix |
 | 2026-09-07 22:55:27 -0400 | Stephane Pareilleux | Merge pull request #301 from GuitarAlchemist/claude/ix-191-206-duckdb-sdlc-observability |
 | 2026-09-07 22:48:53 -0400 | Stephane Pareilleux | Merge pull request #305 from GuitarAlchemist/claude/ix-294-pareto-frontier |
@@ -24,8 +26,6 @@
 | 2026-09-07 20:54:26 -0400 | Stephane Pareilleux | docs(plans): design the deterministic Pareto frontier pipeline (#294) |
 | 2026-09-07 20:33:04 -0400 | Stephane Pareilleux | Merge branch 'main' into codex/plan-status-reconciliation-r1 |
 | 2026-09-07 20:31:40 -0400 | Stephane Pareilleux | Merge pull request #284 from GuitarAlchemist/codex/ix-192-tot-extraction |
-| 2026-09-07 20:31:33 -0400 | Stephane Pareilleux | docs(research): complete the TARS V1 Tree-of-Thought extraction packet (#192) |
-| 2026-09-07 20:31:31 -0400 | Stephane Pareilleux | Merge pull request #283 from GuitarAlchemist/codex/ix-190-tars-inventory |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-08 02:57 UTC (ix @ fa9852c).*
+*Auto-generated from git history. Last synced: 2026-09-08 13:26 UTC (ix @ 1199a33).*
