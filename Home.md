@@ -61,6 +61,18 @@ cargo test --workspace
 cargo clippy --workspace -- -D warnings
 ```
 
+Pre-PR gate — one command, actionable failures (ix#185):
+
+```bash
+cargo run -p ix-skill --bin ix -- doctor          # fast repo-specific surface checks
+cargo run -p ix-skill --bin ix -- doctor --full   # plus the CI clippy + test invocation
+```
+
+It checks registry-snapshot drift (no hand-typed tool counts), orphan public
+traits, and the governance/state environment. Per-change-type checklists —
+MCP skill, DuckDB UDF, public API, `@ai:` invariant — live in
+[docs/CHECKLISTS.md](https://github.com/GuitarAlchemist/ix/blob/main/docs/CHECKLISTS.md) ([FR](https://github.com/GuitarAlchemist/ix/blob/main/docs/fr/CHECKLISTS.md)).
+
 Repo harness verification:
 
 ```powershell
@@ -85,17 +97,5 @@ MCP peers in `.mcp.json`: **ix** (Rust, algorithms + governance), **tars** (F#, 
 
 **Realtime vs offline code analysis boundary.** Sentrux owns *realtime* structural quality (live treemap, regression gate, file-watcher feedback for in-progress agent edits). The `ix-code-*` crates own *offline* catalog work (large-corpus AST analysis, code-smell mining, code catalog snapshots that feed governance reports). When in doubt: if it's "what changed in the last 30 seconds," call sentrux; if it's "snapshot the whole codebase for the daily quality trend," use `ix-code-analyze`.
 
-## Belief State
-
-State lives in `state/` — beliefs, PDCA cycles, knowledge packages, snapshots. File naming: `{date}-{short-description}.{type}.json`.
-
-For governance details, Demerzel policies, Galactic Protocol contracts, or agent persona requirements, use the `demerzel-*` skills.
-
-## Cross-repo contracts
-
-ix collaborates with sibling repos via JSON-on-disk contracts (the canonical handoff pattern across the GuitarAlchemist ecosystem). Sibling clones are typically peers under the same parent directory:
-
-- **ga** (`../ga/`, .NET / C# / F# / React, music theory + RAG): consumes `state/voicings/optick.index` produced by `ix-voicings` / `ix-optick`; consumes SAE artifacts produced by `ix-optick-sae` per `ga/docs/contracts/2026-05-02-optick-sae-artifact.contract.md` (schema: `ga/docs/contracts/optick-sae-artifact.schema.json`).
-- **Demerzel** (`../Demerzel/`, governance + IXQL): defines constitutions, policies, and the Galactic Protocol; orchestrates the QA Architect tribunal per `ga/docs/contracts/2026-05-02-qa-verdict.contract.md`.
 
 [Full CLAUDE.md](https://github.com/GuitarAlchemist/ix/blob/main/CLAUDE.md)

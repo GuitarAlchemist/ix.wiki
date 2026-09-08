@@ -6,6 +6,10 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-07 22:42:35 -0400 | Stephane Pareilleux | Merge pull request #306 from GuitarAlchemist/feat/ix-185-doctor-registry-checks |
+| 2026-09-07 22:26:10 -0400 | Stephane Pareilleux | Merge pull request #303 from GuitarAlchemist/codex/ix-release-timeout-r0 |
+| 2026-09-07 21:57:06 -0400 | Stephane Pareilleux | feat(doctor): single pre-PR gate with generated registry checks (#185) |
+| 2026-09-07 21:47:25 -0400 | Stephane Pareilleux | fix: a hanging runner must not hold the release forever |
 | 2026-09-07 21:39:24 -0400 | Stephane Pareilleux | Merge pull request #292 from GuitarAlchemist/codex/plan-status-reconciliation-r1 |
 | 2026-09-07 20:33:04 -0400 | Stephane Pareilleux | Merge branch 'main' into codex/plan-status-reconciliation-r1 |
 | 2026-09-07 20:31:40 -0400 | Stephane Pareilleux | Merge pull request #284 from GuitarAlchemist/codex/ix-192-tot-extraction |
@@ -22,10 +26,6 @@
 | 2026-09-07 16:47:04 -0400 | Stephane Pareilleux | fix: publish an artifact that actually loads, and prove it |
 | 2026-09-07 16:31:44 -0400 | Stephane Pareilleux | Merge pull request #295 from GuitarAlchemist/codex/ix-release-artifacts-r0 |
 | 2026-09-07 16:30:04 -0400 | Stephane Pareilleux | ci: pin the nightly matrix leg to nightly-2026-08-23 |
-| 2026-09-07 16:29:06 -0400 | Stephane Pareilleux | fix(ix-math): iterate sedenion coefficients instead of indexing |
-| 2026-09-07 16:24:52 -0400 | Stephane Pareilleux | feat: license the workspace and ship a real release artifact |
-| 2026-09-06 15:13:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-05 14:53:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-08 01:39 UTC (ix @ e335777).*
+*Auto-generated from git history. Last synced: 2026-09-08 02:42 UTC (ix @ 78eb38e).*
