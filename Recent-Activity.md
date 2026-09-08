@@ -6,11 +6,13 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-07 20:31:31 -0400 | Stephane Pareilleux | Merge pull request #283 from GuitarAlchemist/codex/ix-190-tars-inventory |
 | 2026-09-07 19:42:16 -0400 | Stephane Pareilleux | Merge pull request #286 from GuitarAlchemist/codex/ix-203-fractal-duckdb |
 | 2026-09-07 19:18:24 -0400 | Stephane Pareilleux | Merge pull request #298 from GuitarAlchemist/codex/ix-release-multiplatform |
 | 2026-09-07 17:50:03 -0400 | Stephane Pareilleux | feat: build the extension for Windows, Linux, WSL and macOS |
 | 2026-09-07 21:20:44 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-07 17:08:12 -0400 | Stephane Pareilleux | Merge branch 'main' into codex/ix-203-fractal-duckdb |
+| 2026-09-07 17:08:06 -0400 | Stephane Pareilleux | Merge branch 'main' into codex/ix-190-tars-inventory |
 | 2026-09-07 16:50:44 -0400 | Stephane Pareilleux | Merge pull request #296 from GuitarAlchemist/claude/fix-nightly-clippy-drift-r0 |
 | 2026-09-07 16:48:34 -0400 | Stephane Pareilleux | Merge pull request #297 from GuitarAlchemist/codex/ix-release-packaging-fix |
 | 2026-09-07 16:47:04 -0400 | Stephane Pareilleux | fix: publish an artifact that actually loads, and prove it |
@@ -24,8 +26,6 @@
 | 2026-09-03 20:46:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-03 16:08:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-02 16:18:02 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-01 16:20:01 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-08-31 22:40:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-07 23:42 UTC (ix @ 0db61ee).*
+*Auto-generated from git history. Last synced: 2026-09-08 00:31 UTC (ix @ c13dcec).*
