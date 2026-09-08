@@ -6,8 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-08 09:27:57 -0400 | Stephane Pareilleux | Merge pull request #307 from GuitarAlchemist/claude/ix-193-loop-metrics |
 | 2026-09-08 09:26:00 -0400 | Stephane Pareilleux | Merge pull request #308 from GuitarAlchemist/feat/ixql-pipeline-compile-duckdb |
+| 2026-09-08 09:22:43 -0400 | Stephane Pareilleux | fix(research): address two P2 findings from Codex review on PR #307 |
 | 2026-09-08 00:47:02 -0400 | Stephane Pareilleux | feat(ixql): compile IXQL programs to a stage DAG, invocable from DuckDB |
+| 2026-09-08 00:46:40 -0400 | Stephane Pareilleux | docs(research): agent-loop state-space metrics with executable fixtures |
 | 2026-09-07 22:57:21 -0400 | Stephane Pareilleux | Merge pull request #302 from GuitarAlchemist/codex/ix-202-math-gap-matrix |
 | 2026-09-07 22:55:27 -0400 | Stephane Pareilleux | Merge pull request #301 from GuitarAlchemist/claude/ix-191-206-duckdb-sdlc-observability |
 | 2026-09-07 22:48:53 -0400 | Stephane Pareilleux | Merge pull request #305 from GuitarAlchemist/claude/ix-294-pareto-frontier |
@@ -23,9 +26,6 @@
 | 2026-09-07 21:23:46 -0400 | Stephane Pareilleux | docs(research): tighten two crate/type references in the gap matrix |
 | 2026-09-07 21:15:11 -0400 | Stephane Pareilleux | docs(research): TARS V1 advanced-math salvage gap matrix for IX (#202) |
 | 2026-09-07 21:09:07 -0400 | Stephane Pareilleux | docs(research): measured DuckDB+IX evaluation and agentic SDLC observability (#191, #206) |
-| 2026-09-07 20:54:26 -0400 | Stephane Pareilleux | docs(plans): design the deterministic Pareto frontier pipeline (#294) |
-| 2026-09-07 20:33:04 -0400 | Stephane Pareilleux | Merge branch 'main' into codex/plan-status-reconciliation-r1 |
-| 2026-09-07 20:31:40 -0400 | Stephane Pareilleux | Merge pull request #284 from GuitarAlchemist/codex/ix-192-tot-extraction |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-08 13:26 UTC (ix @ 1199a33).*
+*Auto-generated from git history. Last synced: 2026-09-08 13:28 UTC (ix @ a4800e7).*
