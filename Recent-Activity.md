@@ -6,9 +6,15 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-08 16:07:59 -0400 | Stephane Pareilleux | Merge pull request #318 from GuitarAlchemist/feat/ix-315-dark-features |
+| 2026-09-08 15:34:36 -0400 | Stephane Pareilleux | feat(doctor): fail when source belongs to no compiled configuration |
+| 2026-09-08 16:21:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-08 12:01:45 -0400 | Stephane Pareilleux | Merge pull request #309 from GuitarAlchemist/codex/ix-193-kalman-mcp |
 | 2026-09-08 11:41:49 -0400 | Stephane Pareilleux | Merge pull request #310 from GuitarAlchemist/research/ix-195-tars-v1-music-candidates |
 | 2026-09-08 11:37:42 -0400 | Stephane Pareilleux | Merge pull request #311 from GuitarAlchemist/claude/ix-202-a1-a5-state-space |
 | 2026-09-08 11:33:43 -0400 | Stephane Pareilleux | Merge pull request #312 from GuitarAlchemist/claude/ix-299-io-protocol |
+| 2026-09-08 10:53:36 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into codex/ix-193-kalman-mcp |
+| 2026-09-08 10:53:16 -0400 | Stephane Pareilleux | fix(ix-agent): reject Kalman inputs that panic the filter or silently default |
 | 2026-09-08 10:32:38 -0400 | Stephane Pareilleux | docs(research): correct the IX-side claims flagged in review (#195) |
 | 2026-09-08 10:29:19 -0400 | Stephane Pareilleux | docs(ix-signal): add @ai annotations to state_space claims |
 | 2026-09-08 10:11:00 -0400 | Stephane Pareilleux | feat(ix-io): make the DataSource/DataSink protocol true, and bound HTTP egress |
@@ -16,16 +22,10 @@
 | 2026-09-08 09:49:38 -0400 | Stephane Pareilleux | docs(research): record that the pinned clippy gate was run and passed |
 | 2026-09-08 09:41:23 -0400 | Stephane Pareilleux | docs(research): TARS V1 music/guitar candidate matrix for IX (#195) |
 | 2026-09-08 09:27:57 -0400 | Stephane Pareilleux | Merge pull request #307 from GuitarAlchemist/claude/ix-193-loop-metrics |
+| 2026-09-08 09:26:38 -0400 | Stephane Pareilleux | feat(ix-agent): propose a bounded ix_kalman MCP tool over ix-signal (ix#193) |
 | 2026-09-08 09:26:00 -0400 | Stephane Pareilleux | Merge pull request #308 from GuitarAlchemist/feat/ixql-pipeline-compile-duckdb |
 | 2026-09-08 09:22:43 -0400 | Stephane Pareilleux | fix(research): address two P2 findings from Codex review on PR #307 |
 | 2026-09-08 00:47:02 -0400 | Stephane Pareilleux | feat(ixql): compile IXQL programs to a stage DAG, invocable from DuckDB |
-| 2026-09-08 00:46:40 -0400 | Stephane Pareilleux | docs(research): agent-loop state-space metrics with executable fixtures |
-| 2026-09-07 22:57:21 -0400 | Stephane Pareilleux | Merge pull request #302 from GuitarAlchemist/codex/ix-202-math-gap-matrix |
-| 2026-09-07 22:55:27 -0400 | Stephane Pareilleux | Merge pull request #301 from GuitarAlchemist/claude/ix-191-206-duckdb-sdlc-observability |
-| 2026-09-07 22:48:53 -0400 | Stephane Pareilleux | Merge pull request #305 from GuitarAlchemist/claude/ix-294-pareto-frontier |
-| 2026-09-07 22:44:21 -0400 | Stephane Pareilleux | Merge pull request #304 from GuitarAlchemist/fix/ix-248-optick-sae-coverage-contract |
-| 2026-09-07 22:42:35 -0400 | Stephane Pareilleux | Merge pull request #306 from GuitarAlchemist/feat/ix-185-doctor-registry-checks |
-| 2026-09-07 22:26:10 -0400 | Stephane Pareilleux | Merge pull request #303 from GuitarAlchemist/codex/ix-release-timeout-r0 |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-08 15:41 UTC (ix @ 379199d).*
+*Auto-generated from git history. Last synced: 2026-09-08 20:08 UTC (ix @ 21db1da).*
