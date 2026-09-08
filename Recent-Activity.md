@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-07 22:57:21 -0400 | Stephane Pareilleux | Merge pull request #302 from GuitarAlchemist/codex/ix-202-math-gap-matrix |
 | 2026-09-07 22:55:27 -0400 | Stephane Pareilleux | Merge pull request #301 from GuitarAlchemist/claude/ix-191-206-duckdb-sdlc-observability |
 | 2026-09-07 22:48:53 -0400 | Stephane Pareilleux | Merge pull request #305 from GuitarAlchemist/claude/ix-294-pareto-frontier |
 | 2026-09-07 22:44:21 -0400 | Stephane Pareilleux | Merge pull request #304 from GuitarAlchemist/fix/ix-248-optick-sae-coverage-contract |
@@ -17,15 +18,14 @@
 | 2026-09-07 21:47:25 -0400 | Stephane Pareilleux | fix: a hanging runner must not hold the release forever |
 | 2026-09-07 21:44:38 -0400 | Stephane Pareilleux | feat(evolution,duck): deterministic long-form Pareto frontier pipeline (#294) |
 | 2026-09-07 21:39:24 -0400 | Stephane Pareilleux | Merge pull request #292 from GuitarAlchemist/codex/plan-status-reconciliation-r1 |
+| 2026-09-07 21:23:46 -0400 | Stephane Pareilleux | docs(research): tighten two crate/type references in the gap matrix |
+| 2026-09-07 21:15:11 -0400 | Stephane Pareilleux | docs(research): TARS V1 advanced-math salvage gap matrix for IX (#202) |
 | 2026-09-07 21:09:07 -0400 | Stephane Pareilleux | docs(research): measured DuckDB+IX evaluation and agentic SDLC observability (#191, #206) |
 | 2026-09-07 20:54:26 -0400 | Stephane Pareilleux | docs(plans): design the deterministic Pareto frontier pipeline (#294) |
 | 2026-09-07 20:33:04 -0400 | Stephane Pareilleux | Merge branch 'main' into codex/plan-status-reconciliation-r1 |
 | 2026-09-07 20:31:40 -0400 | Stephane Pareilleux | Merge pull request #284 from GuitarAlchemist/codex/ix-192-tot-extraction |
 | 2026-09-07 20:31:33 -0400 | Stephane Pareilleux | docs(research): complete the TARS V1 Tree-of-Thought extraction packet (#192) |
 | 2026-09-07 20:31:31 -0400 | Stephane Pareilleux | Merge pull request #283 from GuitarAlchemist/codex/ix-190-tars-inventory |
-| 2026-09-07 19:42:16 -0400 | Stephane Pareilleux | Merge pull request #286 from GuitarAlchemist/codex/ix-203-fractal-duckdb |
-| 2026-09-07 19:18:24 -0400 | Stephane Pareilleux | Merge pull request #298 from GuitarAlchemist/codex/ix-release-multiplatform |
-| 2026-09-07 17:50:03 -0400 | Stephane Pareilleux | feat: build the extension for Windows, Linux, WSL and macOS |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-08 02:55 UTC (ix @ 5f2e9dc).*
+*Auto-generated from git history. Last synced: 2026-09-08 02:57 UTC (ix @ fa9852c).*
