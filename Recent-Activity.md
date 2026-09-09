@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-09 09:09:21 -0400 | Stephane Pareilleux | Merge pull request #313 from GuitarAlchemist/feat/ix-302-petri-nets |
+| 2026-09-09 08:46:22 -0400 | Stephane Pareilleux | Merge origin/main into feat/ix-302-petri-nets |
+| 2026-09-08 21:18:55 -0400 | Stephane Pareilleux | Merge pull request #317 from GuitarAlchemist/codex/ci-compile-gated-features |
 | 2026-09-08 20:07:08 -0400 | Stephane Pareilleux | Merge pull request #314 from GuitarAlchemist/feat/ix-202-f1-code-topology |
 | 2026-09-08 16:57:48 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix314b |
 | 2026-09-08 20:56:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-08 16:10:35 -0400 | Stephane Pareilleux | ci: drop ix-grammar from the matrix; it was never dark |
 | 2026-09-08 16:07:59 -0400 | Stephane Pareilleux | Merge pull request #318 from GuitarAlchemist/feat/ix-315-dark-features |
 | 2026-09-08 15:34:36 -0400 | Stephane Pareilleux | feat(doctor): fail when source belongs to no compiled configuration |
+| 2026-09-08 14:09:32 -0400 | Stephane Pareilleux | ci: compile and test the feature-gated code nothing was running |
+| 2026-09-08 13:20:50 -0400 | Stephane Pareilleux | docs(ix-petri): correct the tense of the ix#299 citation |
 | 2026-09-08 13:12:48 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix314 |
+| 2026-09-08 12:43:41 -0400 | Stephane Pareilleux | Merge origin/main into feat/ix-302-petri-nets |
 | 2026-09-08 12:36:09 -0400 | Stephane Pareilleux | feat(ix-code,ix-duck): code topology + H0 persistence over a DuckDB column |
+| 2026-09-08 12:28:25 -0400 | Stephane Pareilleux | fix(ix-petri): declare experimental tier and bump the skill-count oracle |
 | 2026-09-08 16:21:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-08 12:01:45 -0400 | Stephane Pareilleux | Merge pull request #309 from GuitarAlchemist/codex/ix-193-kalman-mcp |
 | 2026-09-08 11:41:49 -0400 | Stephane Pareilleux | Merge pull request #310 from GuitarAlchemist/research/ix-195-tars-v1-music-candidates |
 | 2026-09-08 11:37:42 -0400 | Stephane Pareilleux | Merge pull request #311 from GuitarAlchemist/claude/ix-202-a1-a5-state-space |
 | 2026-09-08 11:33:43 -0400 | Stephane Pareilleux | Merge pull request #312 from GuitarAlchemist/claude/ix-299-io-protocol |
-| 2026-09-08 10:53:36 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into codex/ix-193-kalman-mcp |
-| 2026-09-08 10:53:16 -0400 | Stephane Pareilleux | fix(ix-agent): reject Kalman inputs that panic the filter or silently default |
-| 2026-09-08 10:32:38 -0400 | Stephane Pareilleux | docs(research): correct the IX-side claims flagged in review (#195) |
-| 2026-09-08 10:29:19 -0400 | Stephane Pareilleux | docs(ix-signal): add @ai annotations to state_space claims |
-| 2026-09-08 10:11:00 -0400 | Stephane Pareilleux | feat(ix-io): make the DataSource/DataSink protocol true, and bound HTTP egress |
-| 2026-09-08 10:09:32 -0400 | Stephane Pareilleux | feat(ix-signal): discrete state-space model + observability/controllability rank tests |
-| 2026-09-08 09:49:38 -0400 | Stephane Pareilleux | docs(research): record that the pinned clippy gate was run and passed |
-| 2026-09-08 09:41:23 -0400 | Stephane Pareilleux | docs(research): TARS V1 music/guitar candidate matrix for IX (#195) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-09 00:07 UTC (ix @ 4dbac89).*
+*Auto-generated from git history. Last synced: 2026-09-09 13:09 UTC (ix @ 7c8dcbd).*

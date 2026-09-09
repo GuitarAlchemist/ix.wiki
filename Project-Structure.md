@@ -123,6 +123,7 @@ crates/ix-optick
 crates/ix-optick-invariants
 crates/ix-optick-sae
 crates/ix-optimize
+crates/ix-petri
 crates/ix-pipeline
 crates/ix-probabilistic
 crates/ix-quality-trend

@@ -16,7 +16,7 @@ A Rust workspace of composable ML/math algorithms and AI governance, designed to
 
 For industrial engineering and robotics, IX is an **offline/advisory co-processor**. It can analyze telemetry, run reproducible optimization experiments, rank planner parameters, and orchestrate external engineering tools. It is not a CAD kernel, FEA/CFD solver, collision engine, complete digital twin, hard-real-time controller, safety PLC, consensus service, or authoritative distributed lock. See [ADR-0005](https://github.com/GuitarAlchemist/ix/blob/main/docs/adr/0005-engineering-coprocessor-boundary.md).
 
-78 crates. 93 MCP tools. 80+ Claude Code skills. Pure Rust. No external ML frameworks.
+81 crates. 96 MCP tools. 80+ Claude Code skills. Pure Rust. No external ML frameworks.
 
 ## Quick Start
 
@@ -49,9 +49,9 @@ never downloads a model or calls a paid provider implicitly.
 
 # ix — ML Algorithms + Governance for Claude Code Skills
 
-Rust workspace (78 crates) implementing foundational ML/math algorithms and AI governance as composable crates, exposed via MCP server (`ix-agent`) and CLI (`ix-skill`). Part of the GuitarAlchemist ecosystem (ix + tars + ga + Demerzel).
+Rust workspace (81 crates) implementing foundational ML/math algorithms and AI governance as composable crates, exposed via MCP server (`ix-agent`) and CLI (`ix-skill`). Part of the GuitarAlchemist ecosystem (ix + tars + ga + Demerzel).
 
-**Crate map**: see `README.md` for the full list of 78 crates grouped by domain.
+**Crate map**: see `README.md` for the full list of 81 crates grouped by domain.
 
 ## Build
 
@@ -90,12 +90,12 @@ MSRV: Rust 1.80+ (due to wgpu 28).
 - Governance: all agent actions subject to Demerzel constitution (see `governance/demerzel`).
 - Before adding a new graph primitive, check `docs/guides/graph-theory-in-ix.md` — IX already has 10 graph-theory modules.
 - Do NOT add `petgraph`/`daggy`/`graph-rs` as new dependencies. Use `ix-graph`, `ix-pipeline::dag::Dag<N>`, `ix-search`, or `ix-topo`.
+- Cycles + concurrency + contention (locks, worker pools, "can these two lanes wedge?") are `ix-petri`, not a DAG — `Dag::add_edge` rejects the cycle. Read `docs/guides/petri-nets-in-ix.md` before modelling one.
 
 ## MCP Federation
 
 MCP peers in `.mcp.json`: **ix** (Rust, algorithms + governance), **tars** (F#, grammar + metacognition), **ga** (C#, music theory), **sentrux** (Rust, realtime structural-quality sensor), **hari** (Rust, belief-state substrate — batch tools `hari_query_belief` / `hari_snapshot` / `hari_diff` / `hari_record_observation` / `hari_consensus` plus live Phase-6 multiplexer `hari_session_open` / `hari_session_event` / `hari_session_close`). Capability registry: `governance/demerzel/schemas/capability-registry.json`.
 
 **Realtime vs offline code analysis boundary.** Sentrux owns *realtime* structural quality (live treemap, regression gate, file-watcher feedback for in-progress agent edits). The `ix-code-*` crates own *offline* catalog work (large-corpus AST analysis, code-smell mining, code catalog snapshots that feed governance reports). When in doubt: if it's "what changed in the last 30 seconds," call sentrux; if it's "snapshot the whole codebase for the daily quality trend," use `ix-code-analyze`.
-
 
 [Full CLAUDE.md](https://github.com/GuitarAlchemist/ix/blob/main/CLAUDE.md)
