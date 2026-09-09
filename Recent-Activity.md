@@ -6,8 +6,13 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-08 20:07:08 -0400 | Stephane Pareilleux | Merge pull request #314 from GuitarAlchemist/feat/ix-202-f1-code-topology |
+| 2026-09-08 16:57:48 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix314b |
+| 2026-09-08 20:56:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-08 16:07:59 -0400 | Stephane Pareilleux | Merge pull request #318 from GuitarAlchemist/feat/ix-315-dark-features |
 | 2026-09-08 15:34:36 -0400 | Stephane Pareilleux | feat(doctor): fail when source belongs to no compiled configuration |
+| 2026-09-08 13:12:48 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix314 |
+| 2026-09-08 12:36:09 -0400 | Stephane Pareilleux | feat(ix-code,ix-duck): code topology + H0 persistence over a DuckDB column |
 | 2026-09-08 16:21:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-08 12:01:45 -0400 | Stephane Pareilleux | Merge pull request #309 from GuitarAlchemist/codex/ix-193-kalman-mcp |
 | 2026-09-08 11:41:49 -0400 | Stephane Pareilleux | Merge pull request #310 from GuitarAlchemist/research/ix-195-tars-v1-music-candidates |
@@ -21,11 +26,6 @@
 | 2026-09-08 10:09:32 -0400 | Stephane Pareilleux | feat(ix-signal): discrete state-space model + observability/controllability rank tests |
 | 2026-09-08 09:49:38 -0400 | Stephane Pareilleux | docs(research): record that the pinned clippy gate was run and passed |
 | 2026-09-08 09:41:23 -0400 | Stephane Pareilleux | docs(research): TARS V1 music/guitar candidate matrix for IX (#195) |
-| 2026-09-08 09:27:57 -0400 | Stephane Pareilleux | Merge pull request #307 from GuitarAlchemist/claude/ix-193-loop-metrics |
-| 2026-09-08 09:26:38 -0400 | Stephane Pareilleux | feat(ix-agent): propose a bounded ix_kalman MCP tool over ix-signal (ix#193) |
-| 2026-09-08 09:26:00 -0400 | Stephane Pareilleux | Merge pull request #308 from GuitarAlchemist/feat/ixql-pipeline-compile-duckdb |
-| 2026-09-08 09:22:43 -0400 | Stephane Pareilleux | fix(research): address two P2 findings from Codex review on PR #307 |
-| 2026-09-08 00:47:02 -0400 | Stephane Pareilleux | feat(ixql): compile IXQL programs to a stage DAG, invocable from DuckDB |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-08 20:08 UTC (ix @ 21db1da).*
+*Auto-generated from git history. Last synced: 2026-09-09 00:07 UTC (ix @ 4dbac89).*
