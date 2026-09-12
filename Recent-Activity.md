@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-12 17:51:19 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-12 15:04:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-12 15:03:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-12 14:52:25 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-11 16:11:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-09-08 13:20:50 -0400 | Stephane Pareilleux | docs(ix-petri): correct the tense of the ix#299 citation |
 | 2026-09-08 13:12:48 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix314 |
 | 2026-09-08 12:43:41 -0400 | Stephane Pareilleux | Merge origin/main into feat/ix-302-petri-nets |
-| 2026-09-08 12:36:09 -0400 | Stephane Pareilleux | feat(ix-code,ix-duck): code topology + H0 persistence over a DuckDB column |
-| 2026-09-08 12:28:25 -0400 | Stephane Pareilleux | fix(ix-petri): declare experimental tier and bump the skill-count oracle |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-12 15:04 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-12 17:51 UTC.*
