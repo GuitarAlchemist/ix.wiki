@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-13 17:15:59 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-13 13:06:42 -0400 | Stephane Pareilleux | Merge pull request #325 from GuitarAlchemist/feat/silent-skips-src-unit-tests |
 | 2026-09-13 12:52:18 -0400 | Stephane Pareilleux | feat(doctor): scan unit tests under src/ for silent skips too |
 | 2026-09-13 16:39:09 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-09-12 14:35:05 -0400 | Stephane Pareilleux | feat(doctor): silent-skips check for tests that pass without asserting |
 | 2026-09-12 14:32:51 -0400 | Stephane Pareilleux | feat(ixql): named governance checks as capability steps |
 | 2026-09-12 14:28:59 -0400 | Stephane Pareilleux | feat(ixql): verdict gates behind a capability port |
-| 2026-09-12 17:51:19 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-13 17:15 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-13 17:29 UTC.*
