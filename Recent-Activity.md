@@ -6,8 +6,16 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-13 13:06:42 -0400 | Stephane Pareilleux | Merge pull request #325 from GuitarAlchemist/feat/silent-skips-src-unit-tests |
+| 2026-09-13 12:52:18 -0400 | Stephane Pareilleux | feat(doctor): scan unit tests under src/ for silent skips too |
+| 2026-09-13 16:39:09 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-13 16:20:39 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-09-13 12:02:41 -0400 | Stephane Pareilleux | Merge pull request #319 from GuitarAlchemist/fix/duckdb-sql-golden-in-ci |
+| 2026-09-13 15:56:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-13 15:42:32 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-13 11:04:08 -0400 | Stephane Pareilleux | Merge pull request #323 from GuitarAlchemist/feat/ixql-v-step |
+| 2026-09-13 10:46:55 -0400 | Stephane Pareilleux | chore(doctor): the duckdb goldens are no longer tracked debt |
+| 2026-09-13 10:43:23 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/duckdb-sql-golden-in-ci |
 | 2026-09-13 10:40:30 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ixql-v-step |
 | 2026-09-13 10:38:58 -0400 | Stephane Pareilleux | Merge pull request #322 from GuitarAlchemist/spike/ix-pi |
 | 2026-09-13 10:38:50 -0400 | Stephane Pareilleux | Merge pull request #321 from GuitarAlchemist/feat/ixql-verdict-gates |
@@ -18,14 +26,6 @@
 | 2026-09-12 14:32:51 -0400 | Stephane Pareilleux | feat(ixql): named governance checks as capability steps |
 | 2026-09-12 14:28:59 -0400 | Stephane Pareilleux | feat(ixql): verdict gates behind a capability port |
 | 2026-09-12 17:51:19 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-12 11:17:22 -0400 | Stephane Pareilleux | spike(ix-pi): Pi as an independent second agent, and what it found |
-| 2026-09-12 15:04:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-12 15:03:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-12 14:52:25 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-09-11 16:11:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-10 16:07:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-09 16:16:24 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-09 09:09:21 -0400 | Stephane Pareilleux | Merge pull request #313 from GuitarAlchemist/feat/ix-302-petri-nets |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-13 15:56 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-13 17:15 UTC.*
