@@ -6,6 +6,10 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-14 00:58:48 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-13 23:47:26 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-13 18:57:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-13 18:54:59 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 | 2026-09-13 14:48:53 -0400 | Stephane Pareilleux | Merge pull request #336 from GuitarAlchemist/docs/demerzel-bump-cascade |
 | 2026-09-13 14:45:19 -0400 | Stephane Pareilleux | Merge pull request #332 from GuitarAlchemist/pr/ix-288-ebnf-positions |
 | 2026-09-13 18:39:27 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
@@ -22,10 +26,6 @@
 | 2026-09-13 12:52:18 -0400 | Stephane Pareilleux | feat(doctor): scan unit tests under src/ for silent skips too |
 | 2026-09-13 16:39:09 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-13 16:20:39 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-09-13 12:02:41 -0400 | Stephane Pareilleux | Merge pull request #319 from GuitarAlchemist/fix/duckdb-sql-golden-in-ci |
-| 2026-09-13 15:56:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-13 15:42:32 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-09-13 11:04:08 -0400 | Stephane Pareilleux | Merge pull request #323 from GuitarAlchemist/feat/ixql-v-step |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-13 18:54 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-14 03:19 UTC.*
