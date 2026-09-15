@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-15 03:59:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-14 21:40:08 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-14 09:06:49 -0400 | Stephane Pareilleux | Merge pull request #337 from GuitarAlchemist/fix/mcp-tool-false-answers |
 | 2026-09-14 13:00:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-09-13 14:29:49 -0400 | Stephane Pareilleux | docs(solutions): name the aggregate fixture test as a second fail-fast cause |
 | 2026-09-13 14:28:22 -0400 | Stephane Pareilleux | fix(ix-grammar): leave comment syntax inside quoted terminals alone |
 | 2026-09-13 14:05:02 -0400 | Stephane Pareilleux | fix(ix-grammar): keep EBNF error positions stable across comments |
-| 2026-09-13 14:02:22 -0400 | Stephane Pareilleux | Merge pull request #326 from GuitarAlchemist/fix/dark-features-topology-stale |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-15 03:58 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-15 13:00 UTC.*
