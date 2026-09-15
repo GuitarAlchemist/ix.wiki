@@ -6,6 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-14 21:40:08 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-09-14 09:06:49 -0400 | Stephane Pareilleux | Merge pull request #337 from GuitarAlchemist/fix/mcp-tool-false-answers |
+| 2026-09-14 13:00:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-14 08:52:53 -0400 | Stephane Pareilleux | fix(ix-skill): ix check action reports U when no rule matches |
+| 2026-09-14 00:15:02 -0400 | Stephane Pareilleux | fix(ix-agent): stop ix_cargo_deps and ix_governance_check giving false answers |
 | 2026-09-14 03:26:25 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-14 03:19:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-14 00:58:48 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -21,11 +26,6 @@
 | 2026-09-13 14:28:22 -0400 | Stephane Pareilleux | fix(ix-grammar): leave comment syntax inside quoted terminals alone |
 | 2026-09-13 14:05:02 -0400 | Stephane Pareilleux | fix(ix-grammar): keep EBNF error positions stable across comments |
 | 2026-09-13 14:02:22 -0400 | Stephane Pareilleux | Merge pull request #326 from GuitarAlchemist/fix/dark-features-topology-stale |
-| 2026-09-13 13:36:10 -0400 | Stephane Pareilleux | fix(doctor): drop the stale ix-code/topology dark-features entry |
-| 2026-09-13 17:29:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-13 17:15:59 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-09-13 13:06:42 -0400 | Stephane Pareilleux | Merge pull request #325 from GuitarAlchemist/feat/silent-skips-src-unit-tests |
-| 2026-09-13 12:52:18 -0400 | Stephane Pareilleux | feat(doctor): scan unit tests under src/ for silent skips too |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-14 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-15 03:58 UTC.*
