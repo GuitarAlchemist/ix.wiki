@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-15 21:03:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-15 16:38:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-15 13:00:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-15 03:59:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-14 21:40:08 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-14 09:06:49 -0400 | Stephane Pareilleux | Merge pull request #337 from GuitarAlchemist/fix/mcp-tool-false-answers |
@@ -23,9 +26,6 @@
 | 2026-09-13 18:39:27 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
 | 2026-09-13 14:34:34 -0400 | Stephane Pareilleux | chore(streeling): refresh catalog record for the edited bump-cascade doc |
 | 2026-09-13 14:34:02 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into docs/demerzel-bump-cascade |
-| 2026-09-13 14:29:49 -0400 | Stephane Pareilleux | docs(solutions): name the aggregate fixture test as a second fail-fast cause |
-| 2026-09-13 14:28:22 -0400 | Stephane Pareilleux | fix(ix-grammar): leave comment syntax inside quoted terminals alone |
-| 2026-09-13 14:05:02 -0400 | Stephane Pareilleux | fix(ix-grammar): keep EBNF error positions stable across comments |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-15 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-16 12:16 UTC.*
