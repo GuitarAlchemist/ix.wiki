@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-16 12:16:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-15 21:03:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-15 16:38:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-15 13:00:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-09-13 14:45:19 -0400 | Stephane Pareilleux | Merge pull request #332 from GuitarAlchemist/pr/ix-288-ebnf-positions |
 | 2026-09-13 18:39:27 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
 | 2026-09-13 14:34:34 -0400 | Stephane Pareilleux | chore(streeling): refresh catalog record for the edited bump-cascade doc |
-| 2026-09-13 14:34:02 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into docs/demerzel-bump-cascade |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-16 12:16 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-16 13:01 UTC.*
