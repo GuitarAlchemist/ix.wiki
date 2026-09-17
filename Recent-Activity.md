@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-17 00:23:46 -0400 | Stephane Pareilleux | Merge pull request #347 from GuitarAlchemist/fix/confine-auto-approved-paths |
+| 2026-09-17 00:03:40 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/confine-auto-approved-paths |
 | 2026-09-17 00:03:08 -0400 | Stephane Pareilleux | Merge pull request #345 from GuitarAlchemist/fix/mcp-approval-tier-audit |
+| 2026-09-16 23:33:38 -0400 | Stephane Pareilleux | fix(ix-agent): require session_log to be a file, as the CHANGELOG says |
+| 2026-09-16 23:30:01 -0400 | Stephane Pareilleux | Merge fix/mcp-approval-tier-audit (#345 doctor fix) into fix/confine-auto-approved-paths |
 | 2026-09-16 23:29:04 -0400 | Stephane Pareilleux | fix(ix-agent): fail instead of skip when the confine symlink test cannot link |
+| 2026-09-16 23:23:18 -0400 | Stephane Pareilleux | Merge fix/mcp-approval-tier-audit (with main #349) into fix/confine-auto-approved-paths |
 | 2026-09-16 22:59:57 -0400 | Stephane Pareilleux | Merge origin/main (#349) into fix/mcp-approval-tier-audit |
 | 2026-09-16 22:58:48 -0400 | Stephane Pareilleux | Merge pull request #349 from GuitarAlchemist/fix/flywheel-trace-id |
 | 2026-09-16 21:05:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-16 16:31:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-16 10:22:11 -0400 | Stephane Pareilleux | fix(ix-agent): confine the flywheel export destination on main |
+| 2026-09-16 09:46:13 -0400 | Stephane Pareilleux | fix(ix-agent): harden path confinement root, shapes and trace destinations |
+| 2026-09-16 09:38:36 -0400 | Stephane Pareilleux | Merge branch 'fix/flywheel-trace-id' into fix/confine-auto-approved-paths |
 | 2026-09-16 09:34:28 -0400 | Stephane Pareilleux | test(ix-agent): export the trace_id test beside an installed session log |
+| 2026-09-16 09:24:21 -0400 | Stephane Pareilleux | Merge branch 'fix/flywheel-trace-id' into fix/confine-auto-approved-paths |
 | 2026-09-16 09:23:51 -0400 | Stephane Pareilleux | fix(ix-agent): validate trace_id in ix_session_flywheel_export |
+| 2026-09-16 09:10:00 -0400 | Stephane Pareilleux | fix(ix-agent): confine caller paths in every auto-approved tool |
 | 2026-09-16 13:01:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-16 08:38:20 -0400 | Stephane Pareilleux | fix(ix-agent): confine assumption-tool paths; classify ix_cache as a write |
-| 2026-09-16 08:28:35 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/mcp-approval-tier-audit |
-| 2026-09-16 12:16:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-15 21:03:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-15 15:50:00 -0400 | Stephane Pareilleux | fix(ix-approval): classify six registry tools the MCP gate refused |
-| 2026-09-15 16:38:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-15 13:00:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-15 03:59:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-14 21:40:08 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-09-14 09:06:49 -0400 | Stephane Pareilleux | Merge pull request #337 from GuitarAlchemist/fix/mcp-tool-false-answers |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-17 04:03 UTC (ix @ 9a5e5c0).*
+*Auto-generated from git history. Last synced: 2026-09-17 04:23 UTC (ix @ 38e9b4e).*
