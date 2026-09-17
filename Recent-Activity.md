@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-17 01:05:41 -0400 | Stephane Pareilleux | Merge pull request #338 from GuitarAlchemist/feat/optick-dead-dimension-invariant |
 | 2026-09-17 00:23:46 -0400 | Stephane Pareilleux | Merge pull request #347 from GuitarAlchemist/fix/confine-auto-approved-paths |
 | 2026-09-17 00:03:40 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/confine-auto-approved-paths |
 | 2026-09-17 00:03:08 -0400 | Stephane Pareilleux | Merge pull request #345 from GuitarAlchemist/fix/mcp-approval-tier-audit |
@@ -25,7 +26,6 @@
 | 2026-09-16 09:23:51 -0400 | Stephane Pareilleux | fix(ix-agent): validate trace_id in ix_session_flywheel_export |
 | 2026-09-16 09:10:00 -0400 | Stephane Pareilleux | fix(ix-agent): confine caller paths in every auto-approved tool |
 | 2026-09-16 13:01:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-16 08:38:20 -0400 | Stephane Pareilleux | fix(ix-agent): confine assumption-tool paths; classify ix_cache as a write |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-17 04:23 UTC (ix @ 38e9b4e).*
+*Auto-generated from git history. Last synced: 2026-09-17 05:05 UTC (ix @ 249e208).*
