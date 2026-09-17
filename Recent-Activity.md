@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-17 01:06:04 -0400 | Stephane Pareilleux | Merge pull request #348 from GuitarAlchemist/fix/optick-search-dim-path |
 | 2026-09-17 01:05:56 -0400 | Stephane Pareilleux | Merge pull request #340 from GuitarAlchemist/feat/petri-duckdb-udf |
 | 2026-09-17 01:05:41 -0400 | Stephane Pareilleux | Merge pull request #338 from GuitarAlchemist/feat/optick-dead-dimension-invariant |
 | 2026-09-17 00:23:46 -0400 | Stephane Pareilleux | Merge pull request #347 from GuitarAlchemist/fix/confine-auto-approved-paths |
@@ -25,7 +26,6 @@
 | 2026-09-16 09:34:28 -0400 | Stephane Pareilleux | test(ix-agent): export the trace_id test beside an installed session log |
 | 2026-09-16 09:24:21 -0400 | Stephane Pareilleux | Merge branch 'fix/flywheel-trace-id' into fix/confine-auto-approved-paths |
 | 2026-09-16 09:23:51 -0400 | Stephane Pareilleux | fix(ix-agent): validate trace_id in ix_session_flywheel_export |
-| 2026-09-16 09:10:00 -0400 | Stephane Pareilleux | fix(ix-agent): confine caller paths in every auto-approved tool |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-17 05:06 UTC (ix @ d1570e2).*
+*Auto-generated from git history. Last synced: 2026-09-17 05:06 UTC (ix @ a50a161).*
