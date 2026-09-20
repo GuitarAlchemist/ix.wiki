@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-19 15:40:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-19 14:12:25 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-18 16:08:23 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-18 13:01:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-17 23:37:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-09-16 22:59:57 -0400 | Stephane Pareilleux | Merge origin/main (#349) into fix/mcp-approval-tier-audit |
 | 2026-09-16 22:58:48 -0400 | Stephane Pareilleux | Merge pull request #349 from GuitarAlchemist/fix/flywheel-trace-id |
 | 2026-09-16 21:05:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-16 16:31:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-16 10:22:11 -0400 | Stephane Pareilleux | fix(ix-agent): confine the flywheel export destination on main |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-19 14:12 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-20 13:28 UTC.*
