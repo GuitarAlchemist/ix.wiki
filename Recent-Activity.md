@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-21 21:50:30 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-09-21 13:00:58 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-20 15:45:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-20 13:28:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-19 15:40:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-09-16 23:33:38 -0400 | Stephane Pareilleux | fix(ix-agent): require session_log to be a file, as the CHANGELOG says |
 | 2026-09-16 23:30:01 -0400 | Stephane Pareilleux | Merge fix/mcp-approval-tier-audit (#345 doctor fix) into fix/confine-auto-approved-paths |
 | 2026-09-16 23:29:04 -0400 | Stephane Pareilleux | fix(ix-agent): fail instead of skip when the confine symlink test cannot link |
-| 2026-09-16 23:23:18 -0400 | Stephane Pareilleux | Merge fix/mcp-approval-tier-audit (with main #349) into fix/confine-auto-approved-paths |
-| 2026-09-16 22:59:57 -0400 | Stephane Pareilleux | Merge origin/main (#349) into fix/mcp-approval-tier-audit |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-21 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-22 13:01 UTC.*
