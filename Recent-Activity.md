@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-22 21:04:15 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-22 16:38:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-22 13:01:19 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-21 21:50:30 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-21 13:00:58 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-20 15:45:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-09-17 00:23:46 -0400 | Stephane Pareilleux | Merge pull request #347 from GuitarAlchemist/fix/confine-auto-approved-paths |
 | 2026-09-17 00:03:40 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/confine-auto-approved-paths |
 | 2026-09-17 00:03:08 -0400 | Stephane Pareilleux | Merge pull request #345 from GuitarAlchemist/fix/mcp-approval-tier-audit |
-| 2026-09-16 23:33:38 -0400 | Stephane Pareilleux | fix(ix-agent): require session_log to be a file, as the CHANGELOG says |
-| 2026-09-16 23:30:01 -0400 | Stephane Pareilleux | Merge fix/mcp-approval-tier-audit (#345 doctor fix) into fix/confine-auto-approved-paths |
-| 2026-09-16 23:29:04 -0400 | Stephane Pareilleux | fix(ix-agent): fail instead of skip when the confine symlink test cannot link |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-22 13:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-23 13:00 UTC.*
