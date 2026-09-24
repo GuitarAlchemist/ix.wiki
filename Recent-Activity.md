@@ -6,6 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-24 01:03:19 -0400 | Stephane Pareilleux | Merge pull request #344 from GuitarAlchemist/fix/ml-course-findings |
+| 2026-09-24 01:02:16 -0400 | Stephane Pareilleux | Merge pull request #339 from GuitarAlchemist/feat/autoresearch-hari-sessions |
+| 2026-09-23 21:53:38 -0400 | Stephane Pareilleux | Merge pull request #355 from GuitarAlchemist/feat/jev-robustness |
+| 2026-09-23 21:29:57 -0400 | Stephane Pareilleux | feat(ix-router-spike): Jev Stage 2 results — echo not supported, fr KILL on rounding |
+| 2026-09-23 21:21:14 -0400 | Stephane Pareilleux | feat(ix-router-spike): Jev Stage 2 robustness arms + pre-registration |
 | 2026-09-23 19:29:12 -0400 | Stephane Pareilleux | Merge pull request #354 from GuitarAlchemist/feat/jev-router-shadow |
 | 2026-09-23 21:18:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-23 16:30:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -21,11 +26,6 @@
 | 2026-09-20 15:45:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-20 13:28:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-19 15:40:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-19 14:12:25 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-18 16:08:23 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-18 13:01:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-17 23:37:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-17 16:36:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-23 23:29 UTC (ix @ 440ca7a).*
+*Auto-generated from git history. Last synced: 2026-09-24 05:03 UTC (ix @ 95efa84).*
