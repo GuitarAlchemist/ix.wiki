@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-24 21:20:17 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-24 16:50:40 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-24 13:01:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-24 08:34:24 -0400 | Stephane Pareilleux | Merge pull request #351 from GuitarAlchemist/feat/node-catalog-validate |
 | 2026-09-24 01:21:29 -0400 | Stephane Pareilleux | fix(ix-agent): bind the validate/Dag agreement invariant with an @ai annotation |
 | 2026-09-24 01:07:44 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/node-catalog-validate |
@@ -23,9 +26,6 @@
 | 2026-09-23 13:01:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-23 08:56:16 -0400 | Stephane Pareilleux | feat(ix-router-spike): Jev arm Stage 1 results — COMPETITIVE_WITH_HEAD |
 | 2026-09-22 23:23:27 -0400 | Stephane Pareilleux | feat(ix-router-spike): Jev arm Stage 0 — offline plan/mock/score + pre-registration |
-| 2026-09-22 21:04:15 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-22 16:38:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-22 13:01:19 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-24 13:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-25 13:01 UTC.*
