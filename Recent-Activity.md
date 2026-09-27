@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-26 20:51:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-26 16:06:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-26 15:28:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-25 21:42:02 -0400 | Stephane Pareilleux | Merge pull request #341 from GuitarAlchemist/feat/workflow-liveness-observations |
 | 2026-09-25 21:14:44 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/workflow-liveness-observations |
 | 2026-09-25 21:14:44 -0400 | Stephane Pareilleux | fix(ix-harness-github-actions): clock in observation identity, owner in claim key |
@@ -23,9 +26,6 @@
 | 2026-09-24 01:04:12 -0400 | Stephane Pareilleux | Merge pull request #342 from GuitarAlchemist/fix/ga-nightly-quality-schedule |
 | 2026-09-24 01:03:47 -0400 | Stephane Pareilleux | Merge pull request #343 from GuitarAlchemist/feat/markov-work-history |
 | 2026-09-24 01:03:19 -0400 | Stephane Pareilleux | Merge pull request #344 from GuitarAlchemist/fix/ml-course-findings |
-| 2026-09-24 01:02:16 -0400 | Stephane Pareilleux | Merge pull request #339 from GuitarAlchemist/feat/autoresearch-hari-sessions |
-| 2026-09-23 21:53:38 -0400 | Stephane Pareilleux | Merge pull request #355 from GuitarAlchemist/feat/jev-robustness |
-| 2026-09-23 21:29:57 -0400 | Stephane Pareilleux | feat(ix-router-spike): Jev Stage 2 results — echo not supported, fr KILL on rounding |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-26 15:28 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-27 14:00 UTC.*
