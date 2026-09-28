@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-28 00:34:57 -0400 | Stephane Pareilleux | Merge pull request #352 from GuitarAlchemist/fix/manual-tools-approval-gate |
+| 2026-09-28 03:45:23 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-27 23:34:55 -0400 | Stephane Pareilleux | Merge pull request #360 from GuitarAlchemist/fix/duckdb-empty-probe-last-result |
 | 2026-09-28 03:25:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 03:02:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -16,16 +18,14 @@
 | 2026-09-27 22:00:55 -0400 | Stephane Pareilleux | fix(ix-agent): cap only the returned DuckDB result, not every one before it |
 | 2026-09-27 21:07:40 -0400 | Stephane Pareilleux | fix(ix-agent): count DuckDB rows past max_rows without keeping them |
 | 2026-09-27 23:25:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-27 15:37:50 -0400 | Stephane Pareilleux | fix(ix-agent): report annotation test matches as the caller wrote them |
 | 2026-09-27 15:36:30 -0400 | Stephane Pareilleux | Merge pull request #358 from GuitarAlchemist/fix/duckdb-query-followups |
+| 2026-09-27 15:29:59 -0400 | Stephane Pareilleux | Merge origin/main into fix/manual-tools-approval-gate |
 | 2026-09-27 15:17:36 -0400 | Stephane Pareilleux | fix(ix-agent): refuse a final write, even with RETURNING |
 | 2026-09-27 14:55:32 -0400 | Stephane Pareilleux | fix(ix-agent): accept only the SELECT family, or a write with RETURNING, last |
 | 2026-09-27 14:27:36 -0400 | Stephane Pareilleux | fix(ix-agent): refuse a final EXECUTE instead of resolving its PREPARE |
 | 2026-09-27 18:08:10 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-27 14:02:06 -0400 | Stephane Pareilleux | fix(ix-agent): read dollar-quote tags and line comments as DuckDB does |
-| 2026-09-27 13:26:39 -0400 | Stephane Pareilleux | fix(ix-agent): accept last only statements known to print rows |
-| 2026-09-27 12:43:34 -0400 | Stephane Pareilleux | fix(ix-agent): read the last statement's kind and RETURNING as SQL tokens |
-| 2026-09-27 16:42:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-27 11:57:59 -0400 | Stephane Pareilleux | fix(ix-agent): ix_duckdb_query returns integers as numbers; follow up ix#357's open P2s |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-28 03:45 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-28 13:00 UTC.*
