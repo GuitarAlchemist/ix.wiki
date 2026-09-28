@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-28 03:02:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-27 22:15:34 -0400 | Stephane Pareilleux | Merge pull request #359 from GuitarAlchemist/fix/duckdb-query-count-past-max-rows |
 | 2026-09-28 02:15:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 02:14:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-09-27 10:57:50 -0400 | Stephane Pareilleux | Merge pull request #357 from GuitarAlchemist/feat/duckdb-query-tool |
 | 2026-09-27 10:36:38 -0400 | Stephane Pareilleux | fix(ix-agent): return DuckDB numbers exactly or refuse them; check empty-result names |
 | 2026-09-27 14:00:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-27 02:26:28 -0400 | Stephane Pareilleux | fix(ix-agent): never read a data row as column names; document ix_duckdb_query in FR |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-28 03:02 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-28 03:25 UTC.*
