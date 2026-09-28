@@ -6,7 +6,10 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-27 23:34:55 -0400 | Stephane Pareilleux | Merge pull request #360 from GuitarAlchemist/fix/duckdb-empty-probe-last-result |
+| 2026-09-28 03:25:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 03:02:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-27 22:24:37 -0400 | Stephane Pareilleux | fix(ix-agent): read only the last row when probing an empty result's names |
 | 2026-09-27 22:15:34 -0400 | Stephane Pareilleux | Merge pull request #359 from GuitarAlchemist/fix/duckdb-query-count-past-max-rows |
 | 2026-09-28 02:15:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 02:14:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-09-27 12:43:34 -0400 | Stephane Pareilleux | fix(ix-agent): read the last statement's kind and RETURNING as SQL tokens |
 | 2026-09-27 16:42:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-27 11:57:59 -0400 | Stephane Pareilleux | fix(ix-agent): ix_duckdb_query returns integers as numbers; follow up ix#357's open P2s |
-| 2026-09-27 10:57:50 -0400 | Stephane Pareilleux | Merge pull request #357 from GuitarAlchemist/feat/duckdb-query-tool |
-| 2026-09-27 10:36:38 -0400 | Stephane Pareilleux | fix(ix-agent): return DuckDB numbers exactly or refuse them; check empty-result names |
-| 2026-09-27 14:00:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-28 03:25 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-28 03:45 UTC.*
