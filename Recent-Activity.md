@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-27 23:25:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-27 15:36:30 -0400 | Stephane Pareilleux | Merge pull request #358 from GuitarAlchemist/fix/duckdb-query-followups |
 | 2026-09-27 15:17:36 -0400 | Stephane Pareilleux | fix(ix-agent): refuse a final write, even with RETURNING |
 | 2026-09-27 14:55:32 -0400 | Stephane Pareilleux | fix(ix-agent): accept only the SELECT family, or a write with RETURNING, last |
@@ -25,7 +26,6 @@
 | 2026-09-26 22:52:49 -0400 | Stephane Pareilleux | ci: run ix_duckdb_query's tests in the duckdb-sql job |
 | 2026-09-26 22:25:20 -0400 | Stephane Pareilleux | test(ix-skill): count ix_duckdb_query in the registry skill total (68 -> 69) |
 | 2026-09-26 22:11:52 -0400 | Stephane Pareilleux | feat(ix-agent): ix_duckdb_query, DuckDB SQL over caller-supplied rows |
-| 2026-09-26 20:51:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-27 23:25 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-28 02:13 UTC.*
