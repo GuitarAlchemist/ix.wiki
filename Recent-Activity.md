@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-29 22:03:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-29 13:00:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 23:04:48 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 15:48:20 -0400 | Stephane Pareilleux | Merge pull request #361 from GuitarAlchemist/fix/parity-loop-detector-race |
 | 2026-09-28 13:00:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-09-27 23:25:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-27 15:37:50 -0400 | Stephane Pareilleux | fix(ix-agent): report annotation test matches as the caller wrote them |
 | 2026-09-27 15:36:30 -0400 | Stephane Pareilleux | Merge pull request #358 from GuitarAlchemist/fix/duckdb-query-followups |
-| 2026-09-27 15:29:59 -0400 | Stephane Pareilleux | Merge origin/main into fix/manual-tools-approval-gate |
-| 2026-09-27 15:17:36 -0400 | Stephane Pareilleux | fix(ix-agent): refuse a final write, even with RETURNING |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-29 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-30 15:00 UTC.*
