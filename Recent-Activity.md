@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-02 20:08:21 +0000 | demerzel-bot | chore: update Demerzel submodule (5 commits) |
+| 2026-10-02 20:07:37 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 | 2026-10-02 20:07:16 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-02 20:06:58 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 | 2026-10-02 20:06:37 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
@@ -24,8 +26,6 @@
 | 2026-10-01 22:30:15 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-01 12:55:07 -0400 | Stephane Pareilleux | fix(router-spike): default the full arm's live stop to its registered $0.08 |
 | 2026-10-01 12:46:08 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/362-aco |
-| 2026-10-01 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-01 08:40:03 -0400 | Stephane Pareilleux | feat(router-spike): score Jev stage 3 over the full GA skill universe |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-02 20:07 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-02 20:08 UTC.*
