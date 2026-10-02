@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-02 20:28:56 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 | 2026-10-02 20:28:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-02 20:08:21 +0000 | demerzel-bot | chore: update Demerzel submodule (5 commits) |
 | 2026-10-02 20:07:37 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
@@ -25,7 +26,6 @@
 | 2026-10-01 21:46:23 -0400 | Stephane Pareilleux | Merge pull request #363 from GuitarAlchemist/feat/jev-stage3-full-universe |
 | 2026-10-01 18:37:30 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/jev-stage3-full-universe |
 | 2026-10-01 22:30:15 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-10-01 12:55:07 -0400 | Stephane Pareilleux | fix(router-spike): default the full arm's live stop to its registered $0.08 |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-02 20:28 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-02 21:15 UTC.*
