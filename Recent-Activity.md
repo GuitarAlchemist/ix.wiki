@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-02 20:07:16 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-02 20:06:58 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 | 2026-10-02 20:06:37 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-02 20:05:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-10-01 12:46:08 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/362-aco |
 | 2026-10-01 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-01 08:40:03 -0400 | Stephane Pareilleux | feat(router-spike): score Jev stage 3 over the full GA skill universe |
-| 2026-10-01 01:07:15 -0400 | Stephane Pareilleux | feat(router-spike): pre-register Jev stage 3 over the full GA skill universe |
 
 ---
 *Auto-generated from git history. Last synced: 2026-10-02 20:07 UTC.*
