@@ -6,11 +6,18 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-06 17:47:36 -0400 | Stephane Pareilleux | Merge pull request #370 from GuitarAlchemist/feat/ix-origami-mcp |
+| 2026-10-06 09:08:15 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-origami-mcp |
 | 2026-10-06 09:07:05 -0400 | Stephane Pareilleux | Merge pull request #369 from GuitarAlchemist/feat/ix-origami |
 | 2026-10-06 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-06 08:48:06 -0400 | Stephane Pareilleux | Merge branch 'feat/ix-origami' into feat/ix-origami-mcp |
 | 2026-10-06 08:48:04 -0400 | Stephane Pareilleux | fix(ix-origami): use slice::fill in the collapsed-frame test |
+| 2026-10-06 08:43:53 -0400 | Stephane Pareilleux | Merge branch 'feat/ix-origami' into feat/ix-origami-mcp |
+| 2026-10-06 08:43:53 -0400 | Stephane Pareilleux | fix(ix-agent): ix_origami_check refuses a fold over ix-origami's Limits |
 | 2026-10-06 08:42:58 -0400 | Stephane Pareilleux | fix(ix-origami): rescale by powers of two so the verdict does not depend on size |
+| 2026-10-06 00:47:03 -0400 | Stephane Pareilleux | Merge branch 'feat/ix-origami' into feat/ix-origami-mcp |
 | 2026-10-06 00:46:24 -0400 | Stephane Pareilleux | fix(ix-origami): bound the work of one check, and fail a degenerate isometry |
+| 2026-10-05 22:54:42 -0400 | Stephane Pareilleux | feat(ix-agent): ix_origami_check MCP tool over ix-origami |
 | 2026-10-05 22:15:33 -0400 | Stephane Pareilleux | Merge origin/main into feat/ix-origami |
 | 2026-10-05 23:54:07 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-05 19:38:38 -0400 | Stephane Pareilleux | feat(ix-origami): checks of a flat folded state read from a FOLD file |
@@ -19,13 +26,6 @@
 | 2026-10-04 21:05:10 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-04 15:24:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-04 15:18:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-04 03:37:45 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-03 20:20:26 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-03 17:54:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-03 16:54:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-03 15:59:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-03 14:56:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-03 14:54:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-06 13:07 UTC (ix @ bfca8b0).*
+*Auto-generated from git history. Last synced: 2026-10-06 21:47 UTC (ix @ aeee542).*
