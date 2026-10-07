@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-07 00:41:28 -0400 | Stephane Pareilleux | Merge pull request #372 from GuitarAlchemist/feat/ix-origami-thickness |
+| 2026-10-07 00:22:38 -0400 | Stephane Pareilleux | fix(ix-origami): refuse a thickness whose heights overflow |
+| 2026-10-06 23:59:27 -0400 | Stephane Pareilleux | feat(ix-origami): report the stack a material thickness implies (ADR-0007) |
 | 2026-10-06 21:30:43 -0400 | Stephane Pareilleux | Merge pull request #371 from GuitarAlchemist/fix/ix-origami-review-followups |
 | 2026-10-06 20:18:07 -0400 | Stephane Pareilleux | fix(ix-origami): close the false "ok" paths deferred from the #369 review |
 | 2026-10-06 22:31:32 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
@@ -23,9 +26,6 @@
 | 2026-10-05 22:54:42 -0400 | Stephane Pareilleux | feat(ix-agent): ix_origami_check MCP tool over ix-origami |
 | 2026-10-05 22:15:33 -0400 | Stephane Pareilleux | Merge origin/main into feat/ix-origami |
 | 2026-10-05 23:54:07 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-10-05 19:38:38 -0400 | Stephane Pareilleux | feat(ix-origami): checks of a flat folded state read from a FOLD file |
-| 2026-10-05 13:02:26 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-04 23:22:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-07 01:30 UTC (ix @ 5b66a69).*
+*Auto-generated from git history. Last synced: 2026-10-07 04:41 UTC (ix @ 26839de).*
