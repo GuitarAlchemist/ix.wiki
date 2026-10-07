@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-06 21:30:43 -0400 | Stephane Pareilleux | Merge pull request #371 from GuitarAlchemist/fix/ix-origami-review-followups |
+| 2026-10-06 20:18:07 -0400 | Stephane Pareilleux | fix(ix-origami): close the false "ok" paths deferred from the #369 review |
+| 2026-10-06 22:31:32 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-06 17:47:36 -0400 | Stephane Pareilleux | Merge pull request #370 from GuitarAlchemist/feat/ix-origami-mcp |
 | 2026-10-06 09:08:15 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-origami-mcp |
 | 2026-10-06 09:07:05 -0400 | Stephane Pareilleux | Merge pull request #369 from GuitarAlchemist/feat/ix-origami |
@@ -23,9 +26,6 @@
 | 2026-10-05 19:38:38 -0400 | Stephane Pareilleux | feat(ix-origami): checks of a flat folded state read from a FOLD file |
 | 2026-10-05 13:02:26 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-04 23:22:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-04 21:05:10 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-04 15:24:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-04 15:18:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-06 21:47 UTC (ix @ aeee542).*
+*Auto-generated from git history. Last synced: 2026-10-07 01:30 UTC (ix @ 5b66a69).*
