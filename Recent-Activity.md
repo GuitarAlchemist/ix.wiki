@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-08 00:09:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-07 22:02:12 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 | 2026-10-07 17:46:14 -0400 | Stephane Pareilleux | Merge pull request #373 from GuitarAlchemist/fix/ix-origami-joint-crossing |
 | 2026-10-07 09:58:20 -0400 | Stephane Pareilleux | fix(ix-origami): bind the flat-joint invariant with an @ai annotation |
@@ -25,7 +26,6 @@
 | 2026-10-06 08:48:04 -0400 | Stephane Pareilleux | fix(ix-origami): use slice::fill in the collapsed-frame test |
 | 2026-10-06 08:43:53 -0400 | Stephane Pareilleux | Merge branch 'feat/ix-origami' into feat/ix-origami-mcp |
 | 2026-10-06 08:43:53 -0400 | Stephane Pareilleux | fix(ix-agent): ix_origami_check refuses a fold over ix-origami's Limits |
-| 2026-10-06 08:42:58 -0400 | Stephane Pareilleux | fix(ix-origami): rescale by powers of two so the verdict does not depend on size |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-08 00:09 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-08 13:00 UTC.*
