@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-09 22:27:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-09 14:19:12 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-08 23:07:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-08 13:00:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-08 00:09:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-10-06 09:08:15 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-origami-mcp |
 | 2026-10-06 09:07:05 -0400 | Stephane Pareilleux | Merge pull request #369 from GuitarAlchemist/feat/ix-origami |
 | 2026-10-06 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-06 08:48:06 -0400 | Stephane Pareilleux | Merge branch 'feat/ix-origami' into feat/ix-origami-mcp |
-| 2026-10-06 08:48:04 -0400 | Stephane Pareilleux | fix(ix-origami): use slice::fill in the collapsed-frame test |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-09 14:19 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-10 14:25 UTC.*
