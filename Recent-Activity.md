@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-13 00:23:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-12 20:33:35 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-11 21:41:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-11 16:01:47 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-10 22:52:03 -0400 | Stephane Pareilleux | ci: compile and test dark features (claude-cli, resp-server, reservoir, maintain-gate, code-semantic) (#346) |
@@ -24,8 +26,6 @@
 | 2026-10-07 13:03:35 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-07 00:41:28 -0400 | Stephane Pareilleux | Merge pull request #372 from GuitarAlchemist/feat/ix-origami-thickness |
 | 2026-10-07 00:22:38 -0400 | Stephane Pareilleux | fix(ix-origami): refuse a thickness whose heights overflow |
-| 2026-10-06 23:59:27 -0400 | Stephane Pareilleux | feat(ix-origami): report the stack a material thickness implies (ADR-0007) |
-| 2026-10-06 21:30:43 -0400 | Stephane Pareilleux | Merge pull request #371 from GuitarAlchemist/fix/ix-origami-review-followups |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-12 20:33 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-13 13:00 UTC.*
