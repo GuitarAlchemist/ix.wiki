@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-13 20:49:25 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-13 13:00:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-13 00:23:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-12 20:33:35 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-10-07 09:58:20 -0400 | Stephane Pareilleux | fix(ix-origami): bind the flat-joint invariant with an @ai annotation |
 | 2026-10-07 09:23:24 -0400 | Stephane Pareilleux | fix(ix-origami): check a face that a flat joint's line runs through |
 | 2026-10-07 13:03:35 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-07 00:41:28 -0400 | Stephane Pareilleux | Merge pull request #372 from GuitarAlchemist/feat/ix-origami-thickness |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-13 20:49 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-13 21:56 UTC.*
