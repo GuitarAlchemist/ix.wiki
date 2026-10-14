@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-13 22:01:40 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-13 21:56:23 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-13 20:49:25 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-13 13:00:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-10-07 22:02:12 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 | 2026-10-07 17:46:14 -0400 | Stephane Pareilleux | Merge pull request #373 from GuitarAlchemist/fix/ix-origami-joint-crossing |
 | 2026-10-07 09:58:20 -0400 | Stephane Pareilleux | fix(ix-origami): bind the flat-joint invariant with an @ai annotation |
-| 2026-10-07 09:23:24 -0400 | Stephane Pareilleux | fix(ix-origami): check a face that a flat joint's line runs through |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-13 22:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-14 03:34 UTC.*
