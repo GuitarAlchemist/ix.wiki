@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-15 16:39:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-15 13:00:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-15 01:19:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-14 16:52:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-14 13:00:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-10-10 22:52:03 -0400 | Stephane Pareilleux | ci: compile and test dark features (claude-cli, resp-server, reservoir, maintain-gate, code-semantic) (#346) |
 | 2026-10-10 19:42:55 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-10 14:10:16 -0400 | Stephane Pareilleux | chore(skills): take the vendored skills from versioned plugins (#376) |
-| 2026-10-10 14:25:58 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-09 22:27:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-15 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-16 13:00 UTC.*
