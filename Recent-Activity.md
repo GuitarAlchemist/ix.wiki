@@ -6,9 +6,13 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-17 01:42:44 -0400 | Stephane Pareilleux | Merge pull request #384 from GuitarAlchemist/feat/ix-voice |
+| 2026-10-17 00:31:32 -0400 | Stephane Pareilleux | Merge origin/main into feat/ix-voice |
 | 2026-10-17 00:19:58 -0400 | Stephane Pareilleux | Merge pull request #382 from GuitarAlchemist/feat/origami-grammar |
 | 2026-10-17 00:14:11 -0400 | Stephane Pareilleux | Merge pull request #381 from GuitarAlchemist/fix/ci-zip-yanked |
 | 2026-10-16 21:41:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-16 14:21:08 -0400 | Stephane Pareilleux | feat(ix-voice): read the stopped flag of a waited say |
+| 2026-10-16 14:09:14 -0400 | Stephane Pareilleux | feat(ix-voice): client and CLI of the local voice service |
 | 2026-10-16 13:50:28 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/origami-grammar |
 | 2026-10-16 13:50:08 -0400 | Stephane Pareilleux | feat(ix-origami): .origami folding sequences, replayed and checked |
 | 2026-10-16 16:22:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -22,10 +26,6 @@
 | 2026-10-14 16:52:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-14 13:00:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-14 12:59:17 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-14 06:40:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-14 03:58:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-14 03:34:48 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-13 22:01:40 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-17 04:20 UTC (ix @ 61283ba).*
+*Auto-generated from git history. Last synced: 2026-10-17 05:42 UTC (ix @ 008f07c).*

@@ -150,6 +150,7 @@ crates/ix-topo
 crates/ix-types
 crates/ix-unsupervised
 crates/ix-value
+crates/ix-voice
 crates/ix-voicings
 crates/memristive-markov
 ```
