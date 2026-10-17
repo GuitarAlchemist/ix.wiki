@@ -6,8 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-17 00:19:58 -0400 | Stephane Pareilleux | Merge pull request #382 from GuitarAlchemist/feat/origami-grammar |
 | 2026-10-17 00:14:11 -0400 | Stephane Pareilleux | Merge pull request #381 from GuitarAlchemist/fix/ci-zip-yanked |
 | 2026-10-16 21:41:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-16 13:50:28 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/origami-grammar |
+| 2026-10-16 13:50:08 -0400 | Stephane Pareilleux | feat(ix-origami): .origami folding sequences, replayed and checked |
 | 2026-10-16 16:22:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-16 09:44:26 -0400 | Stephane Pareilleux | fix(ci): pin the zip patch to the v6.0.0 commit, not the tag |
 | 2026-10-16 09:17:21 -0400 | Stephane Pareilleux | fix(ci): resolve zip from its v6.0.0 tag while crates.io has it yanked |
@@ -23,9 +26,6 @@
 | 2026-10-14 03:58:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-14 03:34:48 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-13 22:01:40 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-13 21:56:23 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-10-13 17:09:13 -0400 | Stephane Pareilleux | docs(adr): record IXQL's shipped executor in ADR-0001/0004 and the glossary |
-| 2026-10-13 20:49:25 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-17 04:14 UTC (ix @ c1bd73c).*
+*Auto-generated from git history. Last synced: 2026-10-17 04:20 UTC (ix @ 61283ba).*
