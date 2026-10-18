@@ -6,7 +6,13 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-17 22:21:35 -0400 | Stephane Pareilleux | Merge pull request #385 from GuitarAlchemist/fix/duckdb-zip-yank |
+| 2026-10-17 22:14:45 -0400 | Stephane Pareilleux | Merge pull request #380 from GuitarAlchemist/chore/settings-permissions-allow |
 | 2026-10-17 22:14:42 -0400 | Stephane Pareilleux | Merge pull request #387 from GuitarAlchemist/docs/msrv-audit |
+| 2026-10-17 21:42:07 -0400 | Stephane Pareilleux | fix(ix-duck): drop the unused unsafe around IxCosine::invoke in a test |
+| 2026-10-17 21:39:50 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into chore/settings-permissions-allow |
+| 2026-10-17 21:39:50 -0400 | Stephane Pareilleux | fix(claude): narrow git fetch and nvidia-smi allow rules to exact forms |
+| 2026-10-17 21:37:24 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/duckdb-zip-yank |
 | 2026-10-17 20:21:26 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-17 11:45:35 -0400 | Stephane Pareilleux | docs(plans): measure the MSRV each member's dependency closure declares |
 | 2026-10-17 15:28:28 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -16,16 +22,10 @@
 | 2026-10-17 00:19:58 -0400 | Stephane Pareilleux | Merge pull request #382 from GuitarAlchemist/feat/origami-grammar |
 | 2026-10-17 00:14:11 -0400 | Stephane Pareilleux | Merge pull request #381 from GuitarAlchemist/fix/ci-zip-yanked |
 | 2026-10-16 21:41:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-16 15:58:07 -0400 | Stephane Pareilleux | chore(assumptions): re-anchor the 52 ix-duck claims around `fn invoke` |
+| 2026-10-16 15:42:26 -0400 | Stephane Pareilleux | fix(ix-duck): pin duckdb-rs 1.10506.1, whose build needs zip ^9 |
 | 2026-10-16 14:21:08 -0400 | Stephane Pareilleux | feat(ix-voice): read the stopped flag of a waited say |
 | 2026-10-16 14:09:14 -0400 | Stephane Pareilleux | feat(ix-voice): client and CLI of the local voice service |
-| 2026-10-16 13:50:28 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/origami-grammar |
-| 2026-10-16 13:50:08 -0400 | Stephane Pareilleux | feat(ix-origami): .origami folding sequences, replayed and checked |
-| 2026-10-16 16:22:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-16 09:44:26 -0400 | Stephane Pareilleux | fix(ci): pin the zip patch to the v6.0.0 commit, not the tag |
-| 2026-10-16 09:17:21 -0400 | Stephane Pareilleux | fix(ci): resolve zip from its v6.0.0 tag while crates.io has it yanked |
-| 2026-10-16 09:05:49 -0400 | Stephane Pareilleux | Merge pull request #379 from GuitarAlchemist/docs/adr-ixql-duckdb-runtime-status |
-| 2026-10-16 13:01:10 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-15 16:39:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-18 02:14 UTC (ix @ 70aca2e).*
+*Auto-generated from git history. Last synced: 2026-10-18 02:21 UTC (ix @ e16965e).*
