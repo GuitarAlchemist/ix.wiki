@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-18 20:21:52 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-18 16:06:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-18 15:38:17 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-17 22:21:35 -0400 | Stephane Pareilleux | Merge pull request #385 from GuitarAlchemist/fix/duckdb-zip-yank |
 | 2026-10-17 22:14:45 -0400 | Stephane Pareilleux | Merge pull request #380 from GuitarAlchemist/chore/settings-permissions-allow |
@@ -24,8 +26,6 @@
 | 2026-10-17 00:14:11 -0400 | Stephane Pareilleux | Merge pull request #381 from GuitarAlchemist/fix/ci-zip-yanked |
 | 2026-10-16 21:41:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-16 15:58:07 -0400 | Stephane Pareilleux | chore(assumptions): re-anchor the 52 ix-duck claims around `fn invoke` |
-| 2026-10-16 15:42:26 -0400 | Stephane Pareilleux | fix(ix-duck): pin duckdb-rs 1.10506.1, whose build needs zip ^9 |
-| 2026-10-16 14:21:08 -0400 | Stephane Pareilleux | feat(ix-voice): read the stopped flag of a waited say |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-18 16:06 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-19 13:00 UTC.*
