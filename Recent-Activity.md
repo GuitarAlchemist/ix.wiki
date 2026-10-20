@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-20 16:36:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-20 13:00:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-20 04:34:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 01:11:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-19 22:09:16 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-19 13:00:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-10-17 11:45:35 -0400 | Stephane Pareilleux | docs(plans): measure the MSRV each member's dependency closure declares |
 | 2026-10-17 15:28:28 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-17 15:16:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-17 01:42:44 -0400 | Stephane Pareilleux | Merge pull request #384 from GuitarAlchemist/feat/ix-voice |
-| 2026-10-17 00:31:32 -0400 | Stephane Pareilleux | Merge origin/main into feat/ix-voice |
-| 2026-10-17 00:19:58 -0400 | Stephane Pareilleux | Merge pull request #382 from GuitarAlchemist/feat/origami-grammar |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-20 04:34 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-20 19:56 UTC.*
