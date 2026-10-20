@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-20 19:56:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 16:36:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 13:00:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 04:34:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-10-17 20:21:26 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-17 11:45:35 -0400 | Stephane Pareilleux | docs(plans): measure the MSRV each member's dependency closure declares |
 | 2026-10-17 15:28:28 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-17 15:16:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-20 19:56 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-20 23:21 UTC.*
