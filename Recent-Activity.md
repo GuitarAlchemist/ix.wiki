@@ -6,6 +6,10 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-21 16:54:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-21 13:00:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-21 00:55:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-20 23:22:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 19:56:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 16:36:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 13:00:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -22,10 +26,6 @@
 | 2026-10-17 21:42:07 -0400 | Stephane Pareilleux | fix(ix-duck): drop the unused unsafe around IxCosine::invoke in a test |
 | 2026-10-17 21:39:50 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into chore/settings-permissions-allow |
 | 2026-10-17 21:39:50 -0400 | Stephane Pareilleux | fix(claude): narrow git fetch and nvidia-smi allow rules to exact forms |
-| 2026-10-17 21:37:24 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/duckdb-zip-yank |
-| 2026-10-17 20:21:26 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-17 11:45:35 -0400 | Stephane Pareilleux | docs(plans): measure the MSRV each member's dependency closure declares |
-| 2026-10-17 15:28:28 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-20 23:21 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-21 20:52 UTC.*
