@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-21 20:52:40 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-21 16:54:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-21 13:00:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-21 00:55:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-10-17 22:14:42 -0400 | Stephane Pareilleux | Merge pull request #387 from GuitarAlchemist/docs/msrv-audit |
 | 2026-10-17 21:42:07 -0400 | Stephane Pareilleux | fix(ix-duck): drop the unused unsafe around IxCosine::invoke in a test |
 | 2026-10-17 21:39:50 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into chore/settings-permissions-allow |
-| 2026-10-17 21:39:50 -0400 | Stephane Pareilleux | fix(claude): narrow git fetch and nvidia-smi allow rules to exact forms |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-21 20:52 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-22 13:00 UTC.*
