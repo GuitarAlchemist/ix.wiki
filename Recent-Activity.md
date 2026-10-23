@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-23 16:46:21 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-23 13:00:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-23 01:03:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-22 20:53:00 -0400 | Stephane Pareilleux | Merge pull request #429 from GuitarAlchemist/fix/risk-report-changeset-binding |
 | 2026-10-22 19:53:03 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/risk-report-changeset-binding |
@@ -24,8 +26,6 @@
 | 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | fix(ix-loop): reset the say and gh allowances on each root run |
 | 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | Merge #393 (exp/ix-stream-tracer) |
 | 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | Merge #368 (feat/comfyui-pack-release) |
-| 2026-10-22 17:02:03 -0400 | Stephane Pareilleux | Merge #367 (feat/ix-knot-diagram) |
-| 2026-10-22 17:02:03 -0400 | Stephane Pareilleux | Merge #366 (feat/ix-knot-braid) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-23 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-23 21:46 UTC.*
