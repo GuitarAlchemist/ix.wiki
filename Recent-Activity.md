@@ -6,9 +6,15 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-22 20:53:00 -0400 | Stephane Pareilleux | Merge pull request #429 from GuitarAlchemist/fix/risk-report-changeset-binding |
+| 2026-10-22 19:53:03 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/risk-report-changeset-binding |
+| 2026-10-22 19:53:02 -0400 | Stephane Pareilleux | fix(agent-blackbox): enforce on the PR as it is now, and soften only a draft's failing verdict |
 | 2026-10-22 19:35:47 -0400 | Stephane Pareilleux | Merge pull request #428 from GuitarAlchemist/integration/land-train-2026-10-22 |
+| 2026-10-22 19:11:30 -0400 | Stephane Pareilleux | fix(agent-blackbox): warn on a draft's failing verdict, enforce it once ready |
 | 2026-10-22 18:13:10 -0400 | Stephane Pareilleux | fix(ci): run CI for the files ix doctor reads; ixctl releases fail on a failed test, as drafts |
+| 2026-10-22 18:09:26 -0400 | Stephane Pareilleux | fix(agent-blackbox): bind the report before it is commented, keep the evidence on failure |
 | 2026-10-22 17:31:20 -0400 | Stephane Pareilleux | docs(solutions): what rehearsing the twelve-PR merge order found |
+| 2026-10-22 17:14:41 -0400 | Stephane Pareilleux | fix(agent-blackbox): hold the risk report to the PR's changeset before enforcing it |
 | 2026-10-22 17:02:05 -0400 | Stephane Pareilleux | fix(ix-ctl): name the state file with a placeholder home in the doc example |
 | 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | Merge #427 (exp/ixctl-delta-kind) |
 | 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | Merge #423 (exp/ixctl-federated-probes) |
@@ -20,12 +26,6 @@
 | 2026-10-22 17:02:03 -0400 | Stephane Pareilleux | Merge #367 (feat/ix-knot-diagram) |
 | 2026-10-22 17:02:03 -0400 | Stephane Pareilleux | Merge #366 (feat/ix-knot-braid) |
 | 2026-10-22 17:02:03 -0400 | Stephane Pareilleux | Merge #383 (feat/ix-loop) |
-| 2026-10-22 17:02:03 -0400 | Stephane Pareilleux | Merge #424 (chore/self-improvement-reflexes) |
-| 2026-10-22 17:02:03 -0400 | Stephane Pareilleux | Merge #426 (chore/retro-env-fixes) |
-| 2026-10-22 17:02:03 -0400 | Stephane Pareilleux | Merge #425 (fix/portability-paths) |
-| 2026-10-22 16:32:27 -0400 | Stephane Pareilleux | feat(ixctl): delta@1 probe kind tails the voice robot Delta's JSONL journal |
-| 2026-10-22 15:41:22 -0400 | Stephane Pareilleux | chore: run `ix doctor` in CI, list the sites of a doctor check, slim CLAUDE.md |
-| 2026-10-22 14:58:57 -0400 | Stephane Pareilleux | fix(doctor): prose after a shared account is prose, any `//+` after `X:` is a URL |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-22 23:36 UTC (ix @ a8ea705).*
+*Auto-generated from git history. Last synced: 2026-10-23 00:53 UTC (ix @ 489a105).*
