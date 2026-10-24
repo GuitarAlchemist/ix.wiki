@@ -6,8 +6,13 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-23 19:15:59 -0400 | Stephane Pareilleux | Merge pull request #442 from GuitarAlchemist/fix/ix-ctl-wait-exit-refresh |
+| 2026-10-23 18:37:45 -0400 | Stephane Pareilleux | Merge pull request #441 from GuitarAlchemist/docs/ixctl-readme-sse-gaps-line-fields |
+| 2026-10-23 17:50:23 -0400 | Stephane Pareilleux | fix(ix-ctl): follow the state file in a run's exit wait across a restart |
+| 2026-10-23 21:46:59 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-23 16:46:21 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-23 13:00:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-23 08:23:36 -0400 | Stephane Pareilleux | docs(ixctl): say what each SSE gap does and which line fields a service keeps |
 | 2026-10-23 01:03:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-22 20:53:00 -0400 | Stephane Pareilleux | Merge pull request #429 from GuitarAlchemist/fix/risk-report-changeset-binding |
 | 2026-10-22 19:53:03 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into fix/risk-report-changeset-binding |
@@ -21,11 +26,6 @@
 | 2026-10-22 17:02:05 -0400 | Stephane Pareilleux | fix(ix-ctl): name the state file with a placeholder home in the doc example |
 | 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | Merge #427 (exp/ixctl-delta-kind) |
 | 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | Merge #423 (exp/ixctl-federated-probes) |
-| 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | Merge #422 (exp/ixctl-budgets) |
-| 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | Merge #394 (exp/ixctl) |
-| 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | fix(ix-loop): reset the say and gh allowances on each root run |
-| 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | Merge #393 (exp/ix-stream-tracer) |
-| 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | Merge #368 (feat/comfyui-pack-release) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-23 21:46 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-24 14:31 UTC.*
