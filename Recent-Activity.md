@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-25 14:51:57 -0400 | Stephane Pareilleux | Merge pull request #389 from GuitarAlchemist/exp/ix-recover |
+| 2026-10-25 13:09:21 -0400 | Stephane Pareilleux | Merge origin/main into exp/ix-recover |
 | 2026-10-25 12:56:06 -0400 | Stephane Pareilleux | Merge pull request #465 from GuitarAlchemist/integration/land-run1-2026-10-25 |
 | 2026-10-25 12:11:18 -0400 | Stephane Pareilleux | Merge #464 (docs/maturity-and-plan-generation) |
 | 2026-10-25 12:10:49 -0400 | Stephane Pareilleux | Merge #457 (docs/checklist-contract-version) |
@@ -22,10 +24,8 @@
 | 2026-10-25 11:34:47 -0400 | Stephane Pareilleux | feat(ixctl): status announces contract run/1 (N1) |
 | 2026-10-25 11:27:34 -0400 | Stephane Pareilleux | docs(ixctl): sign the three doors (ADR-0014) |
 | 2026-10-25 14:12:25 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-24 14:08:32 -0400 | Stephane Pareilleux | Merge origin/main into exp/ix-recover |
 | 2026-10-24 13:31:14 -0400 | Stephane Pareilleux | docs(ixctl): three wait and stream behaviours the #454 consumers misread |
-| 2026-10-24 15:39:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-24 11:05:04 -0400 | Stephane Pareilleux | docs(ixctl): plan returns the current generation, not the next one |
-| 2026-10-24 11:04:00 -0400 | Stephane Pareilleux | docs(ixctl): plan returns the current generation, not the next one |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-25 16:56 UTC (ix @ 1c9dfe4).*
+*Auto-generated from git history. Last synced: 2026-10-25 18:52 UTC (ix @ ade6308).*

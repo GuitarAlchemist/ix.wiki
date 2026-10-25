@@ -132,6 +132,7 @@ crates/ix-pipeline
 crates/ix-probabilistic
 crates/ix-quality-trend
 crates/ix-quality-validate
+crates/ix-recover
 crates/ix-registrar
 crates/ix-registry
 crates/ix-registry-check
