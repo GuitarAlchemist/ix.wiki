@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-24 15:39:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-24 14:31:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-23 19:15:59 -0400 | Stephane Pareilleux | Merge pull request #442 from GuitarAlchemist/fix/ix-ctl-wait-exit-refresh |
 | 2026-10-23 18:37:45 -0400 | Stephane Pareilleux | Merge pull request #441 from GuitarAlchemist/docs/ixctl-readme-sse-gaps-line-fields |
 | 2026-10-23 17:50:23 -0400 | Stephane Pareilleux | fix(ix-ctl): follow the state file in a run's exit wait across a restart |
@@ -24,8 +26,6 @@
 | 2026-10-22 17:31:20 -0400 | Stephane Pareilleux | docs(solutions): what rehearsing the twelve-PR merge order found |
 | 2026-10-22 17:14:41 -0400 | Stephane Pareilleux | fix(agent-blackbox): hold the risk report to the PR's changeset before enforcing it |
 | 2026-10-22 17:02:05 -0400 | Stephane Pareilleux | fix(ix-ctl): name the state file with a placeholder home in the doc example |
-| 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | Merge #427 (exp/ixctl-delta-kind) |
-| 2026-10-22 17:02:04 -0400 | Stephane Pareilleux | Merge #423 (exp/ixctl-federated-probes) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-24 14:31 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-25 14:12 UTC.*
