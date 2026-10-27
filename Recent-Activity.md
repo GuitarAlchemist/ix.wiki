@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-26 22:28:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-26 13:00:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-25 14:51:57 -0400 | Stephane Pareilleux | Merge pull request #389 from GuitarAlchemist/exp/ix-recover |
 | 2026-10-25 13:09:21 -0400 | Stephane Pareilleux | Merge origin/main into exp/ix-recover |
 | 2026-10-25 12:56:06 -0400 | Stephane Pareilleux | Merge pull request #465 from GuitarAlchemist/integration/land-run1-2026-10-25 |
@@ -24,8 +26,6 @@
 | 2026-10-25 11:34:47 -0400 | Stephane Pareilleux | feat(ixctl): status announces contract run/1 (N1) |
 | 2026-10-25 11:27:34 -0400 | Stephane Pareilleux | docs(ixctl): sign the three doors (ADR-0014) |
 | 2026-10-25 14:12:25 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-24 14:08:32 -0400 | Stephane Pareilleux | Merge origin/main into exp/ix-recover |
-| 2026-10-24 13:31:14 -0400 | Stephane Pareilleux | docs(ixctl): three wait and stream behaviours the #454 consumers misread |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-26 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-27 13:01 UTC.*
