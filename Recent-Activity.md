@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-27 17:45:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-27 13:01:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-26 22:28:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-26 13:00:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-25 14:51:57 -0400 | Stephane Pareilleux | Merge pull request #389 from GuitarAlchemist/exp/ix-recover |
@@ -24,8 +26,6 @@
 | 2026-10-25 11:52:01 -0400 | Stephane Pareilleux | docs(ixctl): the README lists status 500 and leaves 404/405 out of the contract |
 | 2026-10-25 15:49:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-25 11:34:47 -0400 | Stephane Pareilleux | feat(ixctl): status announces contract run/1 (N1) |
-| 2026-10-25 11:27:34 -0400 | Stephane Pareilleux | docs(ixctl): sign the three doors (ADR-0014) |
-| 2026-10-25 14:12:25 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-27 13:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-28 13:00 UTC.*
