@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-28 22:23:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-28 13:00:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-27 17:45:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-27 13:01:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-26 22:28:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-10-25 12:10:47 -0400 | Stephane Pareilleux | Merge #456 (feat/ixctl-run-markers) |
 | 2026-10-25 12:10:47 -0400 | Stephane Pareilleux | Merge #455 (feat/ixctl-run-identity) |
 | 2026-10-25 11:52:01 -0400 | Stephane Pareilleux | docs(ixctl): the README lists status 500 and leaves 404/405 out of the contract |
-| 2026-10-25 15:49:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-25 11:34:47 -0400 | Stephane Pareilleux | feat(ixctl): status announces contract run/1 (N1) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-28 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-29 13:00 UTC.*
