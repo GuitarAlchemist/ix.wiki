@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-30 01:35:38 -0400 | Stephane Pareilleux | Merge pull request #335 from GuitarAlchemist/claude/ix-216-attention-budget |
+| 2026-10-30 01:35:27 -0400 | Stephane Pareilleux | Merge pull request #334 from GuitarAlchemist/claude/ix-219-guard-metrics |
 | 2026-10-30 01:35:20 -0400 | Stephane Pareilleux | Merge pull request #333 from GuitarAlchemist/feat/ix-204-fractal-operators |
 | 2026-10-30 01:35:10 -0400 | Stephane Pareilleux | Merge pull request #439 from GuitarAlchemist/ci/gate-hardening |
 | 2026-10-30 01:35:01 -0400 | Stephane Pareilleux | Merge pull request #433 from GuitarAlchemist/feat/doctor-rustfmt-touched |
@@ -13,6 +15,8 @@
 | 2026-10-30 01:34:37 -0400 | Stephane Pareilleux | Merge pull request #434 from GuitarAlchemist/fix/sessionstart-compact-noise |
 | 2026-10-30 01:34:29 -0400 | Stephane Pareilleux | Merge pull request #432 from GuitarAlchemist/test/agent-blackbox-gate-p2 |
 | 2026-10-30 01:34:21 -0400 | Stephane Pareilleux | Merge pull request #438 from GuitarAlchemist/test/ix-ctl-dead-port-flake |
+| 2026-10-30 00:23:20 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into claude/ix-216-attention-budget |
+| 2026-10-30 00:23:10 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into claude/ix-219-guard-metrics |
 | 2026-10-30 00:23:01 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-204-fractal-operators |
 | 2026-10-29 22:23:29 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/doctor-rustfmt-touched |
 | 2026-10-29 22:23:27 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into ci/gate-hardening |
@@ -22,10 +26,6 @@
 | 2026-10-29 22:19:21 -0400 | Stephane Pareilleux | Merge origin/main into test/ix-ctl-dead-port-flake |
 | 2026-10-29 21:23:45 -0400 | Stephane Pareilleux | Merge pull request #475 from GuitarAlchemist/feat/wmux-snapshot |
 | 2026-10-29 19:58:12 -0400 | Stephane Pareilleux | ci(wmux): ix doctor goes T: allowlist the scrub's home-path inputs, run the DuckDB example for real |
-| 2026-10-29 19:38:18 -0400 | Stephane Pareilleux | fix(wmux): colon-joined words that are not addresses or files keep their text |
-| 2026-10-29 19:17:57 -0400 | Stephane Pareilleux | fix(wmux): attached secret chains, drive-relative paths, short and IPv6 ports, bounded readers and start |
-| 2026-10-29 18:59:55 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/wmux-snapshot |
-| 2026-10-29 18:59:46 -0400 | Stephane Pareilleux | fix(wmux): best-effort masked free text, a bounded launcher lookup, readers capped as data arrives |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-30 05:36 UTC (ix @ e0882155).*
+*Auto-generated from git history. Last synced: 2026-10-30 05:36 UTC (ix @ 91066f4c).*
