@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-30 08:33:26 -0400 | Stephane Pareilleux | Merge pull request #377 from GuitarAlchemist/codex/mission-scope-refinement |
 | 2026-10-30 01:35:38 -0400 | Stephane Pareilleux | Merge pull request #335 from GuitarAlchemist/claude/ix-216-attention-budget |
 | 2026-10-30 01:35:27 -0400 | Stephane Pareilleux | Merge pull request #334 from GuitarAlchemist/claude/ix-219-guard-metrics |
 | 2026-10-30 01:35:20 -0400 | Stephane Pareilleux | Merge pull request #333 from GuitarAlchemist/feat/ix-204-fractal-operators |
@@ -15,6 +16,8 @@
 | 2026-10-30 01:34:37 -0400 | Stephane Pareilleux | Merge pull request #434 from GuitarAlchemist/fix/sessionstart-compact-noise |
 | 2026-10-30 01:34:29 -0400 | Stephane Pareilleux | Merge pull request #432 from GuitarAlchemist/test/agent-blackbox-gate-p2 |
 | 2026-10-30 01:34:21 -0400 | Stephane Pareilleux | Merge pull request #438 from GuitarAlchemist/test/ix-ctl-dead-port-flake |
+| 2026-10-30 00:33:46 -0400 | Stephane Pareilleux | docs(adr): renumber the mission-scope ADR to 0019; 0009 is the ComfyUI extension on main |
+| 2026-10-30 00:25:31 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into codex/mission-scope-refinement |
 | 2026-10-30 00:23:20 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into claude/ix-216-attention-budget |
 | 2026-10-30 00:23:10 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into claude/ix-219-guard-metrics |
 | 2026-10-30 00:23:01 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-204-fractal-operators |
@@ -23,9 +26,6 @@
 | 2026-10-29 22:20:31 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into exp/polyglot-s1 |
 | 2026-10-29 22:19:35 -0400 | Stephane Pareilleux | Merge origin/main into fix/sessionstart-compact-noise |
 | 2026-10-29 22:19:31 -0400 | Stephane Pareilleux | Merge origin/main into test/agent-blackbox-gate-p2 |
-| 2026-10-29 22:19:21 -0400 | Stephane Pareilleux | Merge origin/main into test/ix-ctl-dead-port-flake |
-| 2026-10-29 21:23:45 -0400 | Stephane Pareilleux | Merge pull request #475 from GuitarAlchemist/feat/wmux-snapshot |
-| 2026-10-29 19:58:12 -0400 | Stephane Pareilleux | ci(wmux): ix doctor goes T: allowlist the scrub's home-path inputs, run the DuckDB example for real |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-30 05:36 UTC (ix @ 91066f4c).*
+*Auto-generated from git history. Last synced: 2026-10-30 12:33 UTC (ix @ fa94e4ed).*
