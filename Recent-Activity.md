@@ -6,10 +6,12 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-30 01:35:01 -0400 | Stephane Pareilleux | Merge pull request #433 from GuitarAlchemist/feat/doctor-rustfmt-touched |
 | 2026-10-30 01:34:46 -0400 | Stephane Pareilleux | Merge pull request #395 from GuitarAlchemist/exp/polyglot-s1 |
 | 2026-10-30 01:34:37 -0400 | Stephane Pareilleux | Merge pull request #434 from GuitarAlchemist/fix/sessionstart-compact-noise |
 | 2026-10-30 01:34:29 -0400 | Stephane Pareilleux | Merge pull request #432 from GuitarAlchemist/test/agent-blackbox-gate-p2 |
 | 2026-10-30 01:34:21 -0400 | Stephane Pareilleux | Merge pull request #438 from GuitarAlchemist/test/ix-ctl-dead-port-flake |
+| 2026-10-29 22:23:29 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/doctor-rustfmt-touched |
 | 2026-10-29 22:20:31 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into exp/polyglot-s1 |
 | 2026-10-29 22:19:35 -0400 | Stephane Pareilleux | Merge origin/main into fix/sessionstart-compact-noise |
 | 2026-10-29 22:19:31 -0400 | Stephane Pareilleux | Merge origin/main into test/agent-blackbox-gate-p2 |
@@ -24,8 +26,6 @@
 | 2026-10-29 18:17:06 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/wmux-snapshot |
 | 2026-10-29 18:16:54 -0400 | Stephane Pareilleux | fix(ix-agent): wmux.snapshot checks every value and bounds the whole call |
 | 2026-10-29 13:00:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-28 23:33:00 -0400 | Stephane Pareilleux | fix(ix-agent): wmux.snapshot gives a folder name, never a working-directory path |
-| 2026-10-28 23:29:14 -0400 | Stephane Pareilleux | feat(ix-agent): ix_wmux_snapshot, wmux panes and agent states as pipeline rows |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-30 05:35 UTC (ix @ ed6ef88a).*
+*Auto-generated from git history. Last synced: 2026-10-30 05:35 UTC (ix @ 298ea0af).*
