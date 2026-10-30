@@ -6,8 +6,12 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-30 01:34:46 -0400 | Stephane Pareilleux | Merge pull request #395 from GuitarAlchemist/exp/polyglot-s1 |
+| 2026-10-30 01:34:37 -0400 | Stephane Pareilleux | Merge pull request #434 from GuitarAlchemist/fix/sessionstart-compact-noise |
 | 2026-10-30 01:34:29 -0400 | Stephane Pareilleux | Merge pull request #432 from GuitarAlchemist/test/agent-blackbox-gate-p2 |
 | 2026-10-30 01:34:21 -0400 | Stephane Pareilleux | Merge pull request #438 from GuitarAlchemist/test/ix-ctl-dead-port-flake |
+| 2026-10-29 22:20:31 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into exp/polyglot-s1 |
+| 2026-10-29 22:19:35 -0400 | Stephane Pareilleux | Merge origin/main into fix/sessionstart-compact-noise |
 | 2026-10-29 22:19:31 -0400 | Stephane Pareilleux | Merge origin/main into test/agent-blackbox-gate-p2 |
 | 2026-10-29 22:19:21 -0400 | Stephane Pareilleux | Merge origin/main into test/ix-ctl-dead-port-flake |
 | 2026-10-29 21:23:45 -0400 | Stephane Pareilleux | Merge pull request #475 from GuitarAlchemist/feat/wmux-snapshot |
@@ -22,10 +26,6 @@
 | 2026-10-29 13:00:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-28 23:33:00 -0400 | Stephane Pareilleux | fix(ix-agent): wmux.snapshot gives a folder name, never a working-directory path |
 | 2026-10-28 23:29:14 -0400 | Stephane Pareilleux | feat(ix-agent): ix_wmux_snapshot, wmux panes and agent states as pipeline rows |
-| 2026-10-28 22:23:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-28 13:00:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-27 17:45:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-27 13:01:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-30 05:34 UTC (ix @ 21e2add4).*
+*Auto-generated from git history. Last synced: 2026-10-30 05:35 UTC (ix @ ed6ef88a).*
