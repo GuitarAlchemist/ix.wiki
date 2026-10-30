@@ -6,6 +6,10 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-30 01:34:29 -0400 | Stephane Pareilleux | Merge pull request #432 from GuitarAlchemist/test/agent-blackbox-gate-p2 |
+| 2026-10-30 01:34:21 -0400 | Stephane Pareilleux | Merge pull request #438 from GuitarAlchemist/test/ix-ctl-dead-port-flake |
+| 2026-10-29 22:19:31 -0400 | Stephane Pareilleux | Merge origin/main into test/agent-blackbox-gate-p2 |
+| 2026-10-29 22:19:21 -0400 | Stephane Pareilleux | Merge origin/main into test/ix-ctl-dead-port-flake |
 | 2026-10-29 21:23:45 -0400 | Stephane Pareilleux | Merge pull request #475 from GuitarAlchemist/feat/wmux-snapshot |
 | 2026-10-29 19:58:12 -0400 | Stephane Pareilleux | ci(wmux): ix doctor goes T: allowlist the scrub's home-path inputs, run the DuckDB example for real |
 | 2026-10-29 19:38:18 -0400 | Stephane Pareilleux | fix(wmux): colon-joined words that are not addresses or files keep their text |
@@ -22,10 +26,6 @@
 | 2026-10-28 13:00:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-27 17:45:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-27 13:01:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-26 22:28:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-26 13:00:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-25 14:51:57 -0400 | Stephane Pareilleux | Merge pull request #389 from GuitarAlchemist/exp/ix-recover |
-| 2026-10-25 13:09:21 -0400 | Stephane Pareilleux | Merge origin/main into exp/ix-recover |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-30 01:23 UTC (ix @ 9d8a5c8).*
+*Auto-generated from git history. Last synced: 2026-10-30 05:34 UTC (ix @ 21e2add4).*
