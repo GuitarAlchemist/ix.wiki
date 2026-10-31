@@ -6,7 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-31 16:22:46 -0400 | Stephane Pareilleux | Merge pull request #496 from GuitarAlchemist/feat/claude-stream-classifier |
+| 2026-10-31 17:10:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-31 10:55:52 -0400 | Stephane Pareilleux | fix(router-spike): a result without its session closes no turn |
 | 2026-10-31 02:20:22 -0400 | Stephane Pareilleux | Merge pull request #493 from GuitarAlchemist/feat/jev-outcome-classifier |
+| 2026-10-31 02:14:57 -0400 | Stephane Pareilleux | feat(router-spike): offline stream-json classifier for #484 |
 | 2026-10-31 00:07:50 -0400 | Stephane Pareilleux | Merge pull request #478 from GuitarAlchemist/refactor/skill-to-tool |
 | 2026-10-31 00:07:22 -0400 | Stephane Pareilleux | Merge pull request #492 from GuitarAlchemist/research/agent-composition |
 | 2026-10-30 23:38:28 -0400 | Stephane Pareilleux | Merge pull request #491 from GuitarAlchemist/fix/ix-loop-accept-create-new |
@@ -22,10 +26,6 @@
 | 2026-10-30 22:19:50 -0400 | Stephane Pareilleux | Merge pull request #490 from GuitarAlchemist/ci/router-spike-tests-and-docs |
 | 2026-10-30 21:36:54 -0400 | Stephane Pareilleux | ci: run the router spike's tests; document the BAML seam and create_new writes |
 | 2026-10-30 22:04:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-30 09:06:56 -0400 | Stephane Pareilleux | docs(context): the Tool entry says what the code calls a tool now |
-| 2026-10-30 13:00:51 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-30 08:33:38 -0400 | Stephane Pareilleux | Merge pull request #392 from GuitarAlchemist/chore/allowlist-read-only-2026-10-18 |
-| 2026-10-30 08:33:26 -0400 | Stephane Pareilleux | Merge pull request #377 from GuitarAlchemist/codex/mission-scope-refinement |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-31 06:20 UTC (ix @ aafe6d45).*
+*Auto-generated from git history. Last synced: 2026-10-31 20:22 UTC (ix @ e77c6205).*
