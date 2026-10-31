@@ -6,9 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-31 02:20:22 -0400 | Stephane Pareilleux | Merge pull request #493 from GuitarAlchemist/feat/jev-outcome-classifier |
 | 2026-10-31 00:07:50 -0400 | Stephane Pareilleux | Merge pull request #478 from GuitarAlchemist/refactor/skill-to-tool |
 | 2026-10-31 00:07:22 -0400 | Stephane Pareilleux | Merge pull request #492 from GuitarAlchemist/research/agent-composition |
 | 2026-10-30 23:38:28 -0400 | Stephane Pareilleux | Merge pull request #491 from GuitarAlchemist/fix/ix-loop-accept-create-new |
+| 2026-10-30 23:13:39 -0400 | Stephane Pareilleux | feat(router-spike): typed receipt failures, tied answers, unknown-cost count |
 | 2026-10-30 23:06:54 -0400 | Stephane Pareilleux | docs(research): #483 decision synthesis, EN + FR |
 | 2026-10-30 23:04:20 -0400 | Stephane Pareilleux | style(ix-cli): rustfmt doctor/mod.rs, the one touched file CI's doctor flags |
 | 2026-10-30 23:03:10 -0400 | Stephane Pareilleux | Merge origin/main into refactor/skill-to-tool |
@@ -24,8 +26,6 @@
 | 2026-10-30 13:00:51 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-30 08:33:38 -0400 | Stephane Pareilleux | Merge pull request #392 from GuitarAlchemist/chore/allowlist-read-only-2026-10-18 |
 | 2026-10-30 08:33:26 -0400 | Stephane Pareilleux | Merge pull request #377 from GuitarAlchemist/codex/mission-scope-refinement |
-| 2026-10-30 01:35:38 -0400 | Stephane Pareilleux | Merge pull request #335 from GuitarAlchemist/claude/ix-216-attention-budget |
-| 2026-10-30 01:35:27 -0400 | Stephane Pareilleux | Merge pull request #334 from GuitarAlchemist/claude/ix-219-guard-metrics |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-31 04:08 UTC (ix @ 523e2613).*
+*Auto-generated from git history. Last synced: 2026-10-31 06:20 UTC (ix @ aafe6d45).*
