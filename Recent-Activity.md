@@ -6,6 +6,14 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-31 00:07:22 -0400 | Stephane Pareilleux | Merge pull request #492 from GuitarAlchemist/research/agent-composition |
+| 2026-10-30 23:38:28 -0400 | Stephane Pareilleux | Merge pull request #491 from GuitarAlchemist/fix/ix-loop-accept-create-new |
+| 2026-10-30 23:06:54 -0400 | Stephane Pareilleux | docs(research): #483 decision synthesis, EN + FR |
+| 2026-10-30 22:51:46 -0400 | Stephane Pareilleux | docs(research): French mirrors of the #484/#485/#489 notes; point at #490 and #491 |
+| 2026-10-30 22:48:45 -0400 | Stephane Pareilleux | docs(research): #485 inventory of the context seams IX already has |
+| 2026-10-30 22:48:45 -0400 | Stephane Pareilleux | test(router-spike): pin #489 contract cases of the Jev router, offline |
+| 2026-10-30 22:48:45 -0400 | Stephane Pareilleux | docs(research): #484 evidence on Claude Code's programmatic mode, pinned to 2.1.314 |
+| 2026-10-30 22:43:55 -0400 | Stephane Pareilleux | fix(ix-loop): accept refuses a library name that is already taken |
 | 2026-10-30 22:19:50 -0400 | Stephane Pareilleux | Merge pull request #490 from GuitarAlchemist/ci/router-spike-tests-and-docs |
 | 2026-10-30 21:36:54 -0400 | Stephane Pareilleux | ci: run the router spike's tests; document the BAML seam and create_new writes |
 | 2026-10-30 22:04:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -18,14 +26,6 @@
 | 2026-10-30 01:35:10 -0400 | Stephane Pareilleux | Merge pull request #439 from GuitarAlchemist/ci/gate-hardening |
 | 2026-10-30 01:35:01 -0400 | Stephane Pareilleux | Merge pull request #433 from GuitarAlchemist/feat/doctor-rustfmt-touched |
 | 2026-10-30 01:34:46 -0400 | Stephane Pareilleux | Merge pull request #395 from GuitarAlchemist/exp/polyglot-s1 |
-| 2026-10-30 01:34:37 -0400 | Stephane Pareilleux | Merge pull request #434 from GuitarAlchemist/fix/sessionstart-compact-noise |
-| 2026-10-30 01:34:29 -0400 | Stephane Pareilleux | Merge pull request #432 from GuitarAlchemist/test/agent-blackbox-gate-p2 |
-| 2026-10-30 01:34:21 -0400 | Stephane Pareilleux | Merge pull request #438 from GuitarAlchemist/test/ix-ctl-dead-port-flake |
-| 2026-10-30 00:33:46 -0400 | Stephane Pareilleux | docs(adr): renumber the mission-scope ADR to 0019; 0009 is the ComfyUI extension on main |
-| 2026-10-30 00:25:31 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into codex/mission-scope-refinement |
-| 2026-10-30 00:24:28 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into chore/allowlist-read-only-2026-10-18 |
-| 2026-10-30 00:23:20 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into claude/ix-216-attention-budget |
-| 2026-10-30 00:23:10 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into claude/ix-219-guard-metrics |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-31 02:20 UTC (ix @ 0f0bf042).*
+*Auto-generated from git history. Last synced: 2026-10-31 04:07 UTC (ix @ 09f03000).*
