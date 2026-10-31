@@ -34,6 +34,7 @@ crates/ix-cache
 crates/ix-catalog-core
 crates/ix-category
 crates/ix-chaos
+crates/ix-cli
 crates/ix-code
 crates/ix-context
 crates/ix-ctl
@@ -62,7 +63,6 @@ crates/ix-invariant-coverage
 crates/ix-io
 crates/ix-ixql
 crates/ix-knot
-crates/ix-ktheory
 ```
 
 ## Crates
@@ -85,6 +85,7 @@ crates/ix-cache
 crates/ix-catalog-core
 crates/ix-category
 crates/ix-chaos
+crates/ix-cli
 crates/ix-code
 crates/ix-context
 crates/ix-ctl
@@ -146,11 +147,10 @@ crates/ix-sentinel
 crates/ix-sentrux-annotations
 crates/ix-session
 crates/ix-signal
-crates/ix-skill
-crates/ix-skill-macros
 crates/ix-stream
 crates/ix-streeling
 crates/ix-supervised
+crates/ix-tool-macros
 crates/ix-topo
 crates/ix-types
 crates/ix-unsupervised

@@ -6,9 +6,12 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-31 00:07:50 -0400 | Stephane Pareilleux | Merge pull request #478 from GuitarAlchemist/refactor/skill-to-tool |
 | 2026-10-31 00:07:22 -0400 | Stephane Pareilleux | Merge pull request #492 from GuitarAlchemist/research/agent-composition |
 | 2026-10-30 23:38:28 -0400 | Stephane Pareilleux | Merge pull request #491 from GuitarAlchemist/fix/ix-loop-accept-create-new |
 | 2026-10-30 23:06:54 -0400 | Stephane Pareilleux | docs(research): #483 decision synthesis, EN + FR |
+| 2026-10-30 23:04:20 -0400 | Stephane Pareilleux | style(ix-cli): rustfmt doctor/mod.rs, the one touched file CI's doctor flags |
+| 2026-10-30 23:03:10 -0400 | Stephane Pareilleux | Merge origin/main into refactor/skill-to-tool |
 | 2026-10-30 22:51:46 -0400 | Stephane Pareilleux | docs(research): French mirrors of the #484/#485/#489 notes; point at #490 and #491 |
 | 2026-10-30 22:48:45 -0400 | Stephane Pareilleux | docs(research): #485 inventory of the context seams IX already has |
 | 2026-10-30 22:48:45 -0400 | Stephane Pareilleux | test(router-spike): pin #489 contract cases of the Jev router, offline |
@@ -17,15 +20,12 @@
 | 2026-10-30 22:19:50 -0400 | Stephane Pareilleux | Merge pull request #490 from GuitarAlchemist/ci/router-spike-tests-and-docs |
 | 2026-10-30 21:36:54 -0400 | Stephane Pareilleux | ci: run the router spike's tests; document the BAML seam and create_new writes |
 | 2026-10-30 22:04:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-30 09:06:56 -0400 | Stephane Pareilleux | docs(context): the Tool entry says what the code calls a tool now |
 | 2026-10-30 13:00:51 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-30 08:33:38 -0400 | Stephane Pareilleux | Merge pull request #392 from GuitarAlchemist/chore/allowlist-read-only-2026-10-18 |
 | 2026-10-30 08:33:26 -0400 | Stephane Pareilleux | Merge pull request #377 from GuitarAlchemist/codex/mission-scope-refinement |
 | 2026-10-30 01:35:38 -0400 | Stephane Pareilleux | Merge pull request #335 from GuitarAlchemist/claude/ix-216-attention-budget |
 | 2026-10-30 01:35:27 -0400 | Stephane Pareilleux | Merge pull request #334 from GuitarAlchemist/claude/ix-219-guard-metrics |
-| 2026-10-30 01:35:20 -0400 | Stephane Pareilleux | Merge pull request #333 from GuitarAlchemist/feat/ix-204-fractal-operators |
-| 2026-10-30 01:35:10 -0400 | Stephane Pareilleux | Merge pull request #439 from GuitarAlchemist/ci/gate-hardening |
-| 2026-10-30 01:35:01 -0400 | Stephane Pareilleux | Merge pull request #433 from GuitarAlchemist/feat/doctor-rustfmt-touched |
-| 2026-10-30 01:34:46 -0400 | Stephane Pareilleux | Merge pull request #395 from GuitarAlchemist/exp/polyglot-s1 |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-31 04:07 UTC (ix @ 09f03000).*
+*Auto-generated from git history. Last synced: 2026-10-31 04:08 UTC (ix @ 523e2613).*
