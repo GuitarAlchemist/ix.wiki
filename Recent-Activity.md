@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-01 01:21:10 -0500 | Stephane Pareilleux | Merge pull request #503 from GuitarAlchemist/feat/plan-admission |
+| 2026-10-31 19:10:54 -0400 | Stephane Pareilleux | fix(ix-ctl): admission answers Codex round 1 (expected digest, re-held authority, confined store) |
+| 2026-10-31 18:03:40 -0400 | Stephane Pareilleux | feat(ix-ctl): plan admission kernel, resolve -> admit -> apply with a content digest |
 | 2026-10-31 16:22:46 -0400 | Stephane Pareilleux | Merge pull request #496 from GuitarAlchemist/feat/claude-stream-classifier |
 | 2026-10-31 17:10:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-31 10:55:52 -0400 | Stephane Pareilleux | fix(router-spike): a result without its session closes no turn |
@@ -23,9 +26,6 @@
 | 2026-10-30 22:48:45 -0400 | Stephane Pareilleux | test(router-spike): pin #489 contract cases of the Jev router, offline |
 | 2026-10-30 22:48:45 -0400 | Stephane Pareilleux | docs(research): #484 evidence on Claude Code's programmatic mode, pinned to 2.1.314 |
 | 2026-10-30 22:43:55 -0400 | Stephane Pareilleux | fix(ix-loop): accept refuses a library name that is already taken |
-| 2026-10-30 22:19:50 -0400 | Stephane Pareilleux | Merge pull request #490 from GuitarAlchemist/ci/router-spike-tests-and-docs |
-| 2026-10-30 21:36:54 -0400 | Stephane Pareilleux | ci: run the router spike's tests; document the BAML seam and create_new writes |
-| 2026-10-30 22:04:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-31 20:22 UTC (ix @ e77c6205).*
+*Auto-generated from git history. Last synced: 2026-11-01 06:21 UTC (ix @ 7f7acf2e).*
