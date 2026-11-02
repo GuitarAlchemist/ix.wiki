@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-02 00:43:22 -0500 | Stephane Pareilleux | Merge pull request #500 from GuitarAlchemist/feat/ix-console |
+| 2026-11-02 00:02:16 -0500 | Stephane Pareilleux | Merge origin/main into feat/ix-console after #505 landed |
+| 2026-11-02 00:01:43 -0500 | Stephane Pareilleux | Merge pull request #505 from GuitarAlchemist/feat/ix-console-ascii |
+| 2026-11-01 23:45:41 -0500 | Stephane Pareilleux | Merge feat/ix-console-ascii (#505) into feat/ix-console: stack on the review fixes |
+| 2026-11-01 21:51:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-01 11:33:55 -0500 | Stephane Pareilleux | Merge pull request #502 from GuitarAlchemist/feat/ix-ctl-request |
+| 2026-11-01 11:01:15 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-ctl-request |
+| 2026-11-01 10:55:26 -0500 | Stephane Pareilleux | Merge pull request #504 from GuitarAlchemist/feat/ix-ctl-markers |
+| 2026-11-01 15:54:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-01 01:28:42 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-ctl-request |
+| 2026-11-01 01:22:18 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-ctl-markers |
 | 2026-11-01 01:21:10 -0500 | Stephane Pareilleux | Merge pull request #503 from GuitarAlchemist/feat/plan-admission |
+| 2026-11-01 00:09:02 -0400 | Stephane Pareilleux | ci: name the ixctl binary with an if, not a failing substitution |
+| 2026-11-01 00:07:45 -0400 | Stephane Pareilleux | test(ix-ctl): stop the fake server with break, not return (doctor silent-skips) |
+| 2026-10-31 23:42:31 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-ctl-request |
+| 2026-10-31 23:41:15 -0400 | Stephane Pareilleux | ci: run the ix-ctl real-plane tests with a built ixctl (#453 B4, #450) |
+| 2026-10-31 23:30:03 -0400 | Stephane Pareilleux | fix(ix-dashboard): resolve P2-1..P2-6 review findings and Phase 2 guards in ix_console |
+| 2026-10-31 20:23:50 -0400 | Stephane Pareilleux | feat(ix-ctl): run markers on the Rust client (#450) and a real hard-stop proof (#453 B4) |
 | 2026-10-31 19:10:54 -0400 | Stephane Pareilleux | fix(ix-ctl): admission answers Codex round 1 (expected digest, re-held authority, confined store) |
-| 2026-10-31 18:03:40 -0400 | Stephane Pareilleux | feat(ix-ctl): plan admission kernel, resolve -> admit -> apply with a content digest |
-| 2026-10-31 16:22:46 -0400 | Stephane Pareilleux | Merge pull request #496 from GuitarAlchemist/feat/claude-stream-classifier |
-| 2026-10-31 17:10:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-31 10:55:52 -0400 | Stephane Pareilleux | fix(router-spike): a result without its session closes no turn |
-| 2026-10-31 02:20:22 -0400 | Stephane Pareilleux | Merge pull request #493 from GuitarAlchemist/feat/jev-outcome-classifier |
-| 2026-10-31 02:14:57 -0400 | Stephane Pareilleux | feat(router-spike): offline stream-json classifier for #484 |
-| 2026-10-31 00:07:50 -0400 | Stephane Pareilleux | Merge pull request #478 from GuitarAlchemist/refactor/skill-to-tool |
-| 2026-10-31 00:07:22 -0400 | Stephane Pareilleux | Merge pull request #492 from GuitarAlchemist/research/agent-composition |
-| 2026-10-30 23:38:28 -0400 | Stephane Pareilleux | Merge pull request #491 from GuitarAlchemist/fix/ix-loop-accept-create-new |
-| 2026-10-30 23:13:39 -0400 | Stephane Pareilleux | feat(router-spike): typed receipt failures, tied answers, unknown-cost count |
-| 2026-10-30 23:06:54 -0400 | Stephane Pareilleux | docs(research): #483 decision synthesis, EN + FR |
-| 2026-10-30 23:04:20 -0400 | Stephane Pareilleux | style(ix-cli): rustfmt doctor/mod.rs, the one touched file CI's doctor flags |
-| 2026-10-30 23:03:10 -0400 | Stephane Pareilleux | Merge origin/main into refactor/skill-to-tool |
-| 2026-10-30 22:51:46 -0400 | Stephane Pareilleux | docs(research): French mirrors of the #484/#485/#489 notes; point at #490 and #491 |
-| 2026-10-30 22:48:45 -0400 | Stephane Pareilleux | docs(research): #485 inventory of the context seams IX already has |
-| 2026-10-30 22:48:45 -0400 | Stephane Pareilleux | test(router-spike): pin #489 contract cases of the Jev router, offline |
-| 2026-10-30 22:48:45 -0400 | Stephane Pareilleux | docs(research): #484 evidence on Claude Code's programmatic mode, pinned to 2.1.314 |
-| 2026-10-30 22:43:55 -0400 | Stephane Pareilleux | fix(ix-loop): accept refuses a library name that is already taken |
+| 2026-10-31 18:35:32 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-console |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-01 15:54 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-02 13:26 UTC.*
