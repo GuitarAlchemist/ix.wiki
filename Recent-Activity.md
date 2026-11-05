@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-04 23:26:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-04 13:37:51 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-03 23:02:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-03 00:46:28 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-02 13:26:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-11-01 00:09:02 -0400 | Stephane Pareilleux | ci: name the ixctl binary with an if, not a failing substitution |
 | 2026-11-01 00:07:45 -0400 | Stephane Pareilleux | test(ix-ctl): stop the fake server with break, not return (doctor silent-skips) |
 | 2026-10-31 23:42:31 -0400 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-ctl-request |
-| 2026-10-31 23:41:15 -0400 | Stephane Pareilleux | ci: run the ix-ctl real-plane tests with a built ixctl (#453 B4, #450) |
-| 2026-10-31 23:30:03 -0400 | Stephane Pareilleux | fix(ix-dashboard): resolve P2-1..P2-6 review findings and Phase 2 guards in ix_console |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-04 13:37 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-05 13:48 UTC.*
