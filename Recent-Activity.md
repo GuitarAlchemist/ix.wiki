@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-07 21:37:53 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-07 16:03:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-06 20:52:03 -0500 | Stephane Pareilleux | Merge pull request #513 from GuitarAlchemist/ci/go-modules-matrix |
 | 2026-11-06 22:53:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-06 09:27:18 -0500 | Stephane Pareilleux | ci: test every Go module under go/, not only go/ixctl |
@@ -24,8 +26,6 @@
 | 2026-11-01 21:51:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-01 11:33:55 -0500 | Stephane Pareilleux | Merge pull request #502 from GuitarAlchemist/feat/ix-ctl-request |
 | 2026-11-01 11:01:15 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into feat/ix-ctl-request |
-| 2026-11-01 10:55:26 -0500 | Stephane Pareilleux | Merge pull request #504 from GuitarAlchemist/feat/ix-ctl-markers |
-| 2026-11-01 15:54:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-07 16:02 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-08 15:15 UTC.*
