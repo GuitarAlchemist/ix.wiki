@@ -18,31 +18,14 @@ For industrial engineering and robotics, IX is an **offline/advisory co-processo
 
 82 crates. 96 MCP tools. 80+ Claude Code skills. Pure Rust. No external ML frameworks.
 
-## Quick Start
+## Agentic workflow entry point
 
-```bash
-# Build everything
-cargo build --workspace
-
-# Run tests
-cargo test --workspace
-
-# Run the CLI
-cargo run -p ix-cli -- optimize --algo pso --function sphere --dim 10
-
-# Build the optional local-only text embedding adapter
-cargo build -p ix-cli --features embeddings --bin ix-embed
-
-# Start the MCP server (for Claude Code integration)
-cargo run -p ix-agent
-```
-
-`ix-embed` accepts an `ix-local-embedding-request/1` JSON document on stdin (or
-from `--input <path>`) and emits `ix-local-embedding-response/1`. The caller must
-provide `--model-cache <path>` containing a complete cached
-`Xenova/bge-base-en-v1.5` revision. The adapter verifies every required cache
-object before inference and forces any cache-miss fallback to loopback, so it
-never downloads a model or calls a paid provider implicitly.
+Start with the [canonical glossary](CONTEXT.md#agent-strategy-measurement), then
+[the bounded-plan guide](https://github.com/GuitarAlchemist/ix/blob/main/docs/methodology/agentic-plan-entrypoint.md) and its
+[versioned intervention example](https://github.com/GuitarAlchemist/ix/blob/main/docs/methodology/baseline/claude-bin-unblock.v0.1.0.ixql).
+Compile the data-only dependency plan with existing IXQL; it does not run agents
+or authorize parent resumption. Compare admitted trials with the
+[three-strategy baseline](https://github.com/GuitarAlchemist/ix/blob/main/docs/methodology/three-strategy-baseline.md).
 
 
 ## Development Guide

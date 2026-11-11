@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-11 18:30:25 -0500 | Stephane Pareilleux | Merge pull request #506 from GuitarAlchemist/codex/ix-baseline-protocol-20261101 |
 | 2026-11-11 18:30:19 -0500 | Stephane Pareilleux | Merge pull request #495 from GuitarAlchemist/docs/kakeya-exploration |
 | 2026-11-11 22:46:49 +0000 | claude[bot] | Merge origin/main into docs/kakeya-exploration |
 | 2026-11-11 17:28:51 -0500 | Stephane Pareilleux | Merge pull request #519 from GuitarAlchemist/ci/fast-r1-domain-filter |
@@ -25,7 +26,6 @@
 | 2026-11-11 14:05:34 -0500 | Stephane Pareilleux | chore(streeling): catalogue the pid-leak solution note |
 | 2026-11-11 14:03:37 -0500 | Stephane Pareilleux | feat(prmap): a read-only map of the open pull requests, for agents working at once |
 | 2026-11-11 13:58:55 -0500 | Stephane Pareilleux | merge: main (7a6ff919) into feat/ixmux-inventory-r1 |
-| 2026-11-11 12:57:19 -0500 | Stephane Pareilleux | fix(ixmux): bound the wait for the exit note after a reaped child |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-11 23:30 UTC (ix @ feeae962).*
+*Auto-generated from git history. Last synced: 2026-11-11 23:30 UTC (ix @ 2fe0b7e4).*
