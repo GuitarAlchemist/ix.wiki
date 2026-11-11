@@ -6,9 +6,13 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-11 01:18:41 -0500 | Stephane Pareilleux | Merge pull request #494 from GuitarAlchemist/feat/ix-windows-service |
+| 2026-11-11 00:41:25 -0500 | Stephane Pareilleux | fix(ixctl): preserve installed configuration paths and state isolation |
+| 2026-11-11 00:16:06 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into HEAD |
 | 2026-11-11 00:12:07 -0500 | Stephane Pareilleux | Merge pull request #515 from GuitarAlchemist/feat/ixmux |
 | 2026-11-10 23:35:29 -0500 | Stephane Pareilleux | test(ixmux): wait for engine settlement after relaunch |
 | 2026-11-10 23:23:26 -0500 | Stephane Pareilleux | fix(ixmux): bound blocked writes and bind submission receipts |
+| 2026-11-10 23:06:54 -0500 | Stephane Pareilleux | Merge main and refuse unsafe existing Windows service state directories |
 | 2026-11-10 22:59:14 -0500 | Stephane Pareilleux | Merge pull request #516 from GuitarAlchemist/feat/ixctl-408-closeout |
 | 2026-11-10 23:00:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-10 01:20:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -22,10 +26,6 @@
 | 2026-11-09 04:47:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-08 21:51:23 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-08 15:15:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-07 21:37:53 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-07 16:18:12 -0500 | Stephane Pareilleux | docs(ixmux): the read bounds of the hello and of the answer after it |
-| 2026-11-07 16:18:12 -0500 | Stephane Pareilleux | fix(ixmux mcp): bound every byte read on the hand-driven connection |
-| 2026-11-07 15:57:47 -0500 | Stephane Pareilleux | docs(ixmux): the token goes only to a server that proved it holds it |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-11 05:12 UTC (ix @ 33dd7c25).*
+*Auto-generated from git history. Last synced: 2026-11-11 06:18 UTC (ix @ b08b66f9).*
