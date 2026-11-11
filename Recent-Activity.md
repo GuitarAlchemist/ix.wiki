@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-11 18:30:19 -0500 | Stephane Pareilleux | Merge pull request #495 from GuitarAlchemist/docs/kakeya-exploration |
+| 2026-11-11 22:46:49 +0000 | claude[bot] | Merge origin/main into docs/kakeya-exploration |
+| 2026-11-11 17:28:51 -0500 | Stephane Pareilleux | Merge pull request #519 from GuitarAlchemist/ci/fast-r1-domain-filter |
 | 2026-11-11 17:21:48 -0500 | Stephane Pareilleux | Merge pull request #521 from GuitarAlchemist/feat/ixmux-inventory-r1 |
 | 2026-11-11 17:20:57 -0500 | Stephane Pareilleux | Merge pull request #522 from GuitarAlchemist/feat/prmap |
 | 2026-11-11 17:19:01 -0500 | Stephane Pareilleux | Merge pull request #523 from GuitarAlchemist/feat/ghbridge |
@@ -23,9 +26,6 @@
 | 2026-11-11 14:03:37 -0500 | Stephane Pareilleux | feat(prmap): a read-only map of the open pull requests, for agents working at once |
 | 2026-11-11 13:58:55 -0500 | Stephane Pareilleux | merge: main (7a6ff919) into feat/ixmux-inventory-r1 |
 | 2026-11-11 12:57:19 -0500 | Stephane Pareilleux | fix(ixmux): bound the wait for the exit note after a reaped child |
-| 2026-11-11 12:51:39 -0500 | Stephane Pareilleux | fix(ixmux): a killed child that died is not lost while its exit is noted |
-| 2026-11-11 12:18:39 -0500 | Stephane Pareilleux | Merge pull request #518 from GuitarAlchemist/ci/claude-action-cargo |
-| 2026-11-11 12:17:01 -0500 | Stephane Pareilleux | ci(claude): let an @claude task run cargo and go, on a full checkout |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-11 22:21 UTC (ix @ fa77efcd).*
+*Auto-generated from git history. Last synced: 2026-11-11 23:30 UTC (ix @ feeae962).*
