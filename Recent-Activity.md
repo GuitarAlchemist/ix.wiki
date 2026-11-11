@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-11 00:12:07 -0500 | Stephane Pareilleux | Merge pull request #515 from GuitarAlchemist/feat/ixmux |
+| 2026-11-10 23:35:29 -0500 | Stephane Pareilleux | test(ixmux): wait for engine settlement after relaunch |
+| 2026-11-10 23:23:26 -0500 | Stephane Pareilleux | fix(ixmux): bound blocked writes and bind submission receipts |
+| 2026-11-10 22:59:14 -0500 | Stephane Pareilleux | Merge pull request #516 from GuitarAlchemist/feat/ixctl-408-closeout |
+| 2026-11-10 23:00:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-10 01:20:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-09 19:08:30 -0500 | Stephane Pareilleux | test(ixctl): a catch-up past its time bound jumps with allowance left (ix#408 criterion 7) |
+| 2026-11-09 19:07:01 -0500 | Stephane Pareilleux | test(ixctl): a slow parent slows neither the peer nor another parent; svc/ crosses under the overload (ix#408 criterion 6) |
+| 2026-11-09 19:04:40 -0500 | Stephane Pareilleux | test(ixctl): an expired history is marked on the wanted pipe as a boundary, without a count (ix#408 criterion 5) |
+| 2026-11-09 19:03:31 -0500 | Stephane Pareilleux | test(ixctl): a peer restarted while the link was down is reconciled from a new snapshot (ix#408 criteria 3 and 4) |
+| 2026-11-09 19:03:12 -0500 | Stephane Pareilleux | test(ixctl): a link attached while a leaf is stopping reads its stop after the cursor (ix#408 criterion 3) |
+| 2026-11-09 19:00:47 -0500 | Stephane Pareilleux | test(ixctl): the fourth export x request combination stays on the peer (ix#408 criterion 1) |
 | 2026-11-09 13:52:47 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-09 04:47:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-08 21:51:23 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-08 15:15:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-07 21:37:53 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-07 16:03:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-06 20:52:03 -0500 | Stephane Pareilleux | Merge pull request #513 from GuitarAlchemist/ci/go-modules-matrix |
-| 2026-11-06 22:53:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-06 09:27:18 -0500 | Stephane Pareilleux | ci: test every Go module under go/, not only go/ixctl |
-| 2026-11-06 13:46:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-05 23:28:01 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-05 13:48:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-04 23:26:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-04 13:37:51 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-03 23:02:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-03 00:46:28 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-02 13:26:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-02 00:43:22 -0500 | Stephane Pareilleux | Merge pull request #500 from GuitarAlchemist/feat/ix-console |
-| 2026-11-02 00:02:16 -0500 | Stephane Pareilleux | Merge origin/main into feat/ix-console after #505 landed |
-| 2026-11-02 00:01:43 -0500 | Stephane Pareilleux | Merge pull request #505 from GuitarAlchemist/feat/ix-console-ascii |
+| 2026-11-07 16:18:12 -0500 | Stephane Pareilleux | docs(ixmux): the read bounds of the hello and of the answer after it |
+| 2026-11-07 16:18:12 -0500 | Stephane Pareilleux | fix(ixmux mcp): bound every byte read on the hand-driven connection |
+| 2026-11-07 15:57:47 -0500 | Stephane Pareilleux | docs(ixmux): the token goes only to a server that proved it holds it |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-09 16:10 UTC (ix @ c8e92565).*
+*Auto-generated from git history. Last synced: 2026-11-11 05:12 UTC (ix @ 33dd7c25).*
