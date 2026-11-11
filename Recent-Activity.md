@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-11 17:21:48 -0500 | Stephane Pareilleux | Merge pull request #521 from GuitarAlchemist/feat/ixmux-inventory-r1 |
+| 2026-11-11 17:20:57 -0500 | Stephane Pareilleux | Merge pull request #522 from GuitarAlchemist/feat/prmap |
+| 2026-11-11 17:19:01 -0500 | Stephane Pareilleux | Merge pull request #523 from GuitarAlchemist/feat/ghbridge |
+| 2026-11-11 17:17:11 -0500 | Stephane Pareilleux | Merge pull request #524 from GuitarAlchemist/ci/claude-action-git-merge |
+| 2026-11-11 17:02:38 -0500 | Stephane Pareilleux | Merge pull request #507 from GuitarAlchemist/feat/ixctl-need |
+| 2026-11-11 21:55:53 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
+| 2026-11-11 16:45:22 -0500 | Stephane Pareilleux | ci(claude): let an @claude task fetch and merge main into its branch |
+| 2026-11-11 16:44:17 -0500 | Stephane Pareilleux | Merge pull request #499 from GuitarAlchemist/feat/ixctl-d13-proofs |
 | 2026-11-11 16:43:56 -0500 | Stephane Pareilleux | Merge pull request #514 from GuitarAlchemist/fix/doctor-uninit-submodule |
+| 2026-11-11 15:51:07 -0500 | Stephane Pareilleux | feat(ghbridge): only a valid coord request to the target is a mandate |
+| 2026-11-11 15:37:38 -0500 | Stephane Pareilleux | feat(ghbridge): watch a room through the API; allow by account id, not login |
+| 2026-11-11 15:28:07 -0500 | Stephane Pareilleux | feat(ghbridge): the offline core of a GitHub comment to coordinator bridge |
 | 2026-11-11 15:06:02 -0500 | Stephane Pareilleux | Merge pull request #520 from GuitarAlchemist/fix/ixmux-kill-waits-for-the-reap |
+| 2026-11-11 14:05:34 -0500 | Stephane Pareilleux | chore(streeling): catalogue the pid-leak solution note |
+| 2026-11-11 14:03:37 -0500 | Stephane Pareilleux | feat(prmap): a read-only map of the open pull requests, for agents working at once |
+| 2026-11-11 13:58:55 -0500 | Stephane Pareilleux | merge: main (7a6ff919) into feat/ixmux-inventory-r1 |
 | 2026-11-11 12:57:19 -0500 | Stephane Pareilleux | fix(ixmux): bound the wait for the exit note after a reaped child |
 | 2026-11-11 12:51:39 -0500 | Stephane Pareilleux | fix(ixmux): a killed child that died is not lost while its exit is noted |
 | 2026-11-11 12:18:39 -0500 | Stephane Pareilleux | Merge pull request #518 from GuitarAlchemist/ci/claude-action-cargo |
 | 2026-11-11 12:17:01 -0500 | Stephane Pareilleux | ci(claude): let an @claude task run cargo and go, on a full checkout |
-| 2026-11-11 13:24:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-11 01:18:41 -0500 | Stephane Pareilleux | Merge pull request #494 from GuitarAlchemist/feat/ix-windows-service |
-| 2026-11-11 00:41:25 -0500 | Stephane Pareilleux | fix(ixctl): preserve installed configuration paths and state isolation |
-| 2026-11-11 00:16:06 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into HEAD |
-| 2026-11-11 00:12:07 -0500 | Stephane Pareilleux | Merge pull request #515 from GuitarAlchemist/feat/ixmux |
-| 2026-11-10 23:35:29 -0500 | Stephane Pareilleux | test(ixmux): wait for engine settlement after relaunch |
-| 2026-11-10 23:23:26 -0500 | Stephane Pareilleux | fix(ixmux): bound blocked writes and bind submission receipts |
-| 2026-11-10 23:06:54 -0500 | Stephane Pareilleux | Merge main and refuse unsafe existing Windows service state directories |
-| 2026-11-10 22:59:14 -0500 | Stephane Pareilleux | Merge pull request #516 from GuitarAlchemist/feat/ixctl-408-closeout |
-| 2026-11-10 23:00:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-10 01:20:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-09 19:08:30 -0500 | Stephane Pareilleux | test(ixctl): a catch-up past its time bound jumps with allowance left (ix#408 criterion 7) |
-| 2026-11-09 19:07:01 -0500 | Stephane Pareilleux | test(ixctl): a slow parent slows neither the peer nor another parent; svc/ crosses under the overload (ix#408 criterion 6) |
-| 2026-11-09 19:04:40 -0500 | Stephane Pareilleux | test(ixctl): an expired history is marked on the wanted pipe as a boundary, without a count (ix#408 criterion 5) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-11 21:44 UTC (ix @ e43a44c6).*
+*Auto-generated from git history. Last synced: 2026-11-11 22:21 UTC (ix @ fa77efcd).*
