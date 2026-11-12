@@ -6,6 +6,10 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-11 23:09:07 -0500 | Stephane Pareilleux | Merge pull request #497 from GuitarAlchemist/feat/context-artifact-list |
+| 2026-11-11 22:50:04 -0500 | Stephane Pareilleux | Merge pull request #527 from GuitarAlchemist/fix/wmux-tests-cold-pwsh |
+| 2026-11-11 22:00:14 -0500 | Stephane Pareilleux | test(ix-agent): wmux tests start PowerShell one at a time, after one warm start |
+| 2026-11-11 18:30:32 -0500 | Stephane Pareilleux | Merge pull request #498 from GuitarAlchemist/fix/router-spike-clippy |
 | 2026-11-11 18:30:25 -0500 | Stephane Pareilleux | Merge pull request #506 from GuitarAlchemist/codex/ix-baseline-protocol-20261101 |
 | 2026-11-11 18:30:19 -0500 | Stephane Pareilleux | Merge pull request #495 from GuitarAlchemist/docs/kakeya-exploration |
 | 2026-11-11 22:46:49 +0000 | claude[bot] | Merge origin/main into docs/kakeya-exploration |
@@ -22,10 +26,6 @@
 | 2026-11-11 15:51:07 -0500 | Stephane Pareilleux | feat(ghbridge): only a valid coord request to the target is a mandate |
 | 2026-11-11 15:37:38 -0500 | Stephane Pareilleux | feat(ghbridge): watch a room through the API; allow by account id, not login |
 | 2026-11-11 15:28:07 -0500 | Stephane Pareilleux | feat(ghbridge): the offline core of a GitHub comment to coordinator bridge |
-| 2026-11-11 15:06:02 -0500 | Stephane Pareilleux | Merge pull request #520 from GuitarAlchemist/fix/ixmux-kill-waits-for-the-reap |
-| 2026-11-11 14:05:34 -0500 | Stephane Pareilleux | chore(streeling): catalogue the pid-leak solution note |
-| 2026-11-11 14:03:37 -0500 | Stephane Pareilleux | feat(prmap): a read-only map of the open pull requests, for agents working at once |
-| 2026-11-11 13:58:55 -0500 | Stephane Pareilleux | merge: main (7a6ff919) into feat/ixmux-inventory-r1 |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-11 23:30 UTC (ix @ 2fe0b7e4).*
+*Auto-generated from git history. Last synced: 2026-11-12 04:09 UTC (ix @ 04460607).*
