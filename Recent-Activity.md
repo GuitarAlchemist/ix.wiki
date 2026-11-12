@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-12 18:06:29 -0500 | Stephane Pareilleux | Merge pull request #512 from GuitarAlchemist/feat/claude-hooks-go |
+| 2026-11-12 18:06:26 -0500 | Stephane Pareilleux | Merge pull request #530 from GuitarAlchemist/feat/ixctl-resume-check |
+| 2026-11-12 08:54:21 -0500 | Stephane Pareilleux | Merge pull request #529 from GuitarAlchemist/test/doctor-absent-governance |
+| 2026-11-12 08:44:33 -0500 | Stephane Pareilleux | Merge origin/main into fix/ixctl-resume-image |
+| 2026-11-12 08:44:16 -0500 | Stephane Pareilleux | Merge branch 'main' into feat/claude-hooks-go |
+| 2026-11-12 08:43:42 -0500 | Stephane Pareilleux | Merge pull request #501 from GuitarAlchemist/feat/ixctl-claude-sessions-probe |
+| 2026-11-12 08:42:56 -0500 | Stephane Pareilleux | Merge pull request #528 from GuitarAlchemist/fix/wmux-descendant-test-budget |
+| 2026-11-12 01:26:51 -0500 | Stephane Pareilleux | test(ixctl): resume check's wildcard bind rule, on fake TCP tables |
+| 2026-11-12 01:23:31 -0500 | Stephane Pareilleux | feat(ixctl): resume check pins the service's executable by content (service_image_sha256) |
+| 2026-11-12 01:23:21 -0500 | Stephane Pareilleux | Merge pull request #356 from GuitarAlchemist/ci/merge-queue-deploy-key |
+| 2026-11-12 01:19:59 -0500 | Stephane Pareilleux | fix(ixctl): resume check never takes a capped read for the whole, nor a stray file for a receipt |
+| 2026-11-12 01:11:52 -0500 | Stephane Pareilleux | test(doctor): pin the absent governance directory, the branch #514 rewrote |
+| 2026-11-12 01:10:29 -0500 | Stephane Pareilleux | test(hooks): prove the hot hooks start no process and reach no network |
+| 2026-11-12 01:09:52 -0500 | Stephane Pareilleux | test(ix-agent): the descendant test leaves its wrapper the time to exit |
+| 2026-11-12 01:08:21 -0500 | Stephane Pareilleux | docs(ixctl): the consumer read says where every_ms is and what fresh is counted from |
+| 2026-11-12 01:03:10 -0500 | Stephane Pareilleux | fix(ixctl): a session listed twice is unknown, the others are published |
+| 2026-11-12 00:39:25 -0500 | Stephane Pareilleux | Merge branch 'main' into feat/claude-hooks-go |
+| 2026-11-12 00:00:55 -0500 | Stephane Pareilleux | Merge pull request #509 from GuitarAlchemist/ci/run-ix-console-example-tests |
+| 2026-11-11 23:51:38 -0500 | Stephane Pareilleux | Merge origin/main into ci/merge-queue-deploy-key |
 | 2026-11-11 23:39:08 -0500 | Stephane Pareilleux | Merge pull request #396 from GuitarAlchemist/docs/pr-coordination-protocol |
-| 2026-11-11 23:34:31 -0500 | Stephane Pareilleux | Merge pull request #525 from GuitarAlchemist/fix/blackbox-pr-changeset |
-| 2026-11-11 23:34:01 -0500 | Stephane Pareilleux | Merge pull request #526 from GuitarAlchemist/ci/final-gate |
-| 2026-11-11 23:09:07 -0500 | Stephane Pareilleux | Merge pull request #497 from GuitarAlchemist/feat/context-artifact-list |
-| 2026-11-11 22:50:36 -0500 | Stephane Pareilleux | Merge branch 'main' into ci/final-gate |
-| 2026-11-11 22:50:33 -0500 | Stephane Pareilleux | Merge branch 'main' into fix/blackbox-pr-changeset |
-| 2026-11-11 22:50:04 -0500 | Stephane Pareilleux | Merge pull request #527 from GuitarAlchemist/fix/wmux-tests-cold-pwsh |
-| 2026-11-11 22:00:14 -0500 | Stephane Pareilleux | test(ix-agent): wmux tests start PowerShell one at a time, after one warm start |
-| 2026-11-11 18:30:58 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into ci/final-gate |
-| 2026-11-11 18:30:32 -0500 | Stephane Pareilleux | Merge pull request #498 from GuitarAlchemist/fix/router-spike-clippy |
-| 2026-11-11 18:30:25 -0500 | Stephane Pareilleux | Merge pull request #506 from GuitarAlchemist/codex/ix-baseline-protocol-20261101 |
-| 2026-11-11 18:30:19 -0500 | Stephane Pareilleux | Merge pull request #495 from GuitarAlchemist/docs/kakeya-exploration |
-| 2026-11-11 22:46:49 +0000 | claude[bot] | Merge origin/main into docs/kakeya-exploration |
-| 2026-11-11 17:43:43 -0500 | Stephane Pareilleux | ci: one final check, ci-ok, that always reports |
-| 2026-11-11 17:28:51 -0500 | Stephane Pareilleux | Merge pull request #519 from GuitarAlchemist/ci/fast-r1-domain-filter |
-| 2026-11-11 17:21:52 -0500 | Stephane Pareilleux | fix(agent-blackbox): report what the PR changes, not what main took since |
-| 2026-11-11 17:21:48 -0500 | Stephane Pareilleux | Merge pull request #521 from GuitarAlchemist/feat/ixmux-inventory-r1 |
-| 2026-11-11 17:20:57 -0500 | Stephane Pareilleux | Merge pull request #522 from GuitarAlchemist/feat/prmap |
-| 2026-11-11 17:19:01 -0500 | Stephane Pareilleux | Merge pull request #523 from GuitarAlchemist/feat/ghbridge |
-| 2026-11-11 17:17:11 -0500 | Stephane Pareilleux | Merge pull request #524 from GuitarAlchemist/ci/claude-action-git-merge |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-12 04:39 UTC (ix @ 35272777).*
+*Auto-generated from git history. Last synced: 2026-11-12 23:06 UTC (ix @ 0026dbfe).*

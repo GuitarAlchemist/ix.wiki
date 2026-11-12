@@ -52,8 +52,8 @@ cargo run -p ix-cli --bin ix -- doctor --full   # plus the CI clippy + test invo
 ```
 
 It checks registry-snapshot drift (no hand-typed tool counts), orphan public
-traits, the harness's hooks (`.claude/hooks/*.sh` present, parsing, their
-`test-*.sh` fixtures green), and the governance/state environment. Per-change-type checklists —
+traits, the harness's hooks (wired, none through a shell, the `go/claudehooks` tests green),
+and the governance/state environment. Per-change-type checklists —
 MCP tool, DuckDB UDF, public API, `@ai:` invariant — live in
 [docs/CHECKLISTS.md](https://github.com/GuitarAlchemist/ix/blob/main/docs/CHECKLISTS.md) ([FR](https://github.com/GuitarAlchemist/ix/blob/main/docs/fr/CHECKLISTS.md)).
 

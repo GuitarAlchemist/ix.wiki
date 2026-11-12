@@ -8,8 +8,8 @@
 .claude
 .claude/.claude-plugin
 .claude/agents
-.claude/hooks
 .claude/skills
+.claude/workflow-tests
 .claude/workflows
 .sentrux
 .zed
