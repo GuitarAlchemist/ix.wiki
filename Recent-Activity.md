@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-11 23:39:08 -0500 | Stephane Pareilleux | Merge pull request #396 from GuitarAlchemist/docs/pr-coordination-protocol |
+| 2026-11-11 23:34:31 -0500 | Stephane Pareilleux | Merge pull request #525 from GuitarAlchemist/fix/blackbox-pr-changeset |
+| 2026-11-11 23:34:01 -0500 | Stephane Pareilleux | Merge pull request #526 from GuitarAlchemist/ci/final-gate |
 | 2026-11-11 23:09:07 -0500 | Stephane Pareilleux | Merge pull request #497 from GuitarAlchemist/feat/context-artifact-list |
+| 2026-11-11 22:50:36 -0500 | Stephane Pareilleux | Merge branch 'main' into ci/final-gate |
+| 2026-11-11 22:50:33 -0500 | Stephane Pareilleux | Merge branch 'main' into fix/blackbox-pr-changeset |
 | 2026-11-11 22:50:04 -0500 | Stephane Pareilleux | Merge pull request #527 from GuitarAlchemist/fix/wmux-tests-cold-pwsh |
 | 2026-11-11 22:00:14 -0500 | Stephane Pareilleux | test(ix-agent): wmux tests start PowerShell one at a time, after one warm start |
+| 2026-11-11 18:30:58 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into ci/final-gate |
 | 2026-11-11 18:30:32 -0500 | Stephane Pareilleux | Merge pull request #498 from GuitarAlchemist/fix/router-spike-clippy |
 | 2026-11-11 18:30:25 -0500 | Stephane Pareilleux | Merge pull request #506 from GuitarAlchemist/codex/ix-baseline-protocol-20261101 |
 | 2026-11-11 18:30:19 -0500 | Stephane Pareilleux | Merge pull request #495 from GuitarAlchemist/docs/kakeya-exploration |
 | 2026-11-11 22:46:49 +0000 | claude[bot] | Merge origin/main into docs/kakeya-exploration |
+| 2026-11-11 17:43:43 -0500 | Stephane Pareilleux | ci: one final check, ci-ok, that always reports |
 | 2026-11-11 17:28:51 -0500 | Stephane Pareilleux | Merge pull request #519 from GuitarAlchemist/ci/fast-r1-domain-filter |
+| 2026-11-11 17:21:52 -0500 | Stephane Pareilleux | fix(agent-blackbox): report what the PR changes, not what main took since |
 | 2026-11-11 17:21:48 -0500 | Stephane Pareilleux | Merge pull request #521 from GuitarAlchemist/feat/ixmux-inventory-r1 |
 | 2026-11-11 17:20:57 -0500 | Stephane Pareilleux | Merge pull request #522 from GuitarAlchemist/feat/prmap |
 | 2026-11-11 17:19:01 -0500 | Stephane Pareilleux | Merge pull request #523 from GuitarAlchemist/feat/ghbridge |
 | 2026-11-11 17:17:11 -0500 | Stephane Pareilleux | Merge pull request #524 from GuitarAlchemist/ci/claude-action-git-merge |
-| 2026-11-11 17:02:38 -0500 | Stephane Pareilleux | Merge pull request #507 from GuitarAlchemist/feat/ixctl-need |
-| 2026-11-11 21:55:53 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
-| 2026-11-11 16:45:22 -0500 | Stephane Pareilleux | ci(claude): let an @claude task fetch and merge main into its branch |
-| 2026-11-11 16:44:17 -0500 | Stephane Pareilleux | Merge pull request #499 from GuitarAlchemist/feat/ixctl-d13-proofs |
-| 2026-11-11 16:43:56 -0500 | Stephane Pareilleux | Merge pull request #514 from GuitarAlchemist/fix/doctor-uninit-submodule |
-| 2026-11-11 15:51:07 -0500 | Stephane Pareilleux | feat(ghbridge): only a valid coord request to the target is a mandate |
-| 2026-11-11 15:37:38 -0500 | Stephane Pareilleux | feat(ghbridge): watch a room through the API; allow by account id, not login |
-| 2026-11-11 15:28:07 -0500 | Stephane Pareilleux | feat(ghbridge): the offline core of a GitHub comment to coordinator bridge |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-12 04:09 UTC (ix @ 04460607).*
+*Auto-generated from git history. Last synced: 2026-11-12 04:39 UTC (ix @ 35272777).*
