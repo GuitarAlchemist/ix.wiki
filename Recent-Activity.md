@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-11-14 22:50:43 -0500 | Stephane Pareilleux | Merge pull request #539 from GuitarAlchemist/fix/ixforge-pair-code-reload |
-| 2026-11-14 18:57:55 -0500 | Stephane Pareilleux | fix(ixforge): hold the automatic reload while a scanned pairing code waits to be sent |
-| 2026-11-14 18:54:02 -0500 | Stephane Pareilleux | Merge pull request #531 from GuitarAlchemist/gaia/ixforge-cloud-qa-r1 |
-| 2026-11-14 23:42:48 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
-| 2026-11-14 22:09:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-14 11:04:28 -0500 | Stephane Pareilleux | Merge pull request #537 from GuitarAlchemist/fix/ixql-when-message-331 |
-| 2026-11-14 10:59:24 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into gaia/ixforge-cloud-qa-r1 |
-| 2026-11-14 10:16:05 -0500 | Stephane Pareilleux | Merge pull request #536 from GuitarAlchemist/docs/service-start-type-note |
-| 2026-11-14 10:16:00 -0500 | Stephane Pareilleux | Merge pull request #535 from GuitarAlchemist/docs/correct-skill-go-hook |
-| 2026-11-14 14:53:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-14 09:49:30 -0500 | Stephane Pareilleux | fix(ixql): stop claiming no Demerzel pipeline uses a `when` block |
-| 2026-11-14 02:15:23 -0500 | Stephane Pareilleux | fix(ixforge): rebuild sw.js's digest from the committed bytes |
-| 2026-11-14 02:13:35 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/main' into docs/service-start-type-note |
-| 2026-11-14 02:12:00 -0500 | Stephane Pareilleux | docs(skills): name the Go correction-detector hook in /correct |
-| 2026-11-14 02:07:03 -0500 | Stephane Pareilleux | fix(ixforge): complete go.sum for Linux, and keep the workshop client's bytes at checkout |
-| 2026-11-14 01:56:37 -0500 | Stephane Pareilleux | Merge pull request #532 from GuitarAlchemist/ci/claude-sandbox-go-node |
-| 2026-11-14 01:18:17 -0500 | Stephane Pareilleux | Merge branch 'main' into ci/claude-sandbox-go-node |
-| 2026-11-14 01:17:56 -0500 | Stephane Pareilleux | Merge pull request #533 from GuitarAlchemist/fix/clippy-stable-1-100 |
-| 2026-11-14 00:13:54 -0500 | Stephane Pareilleux | Merge remote-tracking branch 'origin/fix/ixctl-read-waits-for-its-tree' into fix/clippy-stable-1-100 |
-| 2026-11-14 00:13:35 -0500 | Stephane Pareilleux | fix(ixctl): a claude-sessions read waits for its process tree to be gone |
+| 2026-11-15 23:54:39 -0500 | Stephane Pareilleux | Merge pull request #556 from GuitarAlchemist/refactor/ixctl-5-host-journal |
+| 2026-11-15 23:54:20 -0500 | Stephane Pareilleux | Merge pull request #555 from GuitarAlchemist/refactor/ixctl-8-durable-replace |
+| 2026-11-15 23:53:58 -0500 | Stephane Pareilleux | Merge pull request #554 from GuitarAlchemist/refactor/ixctl-3-tree-run |
+| 2026-11-15 23:53:39 -0500 | Stephane Pareilleux | Merge pull request #553 from GuitarAlchemist/refactor/ixctl-4-instance-boot |
+| 2026-11-15 23:53:17 -0500 | Stephane Pareilleux | Merge pull request #552 from GuitarAlchemist/refactor/ixctl-7-generation-ledger |
+| 2026-11-15 23:53:02 -0500 | Stephane Pareilleux | Merge pull request #551 from GuitarAlchemist/refactor/ixctl-6-op-table |
+| 2026-11-15 23:52:49 -0500 | Stephane Pareilleux | Merge pull request #550 from GuitarAlchemist/refactor/ixctl-2-subscription-stream |
+| 2026-11-15 23:52:36 -0500 | Stephane Pareilleux | Merge pull request #549 from GuitarAlchemist/refactor/ixctl-1c-replay-clock |
+| 2026-11-15 23:52:22 -0500 | Stephane Pareilleux | Merge pull request #548 from GuitarAlchemist/refactor/ixctl-1b-link-session |
+| 2026-11-15 23:43:22 -0500 | Stephane Pareilleux | Merge pull request #547 from GuitarAlchemist/refactor/ixctl-1a-frame-transport |
+| 2026-11-15 22:38:45 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-15 16:28:11 -0500 | Stephane Pareilleux | fix(ixctl): the epoch refusal names the rotated file; every stop phase pinned |
+| 2026-11-15 16:17:46 -0500 | Stephane Pareilleux | fix(ixctl): a ready line followed by its host's final stop is not the current host's |
+| 2026-11-15 16:03:59 -0500 | Stephane Pareilleux | docs(ixctl): what a failed rename leaves, said where the replace is used |
+| 2026-11-15 16:03:59 -0500 | Stephane Pareilleux | fix(ixctl): the host's ready record, written and read as one, across the rotation |
+| 2026-11-15 15:54:16 -0500 | Stephane Pareilleux | fix(ixctl): a rename that lost the old file keeps its temp |
+| 2026-11-15 15:51:32 -0500 | Stephane Pareilleux | fix(ixctl): a rename refused for permission is retried on Windows only |
+| 2026-11-15 15:51:32 -0500 | Stephane Pareilleux | fix(ixctl): the need store replaces its file through the durable replace |
+| 2026-11-15 15:51:32 -0500 | Stephane Pareilleux | fix(ixctl): one durable replace for the state file, Workshop state and bookmarks |
+| 2026-11-15 15:51:30 -0500 | Stephane Pareilleux | docs(ixctl): finishTree's late seen-gone count is a few bounds, not one |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-15 15:12 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-16 13:56 UTC.*
