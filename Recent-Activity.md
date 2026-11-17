@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-16 22:31:42 -0500 | Stephane Pareilleux | Merge pull request #564 from GuitarAlchemist/fix/ixctl-bookmark-test-stall |
+| 2026-11-16 21:42:29 -0500 | Stephane Pareilleux | test(ixctl): stop the bookmark test's tree before its requests queue behind a full replay |
+| 2026-11-17 01:45:26 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-16 19:06:45 -0500 | Stephane Pareilleux | Merge pull request #560 from GuitarAlchemist/refactor/ixctl-exact-cursor |
+| 2026-11-16 18:18:01 -0500 | Stephane Pareilleux | Merge pull request #559 from GuitarAlchemist/refactor/ixctl-host-stop-record |
+| 2026-11-16 18:17:45 -0500 | Stephane Pareilleux | Merge pull request #558 from GuitarAlchemist/refactor/ixctl-one-boot |
+| 2026-11-16 18:17:35 -0500 | Stephane Pareilleux | Merge pull request #557 from GuitarAlchemist/refactor/ixctl-replace-ops |
+| 2026-11-16 18:03:54 -0500 | Stephane Pareilleux | test(ixctl): a late launch wait answers from the record, as in production |
+| 2026-11-16 17:54:32 -0500 | Stephane Pareilleux | Merge pull request #561 from GuitarAlchemist/refactor/ixctl-mem-frames-test |
+| 2026-11-16 09:01:20 -0500 | Stephane Pareilleux | test(ixctl): a launch wait ignores a service whose name extends its own |
 | 2026-11-16 13:56:42 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-16 01:00:50 -0500 | Stephane Pareilleux | refactor(ixctl): the in-memory frame transport lives with the tests |
+| 2026-11-16 00:47:19 -0500 | Stephane Pareilleux | test(ixctl): the stop-line test pins the phases as literals |
+| 2026-11-16 00:43:25 -0500 | Stephane Pareilleux | docs(ixctl): bootInstance's comment says what its callers do next |
+| 2026-11-16 00:41:01 -0500 | Stephane Pareilleux | refactor(ixctl): one way to make a cursor exact, and ask it where it is |
+| 2026-11-16 00:22:46 -0500 | Stephane Pareilleux | docs(ixctl): say what the replace tests pin and what is by reading |
+| 2026-11-16 00:21:49 -0500 | Stephane Pareilleux | refactor(ixctl): one definition of the host.stop line for its writer and reader |
+| 2026-11-16 00:11:19 -0500 | Stephane Pareilleux | refactor(ixctl): bootInstance is the one way to start an instance |
+| 2026-11-16 00:01:43 -0500 | Stephane Pareilleux | refactor(ixctl): replace takes its file operations as a value |
 | 2026-11-15 23:54:39 -0500 | Stephane Pareilleux | Merge pull request #556 from GuitarAlchemist/refactor/ixctl-5-host-journal |
-| 2026-11-15 23:54:20 -0500 | Stephane Pareilleux | Merge pull request #555 from GuitarAlchemist/refactor/ixctl-8-durable-replace |
-| 2026-11-15 23:53:58 -0500 | Stephane Pareilleux | Merge pull request #554 from GuitarAlchemist/refactor/ixctl-3-tree-run |
-| 2026-11-15 23:53:39 -0500 | Stephane Pareilleux | Merge pull request #553 from GuitarAlchemist/refactor/ixctl-4-instance-boot |
-| 2026-11-15 23:53:17 -0500 | Stephane Pareilleux | Merge pull request #552 from GuitarAlchemist/refactor/ixctl-7-generation-ledger |
-| 2026-11-15 23:53:02 -0500 | Stephane Pareilleux | Merge pull request #551 from GuitarAlchemist/refactor/ixctl-6-op-table |
-| 2026-11-15 23:52:49 -0500 | Stephane Pareilleux | Merge pull request #550 from GuitarAlchemist/refactor/ixctl-2-subscription-stream |
-| 2026-11-15 23:52:36 -0500 | Stephane Pareilleux | Merge pull request #549 from GuitarAlchemist/refactor/ixctl-1c-replay-clock |
-| 2026-11-15 23:52:22 -0500 | Stephane Pareilleux | Merge pull request #548 from GuitarAlchemist/refactor/ixctl-1b-link-session |
-| 2026-11-15 23:43:22 -0500 | Stephane Pareilleux | Merge pull request #547 from GuitarAlchemist/refactor/ixctl-1a-frame-transport |
-| 2026-11-15 22:38:45 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-15 16:28:11 -0500 | Stephane Pareilleux | fix(ixctl): the epoch refusal names the rotated file; every stop phase pinned |
-| 2026-11-15 16:17:46 -0500 | Stephane Pareilleux | fix(ixctl): a ready line followed by its host's final stop is not the current host's |
-| 2026-11-15 16:03:59 -0500 | Stephane Pareilleux | docs(ixctl): what a failed rename leaves, said where the replace is used |
-| 2026-11-15 16:03:59 -0500 | Stephane Pareilleux | fix(ixctl): the host's ready record, written and read as one, across the rotation |
-| 2026-11-15 15:54:16 -0500 | Stephane Pareilleux | fix(ixctl): a rename that lost the old file keeps its temp |
-| 2026-11-15 15:51:32 -0500 | Stephane Pareilleux | fix(ixctl): a rename refused for permission is retried on Windows only |
-| 2026-11-15 15:51:32 -0500 | Stephane Pareilleux | fix(ixctl): the need store replaces its file through the durable replace |
-| 2026-11-15 15:51:32 -0500 | Stephane Pareilleux | fix(ixctl): one durable replace for the state file, Workshop state and bookmarks |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-16 15:38 UTC (ix @ 984b3b4a).*
+*Auto-generated from git history. Last synced: 2026-11-17 03:31 UTC (ix @ dd6155bb).*
