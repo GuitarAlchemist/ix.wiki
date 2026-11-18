@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-18 01:34:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-18 00:20:27 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-11-17 13:43:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-16 23:22:54 -0500 | Stephane Pareilleux | Merge pull request #562 from GuitarAlchemist/refactor/ixctl-minor-followups |
@@ -25,7 +26,6 @@
 | 2026-11-16 18:18:01 -0500 | Stephane Pareilleux | Merge pull request #559 from GuitarAlchemist/refactor/ixctl-host-stop-record |
 | 2026-11-16 18:17:45 -0500 | Stephane Pareilleux | Merge pull request #558 from GuitarAlchemist/refactor/ixctl-one-boot |
 | 2026-11-16 18:17:35 -0500 | Stephane Pareilleux | Merge pull request #557 from GuitarAlchemist/refactor/ixctl-replace-ops |
-| 2026-11-16 18:03:54 -0500 | Stephane Pareilleux | test(ixctl): a late launch wait answers from the record, as in production |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-18 01:33 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-18 13:47 UTC.*
