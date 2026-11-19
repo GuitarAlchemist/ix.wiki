@@ -6,10 +6,18 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-18 23:24:13 -0500 | Stephane Pareilleux | Merge pull request #544 from GuitarAlchemist/feat/ixforge-workshop-r25 |
+| 2026-11-19 00:03:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-18 13:48:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-17 21:05:00 -0500 | Stephane Pareilleux | fix(workshop): check the terminal again when a waiting command's turn comes |
+| 2026-11-17 21:04:14 -0500 | Stephane Pareilleux | test(workshop): a command waiting its turn does not run once its terminal is withdrawn |
 | 2026-11-18 01:34:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-18 00:20:27 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-11-17 09:03:21 -0500 | Stephane Pareilleux | fix(workshop): an activation's reply drops the local copy only if it is still what was sent |
+| 2026-11-17 09:01:56 -0500 | Stephane Pareilleux | test(workshop): a local edit made while the IXLET's activation is in flight is kept |
 | 2026-11-17 13:43:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-16 23:22:54 -0500 | Stephane Pareilleux | Merge pull request #562 from GuitarAlchemist/refactor/ixctl-minor-followups |
+| 2026-11-16 22:35:26 -0500 | Stephane Pareilleux | Merge main (dd6155bb) into feat/ixforge-workshop-r25 |
 | 2026-11-16 22:32:58 -0500 | Stephane Pareilleux | Merge origin/main into refactor/ixctl-minor-followups |
 | 2026-11-16 22:31:42 -0500 | Stephane Pareilleux | Merge pull request #564 from GuitarAlchemist/fix/ixctl-bookmark-test-stall |
 | 2026-11-16 21:42:29 -0500 | Stephane Pareilleux | test(ixctl): stop the bookmark test's tree before its requests queue behind a full replay |
@@ -18,14 +26,6 @@
 | 2026-11-16 19:09:57 -0500 | Stephane Pareilleux | Merge origin/main into refactor/ixctl-minor-followups |
 | 2026-11-16 19:09:33 -0500 | Stephane Pareilleux | test(ixctl): a generation's end is recorded before its ctl event |
 | 2026-11-16 19:07:38 -0500 | Stephane Pareilleux | refactor(ixctl): openControl says why it opens; the relist guard goes |
-| 2026-11-16 19:06:45 -0500 | Stephane Pareilleux | Merge pull request #560 from GuitarAlchemist/refactor/ixctl-exact-cursor |
-| 2026-11-16 18:38:57 -0500 | Stephane Pareilleux | refactor(ixctl): the op table says which op relays on its own |
-| 2026-11-16 18:32:42 -0500 | Stephane Pareilleux | refactor(ixctl): the need store names replaceFile's stages and temp |
-| 2026-11-16 18:31:02 -0500 | Stephane Pareilleux | refactor(ixctl): genLedger.result moves to the ledger's tests |
-| 2026-11-16 18:30:12 -0500 | Stephane Pareilleux | refactor(ixctl): the state files call replaceFile, writeFileAtomic goes |
-| 2026-11-16 18:18:01 -0500 | Stephane Pareilleux | Merge pull request #559 from GuitarAlchemist/refactor/ixctl-host-stop-record |
-| 2026-11-16 18:17:45 -0500 | Stephane Pareilleux | Merge pull request #558 from GuitarAlchemist/refactor/ixctl-one-boot |
-| 2026-11-16 18:17:35 -0500 | Stephane Pareilleux | Merge pull request #557 from GuitarAlchemist/refactor/ixctl-replace-ops |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-18 13:47 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-19 13:46 UTC.*
