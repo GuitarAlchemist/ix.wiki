@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-20 23:50:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-20 00:26:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-19 13:46:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-18 23:24:13 -0500 | Stephane Pareilleux | Merge pull request #544 from GuitarAlchemist/feat/ixforge-workshop-r25 |
 | 2026-11-19 00:03:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-18 13:48:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-11-16 21:42:29 -0500 | Stephane Pareilleux | test(ixctl): stop the bookmark test's tree before its requests queue behind a full replay |
 | 2026-11-17 01:45:26 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-16 19:32:15 -0500 | Stephane Pareilleux | test(ixctl): pin both outcomes of the end-before-event order, and forward's refusals |
-| 2026-11-16 19:09:57 -0500 | Stephane Pareilleux | Merge origin/main into refactor/ixctl-minor-followups |
-| 2026-11-16 19:09:33 -0500 | Stephane Pareilleux | test(ixctl): a generation's end is recorded before its ctl event |
-| 2026-11-16 19:07:38 -0500 | Stephane Pareilleux | refactor(ixctl): openControl says why it opens; the relist guard goes |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-19 13:46 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-21 01:15 UTC.*
