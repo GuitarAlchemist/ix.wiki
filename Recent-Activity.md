@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-22 23:26:09 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-21 18:54:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-21 01:15:48 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-20 23:50:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-20 00:26:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-19 13:46:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-11-16 22:35:26 -0500 | Stephane Pareilleux | Merge main (dd6155bb) into feat/ixforge-workshop-r25 |
 | 2026-11-16 22:32:58 -0500 | Stephane Pareilleux | Merge origin/main into refactor/ixctl-minor-followups |
 | 2026-11-16 22:31:42 -0500 | Stephane Pareilleux | Merge pull request #564 from GuitarAlchemist/fix/ixctl-bookmark-test-stall |
-| 2026-11-16 21:42:29 -0500 | Stephane Pareilleux | test(ixctl): stop the bookmark test's tree before its requests queue behind a full replay |
-| 2026-11-17 01:45:26 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-16 19:32:15 -0500 | Stephane Pareilleux | test(ixctl): pin both outcomes of the end-before-event order, and forward's refusals |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-21 01:15 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-23 01:18 UTC.*
