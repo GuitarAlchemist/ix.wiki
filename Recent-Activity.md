@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-23 23:55:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-23 23:38:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-23 01:19:02 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-22 23:26:09 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-11-17 09:01:56 -0500 | Stephane Pareilleux | test(workshop): a local edit made while the IXLET's activation is in flight is kept |
 | 2026-11-17 13:43:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-16 23:22:54 -0500 | Stephane Pareilleux | Merge pull request #562 from GuitarAlchemist/refactor/ixctl-minor-followups |
-| 2026-11-16 22:35:26 -0500 | Stephane Pareilleux | Merge main (dd6155bb) into feat/ixforge-workshop-r25 |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-23 23:55 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-24 13:56 UTC.*
