@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-25 23:04:43 -0500 | Stephane Pareilleux | Merge pull request #568 from GuitarAlchemist/fix/workshop-sw-test-fixture |
+| 2026-11-26 02:15:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-25 21:25:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-24 22:09:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-24 13:57:12 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -18,14 +20,12 @@
 | 2026-11-20 23:50:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-20 00:26:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-19 13:46:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-18 23:24:23 -0500 | Stephane Pareilleux | test(workshop): give the worker mock a location and a scope |
 | 2026-11-18 23:24:13 -0500 | Stephane Pareilleux | Merge pull request #544 from GuitarAlchemist/feat/ixforge-workshop-r25 |
 | 2026-11-19 00:03:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-18 13:48:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-17 21:05:00 -0500 | Stephane Pareilleux | fix(workshop): check the terminal again when a waiting command's turn comes |
 | 2026-11-17 21:04:14 -0500 | Stephane Pareilleux | test(workshop): a command waiting its turn does not run once its terminal is withdrawn |
-| 2026-11-18 01:34:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-18 00:20:27 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-11-17 09:03:21 -0500 | Stephane Pareilleux | fix(workshop): an activation's reply drops the local copy only if it is still what was sent |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-26 02:15 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-26 17:45 UTC.*
