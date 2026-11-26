@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-25 21:25:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-24 22:09:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-24 13:57:12 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-23 23:55:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-23 23:38:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-23 01:19:02 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-11-18 01:34:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-18 00:20:27 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-11-17 09:03:21 -0500 | Stephane Pareilleux | fix(workshop): an activation's reply drops the local copy only if it is still what was sent |
-| 2026-11-17 09:01:56 -0500 | Stephane Pareilleux | test(workshop): a local edit made while the IXLET's activation is in flight is kept |
-| 2026-11-17 13:43:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-16 23:22:54 -0500 | Stephane Pareilleux | Merge pull request #562 from GuitarAlchemist/refactor/ixctl-minor-followups |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-24 13:56 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-26 02:15 UTC.*
