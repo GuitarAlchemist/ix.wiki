@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-26 21:11:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-26 17:45:25 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-25 23:04:43 -0500 | Stephane Pareilleux | Merge pull request #568 from GuitarAlchemist/fix/workshop-sw-test-fixture |
 | 2026-11-26 02:15:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-25 21:25:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-11-18 23:24:13 -0500 | Stephane Pareilleux | Merge pull request #544 from GuitarAlchemist/feat/ixforge-workshop-r25 |
 | 2026-11-19 00:03:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-18 13:48:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-17 21:05:00 -0500 | Stephane Pareilleux | fix(workshop): check the terminal again when a waiting command's turn comes |
-| 2026-11-17 21:04:14 -0500 | Stephane Pareilleux | test(workshop): a command waiting its turn does not run once its terminal is withdrawn |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-26 17:45 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-27 01:10 UTC.*
