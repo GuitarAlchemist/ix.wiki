@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-28 19:45:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-28 16:18:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-27 20:54:58 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-27 13:42:10 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-27 01:10:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-11-21 01:15:48 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-20 23:50:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-20 00:26:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-19 13:46:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-18 23:24:23 -0500 | Stephane Pareilleux | test(workshop): give the worker mock a location and a scope |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-28 16:18 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-29 16:31 UTC.*
