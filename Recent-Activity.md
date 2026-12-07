@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-12-06 20:08:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-12-05 20:08:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-12-05 17:45:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-12-04 20:32:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-12-04 18:48:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-12-03 19:07:47 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
@@ -23,9 +26,6 @@
 | 2026-11-26 21:11:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-26 17:45:25 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-25 23:04:43 -0500 | Stephane Pareilleux | Merge pull request #568 from GuitarAlchemist/fix/workshop-sw-test-fixture |
-| 2026-11-26 02:15:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-25 21:25:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-24 22:09:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-12-05 17:45 UTC.*
+*Auto-generated from git history. Last synced: 2026-12-07 01:26 UTC.*
